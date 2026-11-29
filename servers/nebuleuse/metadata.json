@@ -3,9 +3,9 @@
     "name": "Anime Party Infinite",
     "description": "French minigame network featuring UHC, PvP, and more.",
     "addresses": [
-        "aeriamc.fr"
+        "game4-fr.hosterfy.com:60278"
     ],
-    "primaryAddress": "aeriamc.fr",
+    "primaryAddress": "game4-fr.hosterfy.com:60278",
     "primaryColor": "#FFAA00",
     "secondaryColor": "#FFFF55",
     "minecraftVersions": [
