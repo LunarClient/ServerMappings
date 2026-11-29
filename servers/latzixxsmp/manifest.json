@@ -1,0 +1,16 @@
+{
+  "server-address": [
+    "LatzixxSMP.net"
+  ],
+  "pretty-name": "LatzixxSMP",
+  "categorys": [
+    "PVP",
+    "SURVIVAL",
+    "VANILLA",
+    "CUSTOM"
+  ],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
+}
