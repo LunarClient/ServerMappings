@@ -1,7 +1,7 @@
 {
     "id": "rayomc",
     "name": "RayoMC Network",
-    "description": "Servidor latino de BoxPvP, FullPvP y Gens",
+    "description": "Latin American BoxPvP, FullPvP and Gens server",
     "addresses": [
         "rayomc.xyz"
     ],
@@ -34,3 +34,4 @@
     "crossplay": false,
     "offline": true
 }
+
