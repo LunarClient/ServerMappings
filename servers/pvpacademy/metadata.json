@@ -16,17 +16,17 @@
   "gameTypes": [
     "PvP",
     "Practice",
-	  "Bunkers",
-	  "Soup"
+    "HCF",
+    "Soup PvP"
   ],
   "primaryGameType": "Practice",
   "primaryLanguage": "en",
   "languages": [
     "en"
   ],
-  "primaryRegion": "BR",
+  "primaryRegion": "SA",
   "regions": [
-    "BR"
+    "SA"
   ],
   "socials": {
     "discord": "https://discord.gg/CkvJJK4rXe"
