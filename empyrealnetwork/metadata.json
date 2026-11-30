@@ -1,0 +1,55 @@
+{
+    "id": "empyrealnetwork",
+    "name": "Empyreal Network",
+    "description": "Server Survival Custom",
+    "addresses": [
+        "empyrealmc.net"
+    ],
+    "primaryAddress": "empyrealmc.net",
+    "minecraftVersions": [
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#3188cd",
+    "secondaryColor": "#5fd2e2",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Adventure"
+    ],
+    "primaryGameType": "Survival",
+    "store": "https://tienda.empyrealmc.net/",
+    "votingLinks": [
+        "https://mineservidores.com/servidor/empyreal-network",
+        "https://topminecraftservers.org/server/45099",
+        "https://minecraft-mp.com/server/367368/vote/",
+        "https://minecraftservers.org/vote/696634",
+        "https://topg.org/minecraft-servers/server-689113"
+    ],
+    "compliance": {
+        "support": "https://discord.empyrealmc.net/"
+    },
+    "presentationVideo": "XG8u8oEG_PQ",
+    "socials": {
+        "discord": "https://discord.gg/92RN9ft3j7",
+        "youtube": "@EmpyrealMC",
+        "tiktok": "@empyrealmc"
+    },
+    "tebexStore": {
+        "background": {
+            "lowerColor": "#3188cd",
+            "upperColor": "#5fd2e2"
+        }
+    }
+}
