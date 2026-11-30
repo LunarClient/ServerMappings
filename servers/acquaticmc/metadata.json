@@ -7,6 +7,7 @@
     ],
     "primaryAddress": "acquaticmc.it",
     "minecraftVersions": [
+        "1.21.11",
         "26.3"
     ],
     "primaryMinecraftVersion": "26.3",
@@ -18,11 +19,7 @@
     ],
     "primaryRegion": "EU",
     "regions": [
-        "NA",
-        "EU",
-        "OC",
-        "AS",
-        "SA"
+        "EU"
     ],
     "gameTypes": [
         "PvP",
@@ -30,6 +27,7 @@
     ],
     "primaryGameType": "PvP",
     "website": "https://acquaticmc.it",
+    "store": "https://acquaticmc.it/store",
     "votingLinks": [
         "https://minecraft-italia.net/lista/server/acquaticmc"
     ],
