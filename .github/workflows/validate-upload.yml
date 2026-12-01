@@ -22,18 +22,37 @@ jobs:
     steps:
       - name: Checkout from Github
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          filter: blob:none
 
       - name: Determine Changes
-        uses: dorny/paths-filter@v3
         id: filter
-        with:
-          list-files: json
-          filters: |
-            servers:
-              - added|modified|deleted: 'servers/**'
-            dry:
-              - added|modified|deleted: '.scripts/**'
-              - added|modified|deleted: '.github/**'
+        env:
+          BEFORE: ${{ github.event_name == 'push' && github.event.before || '' }}
+        run: |
+          # Pull requests check out the merge commit, whose first parent is the base.
+          # Other events without a usable push base compare against the last commit.
+          base=HEAD^
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != 0000000000000000000000000000000000000000 ] \
+            && git fetch --quiet --depth=1 --filter=blob:none origin "$BEFORE"; then
+            base=$BEFORE
+          fi
+          echo "Comparing $(git rev-parse HEAD) against $(git rev-parse "$base")"
+
+          servers_files=$(git diff -z --no-renames --name-only "$base" HEAD -- servers/ \
+            | python3 -c 'import json, sys; print(json.dumps([f for f in sys.stdin.read().split("\0") if f], separators=(",", ":")))')
+          servers=false
+          [ "$servers_files" != "[]" ] && servers=true
+          dry=false
+          git diff --quiet --no-renames "$base" HEAD -- .scripts/ .github/ || dry=true
+
+          echo "servers: $servers, dry: $dry"
+          {
+            echo "servers=$servers"
+            echo "servers_files=$servers_files"
+            echo "dry=$dry"
+          } >> "$GITHUB_OUTPUT"
 
   validate-servers:
     name: Validate Servers
