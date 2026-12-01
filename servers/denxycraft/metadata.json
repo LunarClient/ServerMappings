@@ -3,7 +3,7 @@
     "name": "DenxyCraft",
     "description": "Skyblock with minions, custom enchants, crates and Bedrock crossplay",
     "addresses": [
-        "play.denxycraft.net"
+        "denxycraft.net"
     ],
     "primaryAddress": "play.denxycraft.net",
     "minecraftVersions": [
