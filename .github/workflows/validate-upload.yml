@@ -21,7 +21,7 @@ jobs:
       dry: ${{ steps.filter.outputs.dry }}
     steps:
       - name: Checkout from Github
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 2
 
@@ -66,19 +66,19 @@ jobs:
       # cannot alter the validator (e.g. fabricating pr_results.json as
       # "ready") to bypass validation in the trusted feedback workflow.
       - name: Checkout trusted base
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ github.event.pull_request.base.ref || github.ref }}
 
       - name: Checkout PR contents (untrusted)
         if: github.event_name == 'pull_request'
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           path: pr-contents
 
       - name: Setup Python 3.x
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.x"
 
@@ -102,7 +102,7 @@ jobs:
 
       - name: Upload validation results
         if: always() && github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: pr-results
           path: pr-contents/pr_results.json
@@ -125,7 +125,7 @@ jobs:
 
     steps:
       - name: Checkout from GitHub
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Refuse to publish an older index
         run: |
@@ -152,7 +152,7 @@ jobs:
           echo "Publishing ${SOURCE_COMMITTED_AT} over ${LIVE_COMMITTED_AT}."
 
       - name: Setup Python 3.x
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.x"
 
@@ -166,7 +166,7 @@ jobs:
         run: mkdir -p ServerMappings/locales/ && touch ServerMappings/locales/en_US.json
 
       - name: Download translations from Crowdin
-        uses: crowdin/github-action@v2
+        uses: crowdin/github-action@8f01d54f70f1713ee3f09d82c2bbb2daeac28689 # v2.17.1
         with:
           command: "download"
           command_args: "--source ServerMappings/locales/en_US.json --translation ServerMappings/locales/%locale%.json --export-only-approved"
@@ -211,7 +211,7 @@ jobs:
           --no-include_inactive
 
       - name: Sync to Crowdin
-        uses: crowdin/github-action@v2
+        uses: crowdin/github-action@8f01d54f70f1713ee3f09d82c2bbb2daeac28689 # v2.17.1
         with:
           upload_sources: true
           upload_translations: false
