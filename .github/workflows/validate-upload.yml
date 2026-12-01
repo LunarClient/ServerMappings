@@ -24,7 +24,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 2
-          filter: blob:none
 
       - name: Determine Changes
         id: filter
@@ -35,7 +34,7 @@ jobs:
           # Other events without a usable push base compare against the last commit.
           base=HEAD^
           if [ -n "$BEFORE" ] && [ "$BEFORE" != 0000000000000000000000000000000000000000 ] \
-            && git fetch --quiet --depth=1 --filter=blob:none origin "$BEFORE"; then
+            && git fetch --quiet --depth=1 origin "$BEFORE"; then
             base=$BEFORE
           fi
           echo "Comparing $(git rev-parse HEAD) against $(git rev-parse "$base")"
