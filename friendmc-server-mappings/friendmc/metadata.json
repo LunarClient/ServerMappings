@@ -1,0 +1,61 @@
+{
+    "id": "friendmc",
+    "name": "FriendMC",
+    "description": "Un server minecraft innovativo nato con l'obbiettivo di rivoluzionare MC italia!",
+    "addresses": [
+        "mcfriend.it"
+    ],
+    "primaryAddress": "mcfriend.it",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#ff0000",
+    "secondaryColor": "#fafafa",
+    "primaryLanguage": "it",
+    "languages": [
+        "it",
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Adventure",
+        "PvP",
+        "Competitive",
+        "Creative",
+        "Crystal PvP",
+        "Lifesteal",
+        "UHC"
+    ],
+    "primaryGameType": "Lifesteal",
+    "website": "https://org.mcfriend.it",
+    "wiki": "https://org.mcfriend.it",
+    "store": "https://store.mcfriend.it",
+    "merch": "https://store.mcfriend.it",
+    "votingLinks": [
+        "https://minecraft-italia.net/lista/server/friendmc/"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/2wr3qjdXMn",
+        "youtube": "@FriendMCofficial",
+        "tiktok": "@FriendMC"
+    },
+    "tebexStore": {
+        "background": {
+            "lowerColor": "#ff0000",
+            "upperColor": "#ffffff"
+        }
+    }
+}
