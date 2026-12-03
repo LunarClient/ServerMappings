@@ -6,7 +6,7 @@
     "addresses": [
         "clockmc.net"
     ],
-    "primaryAddress": "play.clockmc.net",
+    "primaryAddress": "clockmc.net",
     "primaryColor": "#ecb94f",
     "secondaryColor": "#4F81EC",
     "minecraftVersions": [
