@@ -1,17 +1,26 @@
 {
     "id": "denxycraft",
     "name": "DenxyCraft",
-    "description": "Family-friendly survival SMP with jobs, economy, claims, and quests.",
+    "description": "Skyblock with minions, custom enchants, crates and Bedrock crossplay",
     "addresses": [
-        "denxycraft.org"
+        "denxycraft.net"
     ],
-    "primaryAddress": "play.denxycraft.org",
+    "primaryAddress": "play.denxycraft.net",
     "minecraftVersions": [
-        "1.21.*"
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*"
     ],
-    "primaryMinecraftVersion": "1.21.8",
-    "primaryColor": "#FF69B4",
-    "secondaryColor": "#FFFFFF",
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#A855F7",
+    "secondaryColor": "#7C3AED",
     "primaryLanguage": "en",
     "languages": [
         "en"
@@ -21,15 +30,14 @@
         "NA"
     ],
     "gameTypes": [
-        "Survival",
-        "Casual",
-        "Open World"
+        "Skyblock"
     ],
-    "primaryGameType": "Survival",
+    "primaryGameType": "Skyblock",
+    "store": "https://denxycraft.paynow.store",
     "socials": {
-        "twitter": "denxycraft",
-        "discord": "https://discord.gg/gcBQYTcAJ3",
-        "youtube": "@DenxyCraft"
+        "discord": "https://discord.gg/AuJFSdDRd8",
+        "youtube": "@denxycraftclips",
+        "tiktok": "@denxycraft"
     },
     "crossplay": true
 }
