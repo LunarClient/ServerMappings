@@ -1,0 +1,34 @@
+{
+  "id": "pvpacademy",
+  "name": "PvP Academy",
+  "description": "Competitive Minecraft PvP Server, Practice, Soup and Bunkers.",
+  "addresses": [
+    "pvp.academy"
+  ],
+  "primaryAddress": "pvp.academy",
+  "minecraftVersions": [
+    "1.8.*",
+    "1.7.*"
+  ],
+  "primaryMinecraftVersion": "1.8.9",
+  "primaryColor": "#ff7b00",
+  "secondaryColor": "#ffffff",
+  "gameTypes": [
+    "PvP",
+    "Practice",
+    "HCF",
+    "Soup PvP"
+  ],
+  "primaryGameType": "Practice",
+  "primaryLanguage": "en",
+  "languages": [
+    "en"
+  ],
+  "primaryRegion": "SA",
+  "regions": [
+    "SA"
+  ],
+  "socials": {
+    "discord": "https://discord.gg/CkvJJK4rXe"
+  }
+}

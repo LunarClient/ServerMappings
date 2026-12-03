@@ -1,0 +1,40 @@
+{
+    "id": "darkland",
+    "name": "Darkland",
+    "description": "Turkish minigame network: Bed Wars, MLG Rush, Empire and more!",
+    "addresses": [
+        "darkland.games"
+    ],
+    "primaryAddress": "play.darkland.games",
+    "minecraftVersions": [
+        "26.2"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#ffb13b",
+    "secondaryColor": "#f0761a",
+    "languages": [
+        "tr",
+        "en"
+    ],
+    "primaryLanguage": "tr",
+    "regions": [
+        "EU"
+    ],
+    "primaryRegion": "EU",
+    "gameTypes": [
+        "Minigames",
+        "PvP",
+        "Survival",
+        "Tycoon"
+    ],
+    "primaryGameType": "Minigames",
+    "website": "https://darkland.games",
+    "crossplay": false,
+    "votingLinks": [
+        "https://minecraftservers.org/server/696581",
+        "https://minecraft-mp.com/server-s367308",
+        "https://minecraft-server-list.com/server/525221/",
+        "https://minevote.com.tr/en/sunucu/darkland-network"
+    ],
+    "offline": true
+}
