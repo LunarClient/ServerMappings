@@ -1,43 +1,30 @@
 {
-    "id": "noxora",
-    "name": "NoxoraNET",
+  "server-address": ["noxora.net", "noxora.de"],
+  "pretty-name": "NoxoraNET",
+  "categorys": ["PVP", "UHC"],
+  "gamemodes": {
+    "duels": {
+      "name": "Duels",
+      "versions": "1.21<*"
+    },
+    "meetups": {
+      "name": "Meetups",
+      "versions": "1.21<*"
+    },
+    "ffa": {
+      "name": "FFA",
+      "versions": "1.21<*"
+    }
+  },
+  "socials": {
     "website": "https://www.noxora.net",
     "store": "https://shop.noxora.net",
-    "description": "Competitive Duels, Meetups, FFAs and Events",
-    "addresses": [
-        "noxora.de",
-        "noxora.net"
-    ],
-    "primaryAddress": "noxora.net",
-    "primaryColor": "#9331ab",
-    "secondaryColor": "#250535",
-    "minecraftVersions": [
-        "26.*",
-        "1.21.*"
-    ],
-    "primaryMinecraftVersion": "1.21.5",
-    "crossplay": false,
-    "primaryRegion": "EU",
-    "regions": [
-        "AF",
-        "EU"
-    ],
-    "primaryLanguage": "de",
-    "languages": [
-        "en",
-        "de"
-    ],
-    "gameTypes": [
-        "PvP",
-        "UHC",
-        "Minigames",
-        "Competitive",
-        "Practice"
-    ],
-    "primaryGameType": "PvP",
-    "socials": {
-        "twitter": "NoxoraNET",
-        "youtube": "@NoxoraNET",
-        "discord": "https://discord.gg/EjszGsFbfv"
-    }
+    "x": "https://x.com/NoxoraNET",
+    "discord": "https://discord.gg/EjszGsFbfv",
+    "youtube": "https://www.youtube.com/@NoxoraNET"
+  },
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  }
 }
