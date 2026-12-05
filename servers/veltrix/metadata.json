@@ -1,0 +1,30 @@
+{
+    "id": "veltrix",
+    "name": "VeltrixMC",
+    "description": "Competitive ranked Bed Wars with Discord queues, ELO ranks and seasons.",
+    "addresses": [
+        "vrbw.club"
+    ],
+    "primaryAddress": "vrbw.club",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "gameTypes": [
+        "Competitive",
+        "Minigames",
+        "PvP"
+    ],
+    "primaryGameType": "Competitive",
+    "primaryColor": "#aa00aa",
+    "secondaryColor": "#ff55ff",
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "crossplay": false
+}
