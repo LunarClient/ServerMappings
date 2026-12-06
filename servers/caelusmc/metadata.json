@@ -12,9 +12,9 @@
     "primaryColor": "#a159f5",
     "secondaryColor": "#bdb2dc",
     "minecraftVersions": [
-        "26.*"
+        "1.21.8"
     ],
-    "primaryMinecraftVersion": "26.3",
+    "primaryMinecraftVersion": "1.21.8",
     "primaryRegion": "EU",
     "regions": [
         "EU"
