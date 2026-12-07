@@ -1,0 +1,26 @@
+{
+  "server-address": [
+    "play.smokemc.net"
+  ],
+  "pretty-name": "SmokeMC",
+  "categorys": [
+    "PVP",
+    "SURVIVAL"
+  ],
+  "assets": {
+    "icon": "./icon.png",
+    "background": "./bg.png"
+  },
+  "gamemodes": {
+    "survival": {
+      "name": "Survival",
+      "versions": "1.8.9",
+      "description": "Hispan SurvivalOP Gameplay"
+    }
+  },
+  "socials": {
+    "website": "https://smokemc.net",
+    "store": "https://store.smokemc.net",
+    "discord": "https://discord.smokemc.net"
+  }
+}
