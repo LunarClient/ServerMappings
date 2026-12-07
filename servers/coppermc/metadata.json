@@ -1,36 +1,36 @@
 {
-  "id": "coppermc",
-  "name": "CopperMC",
-  "description": "Spanish FullPvP server with kits, tiers, mines, crates and KOTH!",
-  "addresses": [
-    "coppermc.us"
-  ],
-  "primaryAddress": "coppermc.us",
-  "minecraftVersions": [
-    "1.21.*"
-  ],
-  "primaryMinecraftVersion": "1.21.4",
-  "primaryColor": "#FF9F42",
-  "secondaryColor": "#2B1408",
-  "primaryLanguage": "es-EN",
-  "languages": [
-    "es-EN"
-  ],
-  "primaryRegion": "NA",
-  "regions": [
-    "NA",
-    "SA"
-  ],
-  "gameTypes": [
-    "PvP",
-    "KitPvP",
-    "Survival"
-  ],
-  "primaryGameType": "PvP",
-  "store": "https://tienda.coppermc.us",
-  "socials": {
-    "discord": "https://discord.gg/YvkmRhpKtY"
-  },
-  "crossplay": true,
-  "offline": true
+    "id": "coppermc",
+    "name": "CopperMC",
+    "description": "Spanish FullPvP server with kits, tiers, mines, crates and KOTH!",
+    "addresses": [
+        "coppermc.us"
+    ],
+    "primaryAddress": "coppermc.us",
+    "minecraftVersions": [
+        "1.21.*"
+    ],
+    "primaryMinecraftVersion": "1.21.4",
+    "primaryColor": "#FF9F42",
+    "secondaryColor": "#2B1408",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "SA"
+    ],
+    "gameTypes": [
+        "PvP",
+        "KitPvP",
+        "Survival"
+    ],
+    "primaryGameType": "PvP",
+    "store": "https://tienda.coppermc.us",
+    "socials": {
+        "discord": "https://discord.gg/YvkmRhpKtY"
+    },
+    "crossplay": true,
+    "offline": true
 }
