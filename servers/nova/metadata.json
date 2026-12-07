@@ -1,0 +1,33 @@
+{
+    "id": "nova",
+    "name": "Nova",
+    "description": "French UHC and party games with unique roles and powers",
+    "addresses": [
+        "nova-code.fr"
+    ],
+    "primaryAddress": "play.nova-code.fr",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#ffff8b",
+    "secondaryColor": "#878cb2",
+    "primaryLanguage": "fr",
+    "languages": [
+        "fr"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "UHC",
+        "Minigames"
+    ],
+    "primaryGameType": "UHC",
+    "website": "https://nova-code.fr",
+    "socials": {
+        "discord": "https://discord.gg/uWCxWwUCwH"
+    },
+    "crossplay": false
+}
