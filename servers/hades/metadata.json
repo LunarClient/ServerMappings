@@ -1,8 +1,25 @@
 {
     "id": "hades",
     "name": "Hades",
-    "description": "Brazilian Minecraft network focused on BedWars, Duels and competitive minigames.",
+    "description": "Brazilian Minecraft network featuring BedWars, Duels and PvP.",
     "addresses": [
         "hadesmc.com.br"
-    ]
+    ],
+    "primaryAddress": "hadesmc.com.br",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#FF8800",
+    "secondaryColor": "#FFCC00",
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "gameTypes": [
+        "Bedwars",
+        "Minigames"
+    ],
+    "primaryGameType": "Minigames",
+    "crossplay": false
 }
