@@ -28,5 +28,9 @@
         "KitPvP",
         "Minigames"
     ],
-    "crossplay": false
+    "crossplay": false,
+    "socials": {
+        "discord": "https://discord.gg/CwBbVQMWsp",
+        "tiktok": "3defauts"
+    }
 }
