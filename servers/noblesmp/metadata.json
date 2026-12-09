@@ -1,0 +1,22 @@
+{
+  "id": "noblesmp",
+  "name": "NobleSMP",
+  "description": "Cozy semi-vanilla survival with land claims, towns, quests and no resets.",
+  "addresses": ["noblesmp.net"],
+  "primaryAddress": "play.noblesmp.net",
+  "gameTypes": ["Survival", "Vanilla", "Casual"],
+  "primaryGameType": "Survival",
+  "primaryColor": "#F3B323",
+  "secondaryColor": "#63C1FA",
+  "minecraftVersions": ["1.21"],
+  "primaryMinecraftVersion": "1.21.11",
+  "languages": ["en"],
+  "primaryLanguage": "en",
+  "website": "https://noblesmp.net",
+  "store": "https://store.noblesmp.net",
+  "socials": {
+    "discord": "https://discord.gg/QHRSRB9YXV",
+    "youtube": "@noblesmpp"
+  },
+  "crossplay": true
+}
