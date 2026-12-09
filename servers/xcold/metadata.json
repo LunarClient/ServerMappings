@@ -1,4 +1,5 @@
-{ 
+
+{
     "id": "xcold",
     "name": "XCOLD",
     "website": "https://xcold.org",
@@ -7,12 +8,13 @@
         "xcold.net"
     ],
     "primaryAddress": "xcold.net",
-    "primaryColor": "#0000AA",
-    "secondaryColor": "#5555FF",
+    "primaryColor": "#F3111C",
+    "secondaryColor": "#FF003C",
     "minecraftVersions": [
-        "1.20.*"
+        "1.21.*",
+        "26.*"
     ],
-    "primaryMinecraftVersion": "1.20.1",
+    "primaryMinecraftVersion": "1.21.11",
     "primaryRegion": "EU",
     "regions": [
         "EU"
