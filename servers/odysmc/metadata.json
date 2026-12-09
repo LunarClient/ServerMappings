@@ -3,11 +3,13 @@
     "name": "OdysMC",
     "website": "https://odysmc.com/",
     "store": "https://tienda.odysmc.com/",
-    "description": "Medieval themed server offering classic game modes!",
+    "description": "Medieval themed server offering classic gamemodes!",
     "addresses": [
         "odysmc.com"
     ],
     "primaryAddress": "play.odysmc.com",
+    "primaryColor": "#800080",
+    "secondaryColor": "#FFC0CB",
     "minecraftVersions": [
         "1.16.*",
         "1.17.*",
@@ -20,8 +22,6 @@
     "regions": [
         "NA"
     ],
-    "primaryColor": "#800080",
-    "secondaryColor": "#FFC0CB",
     "gameTypes": [
         "Survival",
         "Adventure",

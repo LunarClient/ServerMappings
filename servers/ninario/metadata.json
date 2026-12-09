@@ -1,39 +1,43 @@
 {
     "id": "ninario",
     "name": "Ninario",
-    "description": "PvP Server and Original Mini-Games",
+    "website": "https://ninario.fr",
+    "store": "https://ninario.fr/shop",
+    "description": "Ninario is a Minecraft server offering mini-games, PvP (practice), and SMP!",
     "addresses": [
         "ninar.io"
     ],
     "primaryAddress": "ninar.io",
+    "primaryColor": "#f73131",
+    "secondaryColor": "#a136c2",
     "minecraftVersions": [
-        "1.21.4"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*"
     ],
-    "primaryMinecraftVersion": "1.21.4",
-    "primaryColor": "#FF0000",
-    "secondaryColor": "#470e0e",
-    "primaryLanguage": "fr",
-    "languages": [
-        "fr",
-        "en" 
-    ],
+    "primaryMinecraftVersion": "26.2",
+    "crossplay": false,
     "primaryRegion": "EU",
     "regions": [
         "EU"
     ],
+    "primaryLanguage": "fr",
+    "languages": [
+        "fr",
+        "en"
+    ],
     "gameTypes": [
         "PvP",
-        "Minigames"
+        "Minigames",
+        "Survival"
     ],
-    "website": "https://ninario.fr",
-    "store": "https://ninario.fr/shop",
-    "compliance": {
-        "rules": "https://ninariomc.gitbook.io/ninario"
-    }, 
+    "primaryGameType": "Minigames",
     "socials": {
         "twitter": "Ninario_",
         "tiktok": "@ninariomc",
         "discord": "https://discord.gg/KzPXY7RX35"
     },
-    "crossplay": false
+    "compliance": {
+        "rules": "https://ninariomc.gitbook.io/ninario"
+    }
 }

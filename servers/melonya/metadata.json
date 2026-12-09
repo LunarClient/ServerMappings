@@ -3,6 +3,7 @@
     "name": "Melonya",
     "website": "https://melonya.net/",
     "store": "https://melonya.net/store",
+    "description": "Play Survival, Skyblock, and more on Melonya.",
     "addresses": [
         "melonya.net"
     ],
@@ -12,7 +13,7 @@
     "minecraftVersions": [
         "1.19.*",
         "1.20.*",
-		    "1.21.*"
+        "1.21.*"
     ],
     "primaryMinecraftVersion": "1.21.4",
     "crossplay": false,

@@ -1,0 +1,43 @@
+{
+    "id": "denxycraft",
+    "name": "DenxyCraft",
+    "description": "Skyblock with minions, custom enchants, crates and Bedrock crossplay",
+    "addresses": [
+        "denxycraft.net"
+    ],
+    "primaryAddress": "play.denxycraft.net",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#A855F7",
+    "secondaryColor": "#7C3AED",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Skyblock"
+    ],
+    "primaryGameType": "Skyblock",
+    "store": "https://denxycraft.paynow.store",
+    "socials": {
+        "discord": "https://discord.gg/AuJFSdDRd8",
+        "youtube": "@denxycraftclips",
+        "tiktok": "@denxycraft"
+    },
+    "crossplay": true
+}
