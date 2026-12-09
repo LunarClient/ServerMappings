@@ -23,7 +23,10 @@
   "languages": ["en"],
   "primaryLanguage": "en",
   "website": "https://noblesmp.net",
-  "store": "https://store.noblesmp.net",
+  "primaryRegion": "NA",
+  "regions": [
+      "NA"
+   ],
   "socials": {
     "discord": "https://discord.gg/QHRSRB9YXV",
     "youtube": "@noblesmpp"
