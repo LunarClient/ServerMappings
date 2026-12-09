@@ -1,13 +1,13 @@
 {
-  "id": "noblesmp",
-  "name": "NobleSMP",
-  "description": "Cozy semi-vanilla survival with land claims, towns, quests and no resets.",
-  "addresses": ["noblesmp.net"],
-  "primaryAddress": "play.noblesmp.net",
-  "gameTypes": ["Survival", "Vanilla", "Casual"],
-  "primaryGameType": "Survival",
-  "primaryColor": "#F3B323",
-  "secondaryColor": "#63C1FA",
+    "id": "noblesmp",
+    "name": "NobleSMP",
+    "description": "Cozy semi-vanilla survival with land claims, towns, quests and no resets.",
+    "addresses": ["noblesmp.net"],
+    "primaryAddress": "play.noblesmp.net",
+    "gameTypes": ["Survival", "Vanilla", "Casual"],
+    "primaryGameType": "Survival",
+    "primaryColor": "#F3B323",
+    "secondaryColor": "#63C1FA",
     "minecraftVersions": [
         "1.16.*",
         "1.17.*",
@@ -19,17 +19,17 @@
         "26.2.*",
         "26.3.*"
     ],
-  "primaryMinecraftVersion": "26.3",
-  "languages": ["en"],
-  "primaryLanguage": "en",
-  "website": "https://noblesmp.net",
-  "primaryRegion": "NA",
-  "regions": [
-      "NA"
-   ],
-  "socials": {
-    "discord": "https://discord.gg/QHRSRB9YXV",
-    "youtube": "@noblesmpp"
-  },
-  "crossplay": true
+    "primaryMinecraftVersion": "26.3",
+    "languages": ["en"],
+    "primaryLanguage": "en",
+    "primaryRegion": "NA",
+    "regions": ["NA"],
+    "crossplay": true,
+    "website": "https://noblesmp.net",
+    "store": "https://store.noblesmp.net",
+    "socials": {
+        "discord": "https://discord.gg/QHRSRB9YXV",
+        "youtube": "@noblesmpp",
+        "reddit": "noblesmp"
+    }
 }
