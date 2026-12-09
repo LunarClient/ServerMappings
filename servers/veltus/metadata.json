@@ -2,6 +2,7 @@
     "id": "veltus",
     "name": "Veltus",
     "store": "https://store.veltus.club/",
+    "website": "https://www.veltus.club",
     "description": "Competitive SurvivalOP server with prison mines, custom enchants and PvP.",
     "addresses": [
         "veltus.club"
