@@ -1,0 +1,33 @@
+{
+    "id": "minevice",
+    "name": "Minevice",
+    "description": "Indonesian survival server with jobs, crates and custom gear",
+    "addresses": [
+        "minevice.id",
+        "minevice.net"
+    ],
+    "primaryAddress": "minevice.id",
+    "minecraftVersions": [
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#F5AA16",
+    "secondaryColor": "#070201",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://minevice.id",
+    "store": "https://store.minevice.id",
+    "socials": {
+        "discord": "https://discord.gg/GHDuTMYRHY"
+    }
+}
