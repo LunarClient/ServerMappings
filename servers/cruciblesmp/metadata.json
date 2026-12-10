@@ -1,0 +1,52 @@
+{
+    "id": "cruciblesmp",
+    "name": "CrucibleSMP",
+    "description": "Economy survival SMP with raiding and PvP. Java, Bedrock and cracked welcome",
+    "addresses": [
+        "cruciblesmp.net",
+        "getcrucible.dev"
+    ],
+    "primaryAddress": "play.cruciblesmp.net",
+    "minecraftVersions": [
+        "1.7.*",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#3F83F2",
+    "secondaryColor": "#82B8FF",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP",
+        "Competitive",
+        "Anarchy"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://cruciblesmp.net",
+    "store": "https://store.cruciblesmp.net",
+    "socials": {
+        "discord": "https://discord.gg/cruciblesmp"
+    },
+    "compliance": {
+        "support": "https://support.cruciblesmp.net"
+    },
+    "crossplay": true,
+    "offline": true
+}
