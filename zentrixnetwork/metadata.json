@@ -1,15 +1,18 @@
 {
-  "id": "zentrixnetwork",
-  "name": "Zentrix Network",
-  "description": "Survival, Lifesteal and PvP realms with a custom economy",
-  "addresses": ["zentrixnetwork.fun"],
-  "primaryAddress": "play.zentrixnetwork.fun",
-  "minecraftVersions": ["1.21.*", "26.*"],
-  "primaryMinecraftVersion": "1.21.11",
-  "primaryLanguage": "en",
-  "languages": ["en"],
-  "primaryRegion": "AS",
-  "regions": ["AS", "EU", "NA"],
-  "gameTypes": ["Survival", "PvP", "Lifesteal"],
-  "crossplay": true
+    "id": "zentrixnetwork",
+    "name": "Zentrix Network",
+    "description": "Survival, Lifesteal and PvP realms with a custom economy",
+    "addresses": ["zentrixnetwork.fun"],
+    "primaryAddress": "play.zentrixnetwork.fun",
+    "minecraftVersions": ["1.21.*", "26.*"],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#55FFFF",
+    "secondaryColor": "#FFFFFF",
+    "primaryRegion": "AS",
+    "regions": ["AS", "EU", "NA"],
+    "gameTypes": ["Survival", "PvP", "Lifesteal"],
+    "crossplay": true,
+    "socials": {
+        "discord": "https://discord.com/invite/kkkZeuZq5C"
+    }
 }
