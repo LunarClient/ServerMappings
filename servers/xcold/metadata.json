@@ -8,12 +8,14 @@
         "xcold.net"
     ],
     "primaryAddress": "xcold.net",
-    "primaryColor": "#0000AA",
-    "secondaryColor": "#5555FF",
+    "primaryColor": "#F3111C",
+    "secondaryColor": "#FF003C",
     "minecraftVersions": [
-        "1.20.*"
+        "1.21.11",
+        "26.3",
+        "26.2"
     ],
-    "primaryMinecraftVersion": "1.20.1",
+    "primaryMinecraftVersion": "1.21.11",
     "primaryRegion": "EU",
     "regions": [
         "EU"
