@@ -6,7 +6,9 @@
     "description": "Become the best player by grinding for loot and fighting others!",
     "addresses": [
         "bagelsmp.com",
-        "bagelsmp.org"
+        "bagelsmp.org",
+        "baglesmp.com",
+        "baglesmp.net"
     ],
     "primaryAddress": "bagelsmp.com",
     "primaryColor": "#F7A64A",
@@ -30,8 +32,10 @@
     "primaryGameType": "Survival",
     "gameTypes": [
         "Survival",
+        "Crystal PvP",
+        "Open World",
         "PvP",
-        "Open World"
+        "Hardcore"
     ],
     "socials": {
         "twitter": "BagelSMP",
