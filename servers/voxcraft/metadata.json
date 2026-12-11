@@ -5,8 +5,7 @@
     "store": "https://tienda.voxcraft.us/",
     "description": "Spanish Minecraft network with unique survival, skyblock and PvP experiences.",
     "addresses": [
-        "voxcraft.us",
-        "mc.voxcraft.us"
+        "voxcraft.us"
     ],
     "primaryAddress": "mc.voxcraft.us",
     "primaryColor": "#f6de11",
