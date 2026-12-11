@@ -21,19 +21,37 @@ jobs:
       dry: ${{ steps.filter.outputs.dry }}
     steps:
       - name: Checkout from Github
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
 
       - name: Determine Changes
-        uses: dorny/paths-filter@v3
         id: filter
-        with:
-          list-files: json
-          filters: |
-            servers:
-              - added|modified|deleted: 'servers/**'
-            dry:
-              - added|modified|deleted: '.scripts/**'
-              - added|modified|deleted: '.github/**'
+        env:
+          BEFORE: ${{ github.event_name == 'push' && github.event.before || '' }}
+        run: |
+          # Pull requests check out the merge commit, whose first parent is the base.
+          # Other events without a usable push base compare against the last commit.
+          base=HEAD^
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != 0000000000000000000000000000000000000000 ] \
+            && git fetch --quiet --depth=1 origin "$BEFORE"; then
+            base=$BEFORE
+          fi
+          echo "Comparing $(git rev-parse HEAD) against $(git rev-parse "$base")"
+
+          servers_files=$(git diff -z --no-renames --name-only "$base" HEAD -- servers/ \
+            | python3 -c 'import json, sys; print(json.dumps([f for f in sys.stdin.read().split("\0") if f], separators=(",", ":")))')
+          servers=false
+          [ "$servers_files" != "[]" ] && servers=true
+          dry=false
+          git diff --quiet --no-renames "$base" HEAD -- .scripts/ .github/ || dry=true
+
+          echo "servers: $servers, dry: $dry"
+          {
+            echo "servers=$servers"
+            echo "servers_files=$servers_files"
+            echo "dry=$dry"
+          } >> "$GITHUB_OUTPUT"
 
   validate-servers:
     name: Validate Servers
@@ -48,19 +66,19 @@ jobs:
       # cannot alter the validator (e.g. fabricating pr_results.json as
       # "ready") to bypass validation in the trusted feedback workflow.
       - name: Checkout trusted base
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.base.ref || github.ref }}
 
       - name: Checkout PR contents (untrusted)
         if: github.event_name == 'pull_request'
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           path: pr-contents
 
       - name: Setup Python 3.x
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.x"
 
@@ -77,13 +95,14 @@ jobs:
           --inactive_schema "${GITHUB_WORKSPACE}/inactive.schema.json" \
           --no-validate_inactive
         env:
+          BASE_SERVERS_DIR: ${{ github.event_name == 'pull_request' && format('{0}/servers', github.workspace) || '' }}
           PR_ID: ${{ github.event.pull_request.number }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USE_ARGS: "true"
 
       - name: Upload validation results
         if: always() && github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pr-results
           path: pr-contents/pr_results.json
@@ -106,7 +125,7 @@ jobs:
 
     steps:
       - name: Checkout from GitHub
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Refuse to publish an older index
         run: |
@@ -133,7 +152,7 @@ jobs:
           echo "Publishing ${SOURCE_COMMITTED_AT} over ${LIVE_COMMITTED_AT}."
 
       - name: Setup Python 3.x
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.x"
 
@@ -147,7 +166,7 @@ jobs:
         run: mkdir -p ServerMappings/locales/ && touch ServerMappings/locales/en_US.json
 
       - name: Download translations from Crowdin
-        uses: crowdin/github-action@v2
+        uses: crowdin/github-action@c056ce8775da27bb0648edc1b2164349b2a25cc0 # v3.6.1
         with:
           command: "download"
           command_args: "--source ServerMappings/locales/en_US.json --translation ServerMappings/locales/%locale%.json --export-only-approved"
@@ -192,7 +211,7 @@ jobs:
           --no-include_inactive
 
       - name: Sync to Crowdin
-        uses: crowdin/github-action@v2
+        uses: crowdin/github-action@c056ce8775da27bb0648edc1b2164349b2a25cc0 # v3.6.1
         with:
           upload_sources: true
           upload_translations: false
