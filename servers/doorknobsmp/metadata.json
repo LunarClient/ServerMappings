@@ -1,0 +1,29 @@
+{
+  "id": "doorknobsmp",
+  "name": "Doorknob SMP",
+  "description": "Survival, PvP, auctions and hidden stashes.",
+  "addresses": [
+    "doorknobsmp.lol"
+  ],
+  "primaryAddress": "doorknobsmp.lol",
+  "minecraftVersions": [
+    "1.21.11"
+  ],
+  "primaryMinecraftVersion": "1.21.11",
+  "gameTypes": [
+    "Survival",
+    "PvP"
+  ],
+  "primaryGameType": "Survival",
+  "primaryColor": "#DF87B0",
+  "secondaryColor": "#79C8C0",
+  "primaryLanguage": "en",
+  "languages": [
+    "en"
+  ],
+  "primaryRegion": "NA",
+  "regions": [
+    "NA"
+  ],
+  "crossplay": true
+}
