@@ -1,0 +1,33 @@
+{
+    "id": "revonmc",
+    "name": "RevonMC",
+    "description": "Competitive Minecraft BoxPvP network with custom gear and arenas.",
+    "addresses": [
+        "revonmc.xyz"
+    ],
+    "primaryAddress": "play.revonmc.xyz",
+    "minecraftVersions": [
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.21.4",
+    "primaryColor": "#A800FF",
+    "secondaryColor": "#FFD700",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "BoxPvP"
+    ],
+    "primaryGameType": "BoxPvP",
+    "store": "https://store.revonmc.xyz/"
+}
