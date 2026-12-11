@@ -13,9 +13,9 @@
     "primaryMinecraftVersion": "1.7.10",
     "primaryColor": "#e61919",
     "secondaryColor": "#ffffff",
-    "primaryLanguage": "pt",
+    "primaryLanguage": "pt-BR",
     "languages": [
-        "pt"
+        "pt-BR"
     ],
     "primaryRegion": "SA",
     "regions": [
