@@ -1,0 +1,30 @@
+{
+    "id": "forgemc_fr",
+    "name": "ForgeMC",
+    "description": "A survival server based on TheForge game mode.",
+    "addresses": [
+        "forgemc.fr"
+    ],
+    "primaryAddress": "play.forgemc.fr",
+    "minecraftVersions": [
+        "26.2"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#FDEB6F",
+    "secondaryColor": "#FDEB6F",
+    "primaryLanguage": "fr",
+    "languages": [
+        "fr"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "website": "https://www.forgemc.fr",
+    "socials": {
+        "discord": "https://discord.gg/forgemc"
+    }
+}
