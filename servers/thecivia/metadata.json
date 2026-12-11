@@ -1,0 +1,44 @@
+{
+    "id": "thecivia",
+    "name": "TheCivia",
+    "description": "Czech survival with custom bosses, dungeons, lands and quests",
+    "addresses": [
+        "thecivia.net",
+        "thecivia.cz"
+    ],
+    "primaryAddress": "play.thecivia.net",
+    "minecraftVersions": [
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#ff002e",
+    "secondaryColor": "#c8ccd0",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvE",
+        "Open World"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://thecivia.net",
+    "store": "https://thecivia.net/obchod",
+    "wiki": "https://thecivia.net/wiki",
+    "compliance": {
+        "privacyPolicy": "https://thecivia.net/ochrana-udaju",
+        "termsOfService": "https://thecivia.net/podminky-obchodu",
+        "rules": "https://thecivia.net/pravidla"
+    },
+    "socials": {
+        "discord": "https://discord.gg/ztpmAFRynG",
+        "youtube": "@theciviaofficial",
+        "instagram": "theciviaofficial",
+        "tiktok": "@theciviaofficial"
+    },
+    "crossplay": false,
+    "offline": true
+}
