@@ -3,9 +3,9 @@
     "name": "UHC Private",
     "description": "Private UHC Server",
     "addresses": [
-        "luuc.fr"
+        "uhc.luuc.fr"
     ],
-    "primaryAddress": "luuc.fr",
+    "primaryAddress": "uhc.luuc.fr",
     "primaryColor": "#44a1e3",
     "secondaryColor": "#a854de",
     "minecraftVersions": [
