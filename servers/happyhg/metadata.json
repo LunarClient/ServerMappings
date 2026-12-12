@@ -1,0 +1,71 @@
+{
+    "id": "happyhg",
+    "name": "Happy-HG",
+    "description": "150+ parkour courses, SkyBlock, RPG Survival and minigames",
+    "addresses": [
+        "happy-hg.com",
+        "happy-hg.net"
+    ],
+    "primaryAddress": "mc.happy-hg.com",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#f3ca78",
+    "secondaryColor": "#1a202b",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Parkour",
+        "Minigames",
+        "Skyblock",
+        "Survival",
+        "Creative",
+        "KitPvP",
+        "PvP"
+    ],
+    "primaryGameType": "Parkour",
+    "website": "https://happy-hg.com",
+    "store": "https://store.happy-hg.com",
+    "votingLinks": [
+        "https://www.curseforge.com/servers/minecraft/game/happy-hg/vote",
+        "https://minecraftservers.org/vote/697064",
+        "https://topminecraftservers.org/vote/44991",
+        "https://minecraft-mp.com/server/41571/vote/",
+        "https://minecraftpocket-servers.com/server/134854/vote/",
+        "https://minecraft.buzz/vote/happy-hg"
+    ],
+    "compliance": {
+        "rules": "https://rules.happy-hg.com"
+    },
+    "socials": {
+        "discord": "https://discord.com/invite/8zRjuZU"
+    },
+    "crossplay": true
+}
