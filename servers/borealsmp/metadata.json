@@ -1,0 +1,33 @@
+{
+    "id": "borealsmp",
+    "name": "BorealSMP",
+    "description": "Experience CPvP gameplay on BorealSMP.",
+    "addresses": [
+        "borealsmp.net",
+        "borealsmp.eu"
+    ],
+    "primaryAddress": "borealsmp.net",
+    "primaryColor": "#00B7FF",
+    "secondaryColor": "#4376FF",
+    "minecraftVersions": [
+        "1.21.11",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryGameType": "Survival",
+    "gameTypes": [
+        "Survival",
+        "Casual",
+        "PvP"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/RPrFAz8ag3"
+    }
+}
+

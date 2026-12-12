@@ -1,30 +1,27 @@
 {
     "id": "mcexp",
     "name": "MCEXP",
-    "website": "https://minecraftexperience.it/",
+    "website": "https://www.mcexp.it/",
     "store": "https://shop.minecraftexperience.it/",
+    "description": "Build a kingdom with friends, claim land and explore dungeons on MCEXP Kingdoms.",
     "addresses": [
-        "minecraftexperience.it"
+        "minecraftexperience.it",
+        "mcexp.it"
     ],
-    "primaryAddress": "mc.minecraftexperience.it",
+    "primaryAddress": "play.mcexp.it",
     "primaryColor": "#fbe135",
     "secondaryColor": "#000000",
     "minecraftVersions": [
-        "1.8.*",
-        "1.12.*",
-        "1.16.*",
-        "1.17.*",
-        "1.18.*",
-        "1.19.*"
+        "1.21.11",
+        "26.3"
     ],
-    "primaryMinecraftVersion": "1.19.4",
+    "primaryMinecraftVersion": "26.3",
     "primaryRegion": "EU",
     "regions": [
         "EU"
     ],
     "gameTypes": [
-        "Skyblock",
-        "Roleplay"
+        "Survival"
     ],
     "socials": {
         "discord": "https://discord.com/invite/XPqSg7SKRg",

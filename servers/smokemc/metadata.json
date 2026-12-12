@@ -1,0 +1,29 @@
+{
+    "id": "smokemc",
+    "name": "SmokeMC",
+    "description": "Spanish-speaking OP Survival server",
+    "addresses": [
+        "smokemc.net"
+    ],
+    "primaryAddress": "play.smokemc.net",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "gameTypes": [
+        "Survival",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "primaryColor": "#FF0000",
+    "secondaryColor": "#FFFFFF",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "website": "https://smokemc.net",
+    "store": "https://store.smokemc.net",
+    "socials": {
+        "discord": "https://discord.gg/DPs4p3EXXJ"
+    }
+}

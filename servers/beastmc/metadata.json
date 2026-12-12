@@ -1,34 +1,34 @@
+
 {
-  "id": "beastmc",
-  "name": "BeastMC Network",
-  "website": "https://www.beastmc.us",
-  "store": "https://www.beastmc.us/tienda",
-  "addresses": [
-    "beastmc.us"
-  ],
-  "primaryAddress": "beastmc.us",
-  "primaryColor": "#FF0000",
-  "secondaryColor": "#FF6B6B",
-  "minecraftVersions": [
-    "1.7.*",
-    "1.8.*",
-    "1.12.*",
-    "1.16.*",
-    "1.17.*",
-    "1.18.*",
-    "1.19.*",
-    "1.20.*",
-    "1.21.*",
-    "26.*"
-  ],
-  "primaryMinecraftVersion": "26.2",
-  "gameTypes": [
-    "PvP"
-  ],
-  "socials": {
-    "twitter": "BeastMCNW",
-    "discord": "https://discord.gg/yA2FdZuAQj"
-  }
-
+    "id": "beastmc",
+    "name": "BeastMC Network",
+    "description": "Test your combat skills on BeastMC Network.",
+    "website": "https://www.beastmc.us",
+    "store": "https://www.beastmc.us/tienda",
+    "addresses": [
+        "beastmc.us"
+    ],
+    "primaryAddress": "beastmc.us",
+    "primaryColor": "#FF0000",
+    "secondaryColor": "#FF6B6B",
+    "minecraftVersions": [
+        "1.7.*",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "gameTypes": [
+        "PvP"
+    ],
+    "socials": {
+        "twitter": "BeastMCNW",
+        "discord": "https://discord.gg/yA2FdZuAQj"
+    }
 }
-

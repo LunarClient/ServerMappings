@@ -13,13 +13,10 @@
     "minecraftVersions": [
         "1.7.*",
         "1.8.*",
-        "1.12.*",
-        "1.16.*",
-        "1.17.*",
-        "1.18.*",
-        "1.19.*",
-        "1.20.*",
-        "1.21.*"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
     "primaryMinecraftVersion": "1.8.9",
     "crossplay": false,
@@ -31,18 +28,24 @@
     "languages": [
         "en"
     ],
+    "primaryGameType": "PvP",
     "gameTypes": [
         "PvP",
-        "UHC"
+        "Soup PvP",
+        "UHC",
+        "Competitive",
+        "Practice",
+        "Minigames",
+        "Casual"
     ],
     "socials": {
         "twitter": "PvPRivalsNet",
         "discord": "https://discord.gg/pvprivals"
     },
-    "votingLinks": [
-        "https://de.namemc.com/server/pvpgym.net?q=pvprivals.net"
-    ],
     "compliance": {
         "rules": "https://pvprivals.net/rules"
-    }
+    },
+    "votingLinks": [
+        "https://de.namemc.com/server/pvpgym.net?q=pvprivals.net"
+    ]
 }
