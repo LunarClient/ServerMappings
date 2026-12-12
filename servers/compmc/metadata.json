@@ -1,0 +1,41 @@
+{
+    "id": "compmc",
+    "name": "CompMC",
+    "description": "Ranked Bed Wars and Duels. Climb the ELO ladder on CompMC.",
+    "addresses": [
+        "compmc.net"
+    ],
+    "primaryAddress": "compmc.net",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#7E9CC4",
+    "secondaryColor": "#0A0D15",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "primaryGameType": "Competitive",
+    "gameTypes": [
+        "Competitive",
+        "Minigames",
+        "PvP",
+        "Practice"
+    ],
+    "website": "https://compmc.net",
+    "store": "https://compmc.net/store",
+    "compliance": {
+        "privacyPolicy": "https://compmc.net/privacy",
+        "termsOfService": "https://compmc.net/terms",
+        "support": "https://compmc.net/support"
+    },
+    "socials": {
+        "discord": "https://discord.gg/rankedbw"
+    },
+    "crossplay": false
+}
