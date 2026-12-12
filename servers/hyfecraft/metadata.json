@@ -1,7 +1,7 @@
 {
     "id": "hyfecraft",
     "name": "HyfeCraft",
-    "description": "Protect The Core (PTC) server",
+    "description": "Protect The Core (PTC), SkyWars, FullPvP and Survival",
     "addresses": [
         "hyfecraft.com"
     ],
@@ -31,7 +31,10 @@
     "primaryGameType": "Minigames",
     "crossplay": false,
     "offline": true,
+    "website": "https://tienda.hyfecraft.com",
+    "store": "https://tienda.hyfecraft.com",
     "socials": {
+        "discord": "https://discord.com/invite/r3Eqm36rkP",
         "facebook": "hyfecraft"
     }
 }
