@@ -29,6 +29,8 @@
     "website": "https://taigauhc.fr",
     "store": "https://taigauhc.fr/store/",
     "compliance": {
+        "privacyPolicy": "https://taigauhc.fr/confidentialite/",
+        "termsOfService": "https://taigauhc.fr/cgv/",
         "rules": "https://taigauhc.fr/rules/",
         "support": "https://taigauhc.fr/support/"
     },
