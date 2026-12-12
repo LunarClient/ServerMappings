@@ -1,0 +1,39 @@
+{
+    "id": "nayoxmc",
+    "name": "NayoxMC",
+    "description": "Experience competitive BedWars, exciting minigames.",
+    "addresses": [
+        "nayoxmc.ir"
+    ],
+    "primaryAddress": "play.nayoxmc.ir",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#00b4ff",
+    "secondaryColor": "#3b96be",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "PvP",
+        "Minigames"
+    ],
+    "primaryGameType": "PvP",
+    "socials": {
+        "discord": "https://discord.gg/3EQEEwfXc3",
+        "youtube": "@NayoxMC"
+    }
+}
