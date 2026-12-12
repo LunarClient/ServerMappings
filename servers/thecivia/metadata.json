@@ -28,11 +28,15 @@
     "website": "https://thecivia.net",
     "store": "https://thecivia.net/obchod",
     "wiki": "https://thecivia.net/wiki",
+    "votingLinks": [
+        "https://www.minecraft-list.cz/server/thecivia"
+    ],
     "compliance": {
         "privacyPolicy": "https://thecivia.net/ochrana-udaju",
         "termsOfService": "https://thecivia.net/podminky-obchodu",
         "rules": "https://thecivia.net/pravidla"
     },
+    "presentationVideo": "b2clXBDSs3c",
     "socials": {
         "discord": "https://discord.gg/ztpmAFRynG",
         "youtube": "@theciviaofficial",
