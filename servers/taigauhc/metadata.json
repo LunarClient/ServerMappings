@@ -1,0 +1,40 @@
+{
+    "id": "taigauhc",
+    "name": "TaigaUHC",
+    "description": "French UHC with secret roles, hosted games and classic 1.8 PvP",
+    "addresses": [
+        "taigauhc.fr"
+    ],
+    "primaryAddress": "play.taigauhc.fr",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryLanguage": "fr",
+    "languages": [
+        "fr"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "UHC",
+        "PvP"
+    ],
+    "primaryGameType": "UHC",
+    "crossplay": false,
+    "primaryColor": "#2f9a55",
+    "secondaryColor": "#101216",
+    "website": "https://taigauhc.fr",
+    "store": "https://taigauhc.fr/store/",
+    "compliance": {
+        "privacyPolicy": "https://taigauhc.fr/confidentialite/",
+        "termsOfService": "https://taigauhc.fr/cgv/",
+        "rules": "https://taigauhc.fr/rules/",
+        "support": "https://taigauhc.fr/support/"
+    },
+    "socials": {
+        "discord": "https://discord.gg/t3Gx5fvcbt"
+    }
+}
