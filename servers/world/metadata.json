@@ -44,5 +44,6 @@
     "socials": {
         "discord": "https://discord.gg/HB55UMHyeM"
     },
-    "crossplay": true
+    "crossplay": true,
+    "offline": true
 }
