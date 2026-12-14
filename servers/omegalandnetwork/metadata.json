@@ -1,0 +1,42 @@
+{
+    "id": "omegalandnetwork",
+    "name": "OmegaLand",
+    "description": "Network de Minecraft con la modalidad Survival OP en la 1.21.11",
+    "addresses": [
+        "omegaland.club"
+    ],
+    "primaryAddress": "omegaland.club",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#00aaff",
+    "secondaryColor": "#0062ff",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "NA",
+        "SA"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival",
+    "store": "https://tienda.omegaland.club/",
+    "socials": {
+        "discord": "https://discord.com/invite/vdXUSN3AqB",
+        "youtube": "@omegalandnetwork"
+    },
+    "tebexStore": {
+        "background": {
+            "lowerColor": "#00b3ff",
+            "upperColor": "#00b3ff"
+        }
+    }
+}
