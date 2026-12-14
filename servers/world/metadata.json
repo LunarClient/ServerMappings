@@ -1,0 +1,48 @@
+{
+    "id": "world",
+    "name": "WORLD",
+    "description": "pve, pvp, dungeon, pet",
+    "addresses": [
+        "worldpvp.com.br"
+    ],
+    "primaryAddress": "worldpvp.com.br",
+    "minecraftVersions": [
+        "1.7.*",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#8a2be2",
+    "secondaryColor": "#30105c",
+    "primaryLanguage": "pt-BR",
+    "languages": [
+        "pt-BR",
+        "pt-PT"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "gameTypes": [
+        "Competitive",
+        "Adventure",
+        "PvE",
+        "PvP"
+    ],
+    "primaryGameType": "Competitive",
+    "website": "https://worldpvp.com.br",
+    "store": "https://worldpvp.com.br",
+    "socials": {
+        "discord": "https://discord.gg/HB55UMHyeM"
+    },
+    "crossplay": true
+}
