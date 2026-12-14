@@ -1,11 +1,12 @@
 {
     "id": "borealsmp",
     "name": "BorealSMP",
-    "description": "Experience CartPvP gameplay on BorealSMP.",
+    "description": "Experience CPvP gameplay on BorealSMP.",
     "addresses": [
+        "borealsmp.net",
         "borealsmp.eu"
     ],
-    "primaryAddress": "borealsmp.eu",
+    "primaryAddress": "borealsmp.net",
     "primaryColor": "#00B7FF",
     "secondaryColor": "#4376FF",
     "minecraftVersions": [
@@ -26,7 +27,7 @@
         "PvP"
     ],
     "socials": {
-        "discord": "https://discord.gg/9ARZG5hrGE"
+        "discord": "https://discord.gg/RPrFAz8ag3"
     }
 }
 
