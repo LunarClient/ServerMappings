@@ -1,7 +1,7 @@
 {
     "id": "world",
     "name": "WORLD",
-    "description": "pve, pvp, dungeon, pet",
+    "description": "Explore dungeons, battle other players and collect pets.",
     "addresses": [
         "worldpvp.com.br"
     ],
