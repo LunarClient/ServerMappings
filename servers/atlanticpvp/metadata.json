@@ -1,5 +1,5 @@
-{
-    "id": "atlanticpvp",
+8{
+   "id": "atlanticpvp",
     "name": "AtlanticPvP Network",
     "description": "Join Atlantic PvP today, grind, fight and have fun in our BoxPvP mode!",
     "addresses": [
@@ -28,5 +28,6 @@
     ],
     "socials": {
         "discord": "https://discord.gg/qRWFtDEN4Y",
+        "website": "https://atlanticpvp.club"
     }
 }
