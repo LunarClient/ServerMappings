@@ -1,0 +1,24 @@
+{
+    "id": "cronosmc",
+    "name": "Cronosmc",
+    "description": "Custom Minecraft server experience on 1.21.11",
+    "addresses": [
+        "play.cronosmc.it"
+    ],
+    "primaryAddress": "play.cronosmc.it",
+    "minecraftVersions": [
+        "1.21.11"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#FF8C1A",
+    "secondaryColor": "#FFB833",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival",
+    "crossplay": false
+}
