@@ -1,0 +1,44 @@
+{
+    "id": "oltsusmp",
+    "name": "OltsuSMP",
+    "description": "A Finnish economy smp made by @oltsuu in youtube",
+    "addresses": [
+        "oltsusmp.fi"
+    ],
+    "primaryAddress": "play.oltsusmp.fi",
+    "minecraftVersions": [
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.1.2",
+    "primaryColor": "#3606bc",
+    "secondaryColor": "#d69200",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://oltsusmp-shop.tebex.io/",
+    "store": "https://oltsusmp-shop.tebex.io/",
+    "socials": {
+        "discord": "https://discord.gg/cYWuEWkWDJ",
+        "youtube": "@oltsuu",
+        "tiktok": "@oltsusmp"
+    },
+    "tebexStore": {
+        "background": {
+            "lowerColor": "#0d1f54",
+            "upperColor": "#bb9407"
+        }
+    }
+}
