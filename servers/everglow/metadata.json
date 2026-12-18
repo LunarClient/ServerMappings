@@ -1,7 +1,7 @@
 {
     "id": "everglow",
     "name": "EverGlow Network",
-    "description": "Generator islands and a Survival SMP with clans - on Java and Bedrock",
+    "description": "Generator islands (Gens) and factory building (Sparks) - Java & Bedrock",
     "addresses": [
         "everglow.network"
     ],
@@ -29,15 +29,17 @@
         "EU"
     ],
     "gameTypes": [
-        "Tycoon",
-        "Survival"
+        "Tycoon"
     ],
     "primaryGameType": "Tycoon",
+    "website": "https://everglow.network",
     "compliance": {
-        "privacyPolicy": "https://admin.everglow.network/legal#privacy"
+        "privacyPolicy": "https://rules.everglow.network/#privacy",
+        "termsOfService": "https://rules.everglow.network/#terms",
+        "rules": "https://rules.everglow.network/"
     },
     "socials": {
-        "discord": "https://discord.gg/everglownetwork",
+        "discord": "https://discord.gg/fPXz8hZWCx",
         "tiktok": "@everglownetwork"
     },
     "crossplay": true
