@@ -1,0 +1,19 @@
+{
+  "id": "lunarhub",
+  "name": "LunarHUB",
+  "description": "Polish network with ChunkBlock - expand your island chunk by chunk.",
+  "addresses": ["lunarhub.pl"],
+  "primaryAddress": "lunarhub.pl",
+  "gameTypes": ["Skyblock"],
+  "primaryGameType": "Skyblock",
+  "primaryColor": "#C77DFF",
+  "secondaryColor": "#FF3DF5",
+  "minecraftVersions": ["1.21.11"],
+  "primaryMinecraftVersion": "1.21.11",
+  "languages": ["pl"],
+  "primaryLanguage": "pl",
+  "regions": ["EU"],
+  "primaryRegion": "EU",
+  "website": "https://lunarhub.pl/",
+  "crossplay": false
+}
