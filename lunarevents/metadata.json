@@ -1,0 +1,37 @@
+{
+    "id": "lunarevents",
+    "name": "LunarEvents",
+    "description": "A event server of lunarevents",
+    "addresses": [
+        "dawn.gg"
+    ],
+    "primaryAddress": "lunarevents.play.dawn.gg",
+    "minecraftVersions": [
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#723737",
+    "secondaryColor": "#ff0000",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "SA",
+        "EU",
+        "AF",
+        "AS",
+        "OC"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP"
+    ],
+    "primaryGameType": "Survival"
+}
