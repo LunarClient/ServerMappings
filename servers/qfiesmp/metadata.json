@@ -8,13 +8,15 @@
   "primaryAddress": "qfiesmp.in",
   "primaryRegion": "AS",
   "regions": ["AS"],
-  "minecraftVersions": ["1.21.*"],
+  "minecraftVersions": ["1.21.*", "26.*"],
   "primaryMinecraftVersion": "1.21",
   "primaryColor": "#3498DB",
   "secondaryColor": "#000000",
-  "gameTypes": ["Survival"],
+  "gameTypes": ["Survival", "Anarchy", "PvP"],
   "website": "https://qfiesmp.in",
+  "store": "https://qfiesmp.in/shop"
   "socials": {
-    "discord": "https://discord.gg/t83ETgWzFc"
+    "discord": "https://discord.gg/t83ETgWzFc",
+    "instagram": "qfiesmp.in"
   }
 }
