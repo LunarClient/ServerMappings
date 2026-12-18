@@ -1,0 +1,42 @@
+{
+    "id": "beedom",
+    "name": "Beedom Network",
+    "description": "Competitive PvP network with Practice duels, tournaments, UHC, and FFA.",
+    "addresses": [
+        "beedom.net"
+    ],
+    "primaryAddress": "sa.beedom.net",
+    "minecraftVersions": [
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#DFBE71",
+    "secondaryColor": "#8D3332",
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN",
+        "en"
+    ],
+    "primaryGameType": "Practice",
+    "gameTypes": [
+        "Practice",
+        "UHC",
+        "PvP",
+        "Crystal PvP",
+        "Competitive"
+    ],
+    "store": "https://beedom.buycraft.net/",
+    "socials": {
+        "discord": "https://discord.gg/ccEBenGcpS"
+    },
+    "crossplay": false,
+    "offline": true
+}
