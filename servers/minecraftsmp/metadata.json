@@ -1,0 +1,12 @@
+{
+  "id": "minecraftsmp",
+  "name": "Minecraft SMP",
+  "description": "Survival-SMP mit Winter Season",
+  "addresses": ["5.83.134.18"],
+  "primaryAddress": "5.83.134.18",
+  "primaryLanguage": "de",
+  "languages": ["de"],
+  "primaryRegion": "EU",
+  "regions": ["EU"],
+  "crossplay": false
+}
