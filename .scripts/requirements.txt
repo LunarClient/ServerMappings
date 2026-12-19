@@ -1,6 +1,7 @@
 Pillow
 webptools
 jsonschema
-mcstatus
+dnspython
 requests
 tld
+langdetect

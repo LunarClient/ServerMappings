@@ -1,0 +1,41 @@
+{
+    "id": "paradoxmc",
+    "name": "ParadoxMC",
+    "description": "Italian Minecraft network with Survival, DayZ, Stirpe and Paradox modes",
+    "addresses": [
+        "paradoxmc.it"
+    ],
+    "primaryAddress": "play.paradoxmc.it",
+    "minecraftVersions": [
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#A855F7",
+    "secondaryColor": "#22D3EE",
+    "primaryLanguage": "it",
+    "languages": [
+        "it",
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvE",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://paradoxmc.it",
+    "store": "https://paradoxmc.it/store.html",
+    "compliance": {
+        "rules": "https://paradoxmc.it/regole.html"
+    },
+    "socials": {
+        "discord": "https://discord.gg/9vmgfHEM3M"
+    },
+    "offline": true
+}

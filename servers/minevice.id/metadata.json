@@ -1,0 +1,44 @@
+{
+    "id": "minevice.id",
+    "name": "Minevice.id",
+    "description": "A Brand New Anarchy Experience | 1.21.1 - 26.3 | Bedrock Compatible |",
+    "addresses": [
+        "minevice.id",
+        "minevice.net"
+    ],
+    "primaryAddress": "minevice.id",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#ffae00",
+    "secondaryColor": "#a86200",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "Crystal PvP",
+        "PvP",
+        "Anarchy",
+        "Factions",
+        "Competitive"
+    ],
+    "primaryGameType": "Crystal PvP",
+    "store": "https://store.minevice.id/",
+    "votingLinks": [
+        "https://minecraft-mp.com/server/367713/vote/"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/MYrfWcVf8m",
+        "youtube": "@ayoncakra",
+        "tiktok": "@mineviceid"
+    }
+}

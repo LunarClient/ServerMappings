@@ -1,15 +1,17 @@
 {
     "id": "sghq",
-    "name": "SGHQ Network",
-    "website": "https://sghq.eu",
-    "store": "https://shop.sghq.eu",
-    "description": "Classic Survival Games and PvP Minigames",
+    "name": "Aurix Network",
+    "website": "https://aurix.rip",
+    "store": "https://survivalgam.es/store",
+    "description": "Classic Survival Games, UHC, and competitive PvP.",
     "addresses": [
-        "sghq.eu"
+        "sghq.eu",
+        "survivalgam.es",
+        "aurix.rip"
     ],
-    "primaryAddress": "sghq.eu",
-    "primaryColor": "#FFAA00",
-    "secondaryColor": "#FF6600",
+    "primaryAddress": "aurix.rip",
+    "primaryColor": "#dfbb78",
+    "secondaryColor": "#171c16",
     "minecraftVersions": [
         "1.7.*",
         "1.8.*"
@@ -26,6 +28,6 @@
         "UHC"
     ],
     "socials": {
-        "discord": "https://discord.gg/sghq"
+        "discord": "https://discord.gg/G7cS2WBhgv"
     }
 }
