@@ -8,7 +8,7 @@
   "primaryAddress": "wickpvp.cc",
   "gameTypes": [
     "HCF",
-    "Pratice"
+    "Practice"
   ],
   "primaryGameType": "HCF",
   "primaryColor": "#99FFEE",
@@ -29,7 +29,7 @@
   "store": "https://store.wickpvp.cc",
   "socials": {
     "twitter": "WickHCF",
-    "discord": "discord.wickpvp.cc"
+    "discord": "https://discord.gg/XTvwQrQkFP"
   },
   "offline": true,
   "crossplay": false
