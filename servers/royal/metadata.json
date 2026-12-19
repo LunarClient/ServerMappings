@@ -1,0 +1,40 @@
+{
+    "id": "royal",
+    "name": "Royal Network",
+    "description": "A Spanish Capture The Wool community expanding to more game modes.",
+    "addresses": [
+        "royalctw.club"
+    ],
+    "primaryAddress": "play.royalctw.club",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#F52F2F",
+    "secondaryColor": "#F0E6E6",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Minigames",
+        "PvP",
+        "Survival"
+    ],
+    "primaryGameType": "Minigames",
+    "store": "https://royal-network.tebex.store/",
+    "socials": {
+        "discord": "https://discord.gg/hyq6KNzVXM"
+    },
+    "crossplay": false,
+    "offline": true
+}
