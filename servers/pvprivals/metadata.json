@@ -16,9 +16,10 @@
         "1.21.*",
         "26.1.*",
         "26.2.*",
-        "26.3.*"
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "1.8.9",
+    "primaryMinecraftVersion": "26.4.1",
     "crossplay": false,
     "primaryRegion": "EU",
     "regions": [
@@ -32,6 +33,7 @@
     "gameTypes": [
         "PvP",
         "Soup PvP",
+        "Crystal PvP",
         "UHC",
         "Competitive",
         "Practice",
