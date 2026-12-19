@@ -1,7 +1,7 @@
 {
     "id": "empyrealnetwork",
     "name": "Empyreal Network",
-    "description": "Server Survival Custom",
+    "description": "Custom Survival with clans, quests, pets and events",
     "addresses": [
         "empyrealmc.net"
     ],
@@ -31,10 +31,10 @@
     "primaryGameType": "Survival",
     "store": "https://tienda.empyrealmc.net/",
     "votingLinks": [
-        "https://mineservidores.com/servidor/empyreal-network",
-        "https://topminecraftservers.org/server/45099",
-        "https://minecraft-mp.com/server/367368/vote/",
-        "https://minecraftservers.org/vote/696634",
+        "https://minecraft.buzz/server/empyreal-network",
+        "https://minecraftbestservers.com/server-empyreal.7370",
+        "https://minecraft-mp.com/server-s367368",
+        "https://minecraftservers.org/server/696634",
         "https://topg.org/minecraft-servers/server-689113"
     ],
     "compliance": {
@@ -51,5 +51,6 @@
             "lowerColor": "#3188cd",
             "upperColor": "#5fd2e2"
         }
-    }
+    },
+    "crossplay": true
 }
