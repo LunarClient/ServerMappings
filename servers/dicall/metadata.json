@@ -1,0 +1,40 @@
+{
+    "id": "dicall",
+    "name": "Dicall",
+    "description": "Practice PvP on 1.21+ with ranked duels, custom kits and party fights",
+    "addresses": [
+        "dicall.ir"
+    ],
+    "primaryAddress": "dicall.ir",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#6a3df0",
+    "secondaryColor": "#ffaa00",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "Practice",
+        "PvP",
+        "Competitive",
+        "Crystal PvP"
+    ],
+    "primaryGameType": "Practice",
+    "website": "https://dicall.ir",
+    "store": "https://dicall.ir",
+    "socials": {
+        "discord": "https://discord.gg/AR8Sgbf5sV"
+    },
+    "crossplay": false,
+    "offline": true
+}
