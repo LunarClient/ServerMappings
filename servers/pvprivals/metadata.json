@@ -16,14 +16,14 @@
         "1.21.*",
         "26.1.*",
         "26.2.*",
-        "26.3.*",
-        "26.4.*"
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "26.4.1",
+    "primaryMinecraftVersion": "26.2",
     "crossplay": false,
     "primaryRegion": "EU",
     "regions": [
-        "EU"
+        "EU",
+        "NA"
     ],
     "primaryLanguage": "en",
     "languages": [
