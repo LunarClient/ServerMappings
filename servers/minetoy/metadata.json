@@ -1,0 +1,18 @@
+{
+    "id": "minetoy",
+    "name": "MineToy",
+    "description": "Survival server for Java and Bedrock players",
+    "addresses": ["minetoy.fun"],
+    "primaryAddress": "minetoy.fun",
+    "crossplay": true,
+    "minecraftVersions": ["26.3.*"],
+    "primaryMinecraftVersion": "26.3",
+    "primaryLanguage": "es-EN",
+    "languages": ["es-EN"],
+    "primaryRegion": "EU",
+    "regions": ["EU"],
+    "primaryGameType": "Survival",
+    "gameTypes": ["Survival"],
+    "primaryColor": "#3BB4F2",
+    "secondaryColor": "#F2552C"
+}

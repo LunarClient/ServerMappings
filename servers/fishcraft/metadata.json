@@ -1,0 +1,35 @@
+{
+    "id": "fishcraft",
+    "name": "FishCraft",
+    "description": "Czech community survival SMP for Java and Bedrock players.",
+    "addresses": [
+        "fishcraft.cz"
+    ],
+    "primaryAddress": "fishcraft.cz",
+    "minecraftVersions": [
+        "1.21.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#1FB4F0",
+    "secondaryColor": "#3A4560",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://fishcraft.cz",
+    "store": "https://fishcraft.cz/obchod.html",
+    "compliance": {
+        "rules": "https://fishcraft.cz/pravidla.html"
+    },
+    "socials": {
+        "discord": "https://discord.gg/XuTsZ28XtZ",
+        "tiktok": "@fishcraftcz"
+    },
+    "crossplay": true,
+    "offline": true
+}

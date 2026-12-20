@@ -1,0 +1,44 @@
+{
+    "id": "solarmcdk",
+    "name": "SolarMC",
+    "website": "https://solarmc.dk/",
+    "store": "https://butik.solarmc.dk/",
+    "description": "Play Danish NPrison on SolarMC. Rank up, join gangs and compete for rewards.",
+    "addresses": [
+        "solarmc.dk"
+    ],
+    "primaryAddress": "solarmc.dk",
+    "primaryColor": "#FFAA00",
+    "secondaryColor": "#FFFF55",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryGameType": "Prison",
+    "gameTypes": [
+        "Prison"
+    ],
+    "socials": {
+        "youtube": "@SolarMCdk",
+        "tiktok": "@solarmcdk"
+    },
+    "compliance": {
+        "termsOfService": "https://butik.solarmc.dk/?page=terms",
+        "privacyPolicy": "https://solarmc.dk/index.php?view=privacy",
+        "rules": "https://solarmc.dk/index.php?view=rules"
+    }
+}

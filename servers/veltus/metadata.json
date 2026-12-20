@@ -1,0 +1,36 @@
+{
+    "id": "veltus",
+    "name": "Veltus",
+    "store": "https://store.veltus.club/",
+    "website": "https://www.veltus.club",
+    "description": "Competitive SurvivalOP server with prison mines, custom enchants and PvP.",
+    "addresses": [
+        "veltus.club"
+    ],
+    "primaryAddress": "veltus.club",
+    "primaryColor": "#55FFFF",
+    "secondaryColor": "#00AAAA",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "crossplay": false,
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "SA"
+    ],
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryGameType": "Survival",
+    "gameTypes": [
+        "Survival",
+        "Prison",
+        "PvP"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/SMbZVkmcdW"
+    }
+}
