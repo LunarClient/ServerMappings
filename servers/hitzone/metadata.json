@@ -10,16 +10,16 @@
     "Practice",
     "PvP",
     "UHC",
-    "Soup",
+    "Soup PvP",
     "Minigames"
   ],
   "primaryGameType": "Practice",
   "primaryColor": "#C41E2C",
   "secondaryColor": "#1A0608",
   "minecraftVersions": [
-    "1.8"
+    "1.8.*"
   ],
-  "primaryMinecraftVersion": "1.8.9",
+  "primaryMinecraftVersion": "1.8.*",
   "languages": [
     "en"
   ],
