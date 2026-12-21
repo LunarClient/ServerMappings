@@ -1,7 +1,6 @@
 Pillow
 webptools
 jsonschema
-dnspython
 requests
 tld
 langdetect

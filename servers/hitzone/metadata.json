@@ -1,0 +1,38 @@
+{
+  "id": "hitzone",
+  "name": "Hitzone",
+  "description": "Competitive 1.8 practice with ranked ladders, cups and cash prize events.",
+  "addresses": [
+    "hitzone.gg"
+  ],
+  "primaryAddress": "hitzone.gg",
+  "gameTypes": [
+    "Practice",
+    "PvP",
+    "UHC",
+    "Soup PvP",
+    "Minigames"
+  ],
+  "primaryGameType": "Practice",
+  "primaryColor": "#C41E2C",
+  "secondaryColor": "#1A0608",
+  "minecraftVersions": [
+    "1.8.*"
+  ],
+  "primaryMinecraftVersion": "1.8.9",
+  "languages": [
+    "en"
+  ],
+  "primaryLanguage": "en",
+  "regions": [
+    "NA"
+  ],
+  "primaryRegion": "NA",
+  "website": "https://hitzone.gg",
+  "store": "https://store.hitzone.gg",
+  "socials": {
+    "discord": "https://discord.gg/hitzone"
+  },
+  "crossplay": false,
+  "offline": false
+}
