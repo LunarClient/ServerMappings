@@ -1,0 +1,32 @@
+{
+    "id": "funblocks",
+    "name": "FunBlocks",
+    "description": "Russian Anarchy Minecraft server with custom items, events and dungeons",
+    "addresses": [
+        "funblocks.ru"
+    ],
+    "primaryAddress": "funblocks.ru",
+    "minecraftVersions": [
+        "1.20.*",
+        "1.21.*",
+        "26.*"
+    ],
+    "primaryMinecraftVersion": "1.20.1",
+    "primaryColor": "#ffc400",
+    "secondaryColor": "#FFBA00",
+    "primaryLanguage": "ru",
+    "languages": [
+        "ru"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Anarchy",
+        "PvP"
+    ],
+    "primaryGameType": "Anarchy",
+    "website": "https://funblocks.ru",
+    "offline": true
+}
