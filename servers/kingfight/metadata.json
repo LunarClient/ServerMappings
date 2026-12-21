@@ -1,19 +1,19 @@
 {
     "id": "kingfight",
-    "name": "Kingfight",
+    "name": "KingFight",
     "website": "https://www.kingfight.fr",
-    "description": "PVP-Faction INEDIT 1.8-1.16",
+    "description": "French PvP Factions server with minions, custom items and cash cups",
     "addresses": [
         "kingfight.fr"
     ],
-    "primaryAddress": "kingfight.fr",
+    "primaryAddress": "play.kingfight.fr",
     "primaryColor": "#941ade",
     "secondaryColor": "#fdad8b",
     "minecraftVersions": [
-        "1.8.9",
-        "1.12.2"
+        "1.8.9"
     ],
     "primaryMinecraftVersion": "1.8.9",
+    "crossplay": false,
     "primaryRegion": "EU",
     "regions": [
         "EU"
@@ -22,11 +22,13 @@
     "languages": [
         "fr"
     ],
+    "primaryGameType": "Factions",
     "gameTypes": [
-        "Factions"
+        "Factions",
+        "PvP"
     ],
     "socials": {
-        "discord": "https://discord.gg/9kxuHFz2kF",
+        "discord": "https://discord.gg/kingfightmc",
         "youtube": "@ArtKingYT"
     }
 }
