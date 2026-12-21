@@ -1,15 +1,15 @@
 {
-  "id": "xitsmp",
-  "name": "XITSMP",
-  "description": "Servidor Survival Vanilla de Minecraft",
-  "addresses": ["xitsmp.holy.gg"],
-  "primaryAddress": "xitsmp.holy.gg",
+    "id": "xitsmp",
+    "name": "XITSMP",
+    "description": "Vanilla Survival Minecraft server",
+    "addresses": ["xitsmp.holy.gg"],
+    "primaryAddress": "xitsmp.holy.gg",
     "minecraftVersions": ["26.3"],
-  "primaryMinecraftVersion": "26.3",
-  "primaryColor": "#FF0000",
-  "secondaryColor": "#FFFFFF",
-  "primaryRegion": "NA",
-  "regions": ["NA"],
-  "gameTypes": ["Survival", "Vanilla"],
-  "crossplay": false
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#FF0000",
+    "secondaryColor": "#FFFFFF",
+    "primaryRegion": "NA",
+    "regions": ["NA"],
+    "gameTypes": ["Survival", "Vanilla"],
+    "crossplay": false
 }
