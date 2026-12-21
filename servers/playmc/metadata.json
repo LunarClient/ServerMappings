@@ -1,0 +1,28 @@
+{
+    "id": "playmc",
+    "name": "PLAYMC.KR",
+    "description": "TODO",
+    "addresses": [
+        "playmc.kr"
+    ],
+    "primaryAddress": "playmc.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://playmc.kr"
+}

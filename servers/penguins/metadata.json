@@ -1,0 +1,28 @@
+{
+    "id": "penguins",
+    "name": "Penguin Server",
+    "description": "TODO",
+    "addresses": [
+        "penguins.kr"
+    ],
+    "primaryAddress": "penguins.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "wiki": "https://penguinwiki.kr"
+}

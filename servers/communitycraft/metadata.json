@@ -1,0 +1,28 @@
+{
+    "id": "communitycraft",
+    "name": "CommunityCraft",
+    "description": "TODO",
+    "addresses": [
+        "communitycraft.nl"
+    ],
+    "primaryAddress": "play.communitycraft.nl",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "nl",
+    "languages": [
+        "nl"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "store": "https://shop.communitycraft.nl"
+}

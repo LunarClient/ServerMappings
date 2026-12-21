@@ -1,0 +1,28 @@
+{
+    "id": "mcng",
+    "name": "Neogul Village",
+    "description": "TODO",
+    "addresses": [
+        "mcng.kr"
+    ],
+    "primaryAddress": "mcng.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://mcng.kr"
+}

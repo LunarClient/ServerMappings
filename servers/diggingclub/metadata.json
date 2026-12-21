@@ -1,0 +1,26 @@
+{
+    "id": "diggingclub",
+    "name": "Digging Club",
+    "description": "TODO",
+    "addresses": [
+        "digging.club"
+    ],
+    "primaryAddress": "digging.club",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "pl",
+        "de"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "store": "https://store.digging.club"
+}

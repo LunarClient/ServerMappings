@@ -1,0 +1,24 @@
+{
+    "id": "pactoria",
+    "name": "Pactoria",
+    "description": "TODO",
+    "addresses": [
+        "pactoria.net"
+    ],
+    "primaryAddress": "play.pactoria.net",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://www.pactoria.net"
+}

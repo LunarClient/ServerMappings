@@ -1,0 +1,28 @@
+{
+    "id": "playfarm",
+    "name": "PlayFarm",
+    "description": "TODO",
+    "addresses": [
+        "playfarm.kr"
+    ],
+    "primaryAddress": "playfarm.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://playfarm.kr"
+}

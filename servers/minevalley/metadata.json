@@ -1,0 +1,28 @@
+{
+    "id": "minevalley",
+    "name": "MineValley",
+    "description": "TODO",
+    "addresses": [
+        "minevalley.kr"
+    ],
+    "primaryAddress": "minevalley.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://minevalley.kr"
+}

@@ -1,0 +1,25 @@
+{
+    "id": "minekeep",
+    "name": "MineKeep",
+    "description": "TODO",
+    "addresses": [
+        "minekeep.gg"
+    ],
+    "primaryAddress": "minekeep.gg",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "de"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://minekeep.gg"
+}

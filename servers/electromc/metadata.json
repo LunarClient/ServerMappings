@@ -1,0 +1,28 @@
+{
+    "id": "electromc",
+    "name": "ElectroMC",
+    "description": "TODO",
+    "addresses": [
+        "electromc.net"
+    ],
+    "primaryAddress": "electromc.net",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "store": "https://tienda.electromc.net"
+}

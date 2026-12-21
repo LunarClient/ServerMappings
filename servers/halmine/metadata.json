@@ -1,0 +1,24 @@
+{
+    "id": "halmine",
+    "name": "HALMINE",
+    "description": "TODO",
+    "addresses": [
+        "halmine.cz"
+    ],
+    "primaryAddress": "play.halmine.cz",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://halmine.cz"
+}

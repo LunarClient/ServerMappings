@@ -1,0 +1,26 @@
+{
+    "id": "maven",
+    "name": "Maven",
+    "description": "TODO",
+    "addresses": [
+        "mavenpvp.club"
+    ],
+    "primaryAddress": "mavenpvp.club",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "de",
+        "pl"
+    ],
+    "gameTypes": [
+        "PvP"
+    ],
+    "primaryGameType": "PvP",
+    "website": "https://www.mavenpvp.club"
+}

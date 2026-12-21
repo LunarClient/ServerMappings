@@ -1,0 +1,28 @@
+{
+    "id": "giraffemc",
+    "name": "Giraffe World",
+    "description": "TODO",
+    "addresses": [
+        "giraffemc.com"
+    ],
+    "primaryAddress": "giraffemc.com",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://giraffemc.com"
+}

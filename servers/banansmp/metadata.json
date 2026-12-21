@@ -1,0 +1,28 @@
+{
+    "id": "banansmp",
+    "name": "BananSMP",
+    "description": "TODO",
+    "addresses": [
+        "banansmp.pl"
+    ],
+    "primaryAddress": "banansmp.pl",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "pl",
+    "languages": [
+        "pl"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://banansmp.pl"
+}

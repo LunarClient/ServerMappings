@@ -1,0 +1,28 @@
+{
+    "id": "noblecity",
+    "name": "Noble City",
+    "description": "TODO",
+    "addresses": [
+        "noblecity.kr"
+    ],
+    "primaryAddress": "noblecity.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://www.noblecity.kr"
+}

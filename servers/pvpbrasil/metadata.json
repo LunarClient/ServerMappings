@@ -1,0 +1,30 @@
+{
+    "id": "pvpbrasil",
+    "name": "PvP Brasil",
+    "description": "TODO",
+    "addresses": [
+        "pvpbrasil.com"
+    ],
+    "primaryAddress": "pvpbrasil.com",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "pt-BR",
+    "languages": [
+        "pt-BR"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "gameTypes": [
+        "PvP"
+    ],
+    "primaryGameType": "PvP",
+    "socials": {
+        "discord": "https://discord.gg/pvpbrasil"
+    }
+}

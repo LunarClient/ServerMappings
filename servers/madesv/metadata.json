@@ -1,0 +1,28 @@
+{
+    "id": "madesv",
+    "name": "Made Server",
+    "description": "TODO",
+    "addresses": [
+        "madesv.kr"
+    ],
+    "primaryAddress": "madesv.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://madesv.kr"
+}

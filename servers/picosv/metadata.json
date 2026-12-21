@@ -1,0 +1,28 @@
+{
+    "id": "picosv",
+    "name": "Pico Online",
+    "description": "TODO",
+    "addresses": [
+        "picosv.kr"
+    ],
+    "primaryAddress": "picosv.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://picosv.kr"
+}

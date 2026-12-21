@@ -1,0 +1,28 @@
+{
+    "id": "craftm",
+    "name": "CraftM",
+    "description": "TODO",
+    "addresses": [
+        "craftm.kr"
+    ],
+    "primaryAddress": "craftm.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://craftm.kr"
+}

@@ -1,0 +1,25 @@
+{
+    "id": "macesmp",
+    "name": "MaceSMP",
+    "description": "TODO",
+    "addresses": [
+        "macesmp.net"
+    ],
+    "primaryAddress": "macesmp.net",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "de"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://home.macesmp.net"
+}

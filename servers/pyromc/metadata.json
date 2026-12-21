@@ -1,0 +1,30 @@
+{
+    "id": "pyromc",
+    "name": "PyroMC Network",
+    "description": "TODO",
+    "addresses": [
+        "pyromc.us"
+    ],
+    "primaryAddress": "pyromc.us",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "socials": {
+        "discord": "https://discord.gg/pyromc"
+    }
+}

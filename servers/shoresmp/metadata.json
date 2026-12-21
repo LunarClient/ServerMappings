@@ -1,0 +1,24 @@
+{
+    "id": "shoresmp",
+    "name": "ShoreSMP",
+    "description": "TODO",
+    "addresses": [
+        "shoresmp.net"
+    ],
+    "primaryAddress": "play.shoresmp.net",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://www.shoresmp.net"
+}

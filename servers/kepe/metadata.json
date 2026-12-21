@@ -1,0 +1,30 @@
+{
+    "id": "kepe",
+    "name": "Kepe Online",
+    "description": "TODO",
+    "addresses": [
+        "kepe.kr"
+    ],
+    "primaryAddress": "kepe.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "socials": {
+        "discord": "https://discord.gg/a7TZWNDZVH"
+    }
+}

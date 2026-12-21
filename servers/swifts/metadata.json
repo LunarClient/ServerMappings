@@ -1,0 +1,24 @@
+{
+    "id": "swifts",
+    "name": "Swifts",
+    "description": "TODO",
+    "addresses": [
+        "swifts.gg"
+    ],
+    "primaryAddress": "swifts.gg",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://swifts.gg"
+}

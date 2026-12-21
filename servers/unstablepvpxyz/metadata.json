@@ -1,0 +1,24 @@
+{
+    "id": "unstablepvpxyz",
+    "name": "UnstablePvP",
+    "description": "TODO",
+    "addresses": [
+        "unstablepvp.xyz"
+    ],
+    "primaryAddress": "unstablepvp.xyz",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "PvP"
+    ],
+    "primaryGameType": "PvP",
+    "website": "https://unstablepvp.com"
+}

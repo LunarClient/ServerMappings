@@ -1,0 +1,25 @@
+{
+    "id": "unstable",
+    "name": "Unstable Network",
+    "description": "TODO",
+    "addresses": [
+        "unstable.sh"
+    ],
+    "primaryAddress": "unstable.sh",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "de"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "store": "https://store.unstable.sh"
+}

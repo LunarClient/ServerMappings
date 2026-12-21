@@ -1,0 +1,28 @@
+{
+    "id": "ddingtycoon",
+    "name": "Ddingtycoon Online",
+    "description": "TODO",
+    "addresses": [
+        "ddingtycoon.kr"
+    ],
+    "primaryAddress": "ddingtycoon.kr",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "Tycoon"
+    ],
+    "primaryGameType": "Tycoon",
+    "wiki": "https://wiki.ddingtycoon.kr/ko"
+}
