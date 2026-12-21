@@ -1,0 +1,25 @@
+{
+    "id": "surgerealms",
+    "name": "Surge Realms",
+    "store": "https://store.surgerealms.com",
+    "description": "Play Skyblock, Prison, Lifesteal, Gens and Dungeons with players worldwide.",
+    "addresses": ["surgerealms.com"],
+    "primaryAddress": "play.surgerealms.com",
+    "minecraftVersions": [
+        "1.8.*", "1.12.*", "1.16.*", "1.17.*", "1.18.*", "1.19.*",
+        "1.20.*", "1.21.*", "26.1.*", "26.2.*", "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#f5a623",
+    "secondaryColor": "#ffd27a",
+    "primaryLanguage": "en",
+    "languages": ["en"],
+    "regions": ["EU", "NA", "SA", "AS", "OC", "AF"],
+    "gameTypes": ["Skyblock", "Prison", "Lifesteal", "Tycoon", "PvE", "PvP"],
+    "primaryGameType": "Skyblock",
+    "socials": {
+        "discord": "https://discord.gg/surgerealms"
+    },
+    "crossplay": true,
+    "offline": false
+}
