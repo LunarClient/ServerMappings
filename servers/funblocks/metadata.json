@@ -9,14 +9,16 @@
     "minecraftVersions": [
         "1.20.*",
         "1.21.*",
-        "26.*"
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
     "primaryMinecraftVersion": "1.20.1",
-    "primaryColor": "#ffc400",
+    "primaryColor": "#FFC400",
     "secondaryColor": "#FFBA00",
-    "primaryLanguage": "ru",
+    "primaryLanguage": "en",
     "languages": [
-        "ru"
+        "en"
     ],
     "primaryRegion": "EU",
     "regions": [
