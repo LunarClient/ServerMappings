@@ -39,5 +39,12 @@
         "termsOfService": "https://www.vipermc.net/terms/",
         "rules": "https://www.vipermc.com/rules/"
     },
+    "votingLinks": [
+        "https://minecraftservers.org/server/697766",
+        "https://minecraft-mp.com/server-s368509",
+        "https://minecraft-server-list.com/server/526135/",
+        "https://best-minecraft-servers.co/server-viper.33786",
+        "https://16bitmc.net/server/940"
+    ],
     "presentationVideo": "J-zyQRJWaaQ"
 }
