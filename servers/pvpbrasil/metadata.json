@@ -1,15 +1,18 @@
 {
     "id": "pvpbrasil",
     "name": "PvP Brasil",
-    "description": "TODO",
+    "description": "Brazilian BoxPvP server with exclusive player slots",
     "addresses": [
         "pvpbrasil.com"
     ],
     "primaryAddress": "pvpbrasil.com",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "1.21.4",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "pt-BR",
@@ -21,9 +24,10 @@
         "SA"
     ],
     "gameTypes": [
+        "BoxPvP",
         "PvP"
     ],
-    "primaryGameType": "PvP",
+    "primaryGameType": "BoxPvP",
     "socials": {
         "discord": "https://discord.gg/pvpbrasil"
     }

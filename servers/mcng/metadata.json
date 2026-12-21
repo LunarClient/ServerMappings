@@ -1,16 +1,16 @@
 {
     "id": "mcng",
     "name": "Neogul Village",
-    "description": "TODO",
+    "description": "Island farming RPG with dungeons, fishing, cooking and trading",
     "addresses": [
         "mcng.kr"
     ],
     "primaryAddress": "mcng.kr",
     "minecraftVersions": [
-        "TODO"
+        "26.1.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
+    "primaryMinecraftVersion": "26.1.2",
+    "primaryColor": "#D9B06F",
     "secondaryColor": "TODO",
     "primaryLanguage": "ko",
     "languages": [
@@ -21,8 +21,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "MMORPG",
+        "Casual"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://mcng.kr"
+    "primaryGameType": "MMORPG",
+    "website": "https://mcng.kr",
+    "store": "https://mcng.kr/shop",
+    "wiki": "https://mcng.kr/wiki"
 }

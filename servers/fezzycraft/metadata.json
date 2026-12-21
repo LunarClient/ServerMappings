@@ -1,15 +1,16 @@
 {
     "id": "fezzycraft",
     "name": "FezzyCraft SMP",
-    "description": "TODO",
+    "description": "Whitelisted community survival SMP for Java and Bedrock players",
     "addresses": [
         "fezzycraft.net"
     ],
     "primaryAddress": "fezzycraft.net",
     "minecraftVersions": [
-        "TODO"
+        "26.4.*",
+        "26.4.1"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "26.4.1",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "en",
@@ -17,7 +18,8 @@
         "en"
     ],
     "gameTypes": [
-        "Survival"
+        "Survival",
+        "Vanilla"
     ],
     "primaryGameType": "Survival",
     "website": "https://fezzy.net"

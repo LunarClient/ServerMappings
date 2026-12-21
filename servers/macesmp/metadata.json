@@ -1,25 +1,30 @@
 {
     "id": "macesmp",
     "name": "MaceSMP",
-    "description": "TODO",
+    "description": "Mace-focused survival SMP with PvP, teams and an auction house",
     "addresses": [
         "macesmp.net"
     ],
     "primaryAddress": "macesmp.net",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#FAC547",
+    "secondaryColor": "#F6722B",
     "primaryLanguage": "en",
     "languages": [
         "en",
         "de"
     ],
     "gameTypes": [
-        "Survival"
+        "Survival",
+        "PvP"
     ],
     "primaryGameType": "Survival",
-    "website": "https://home.macesmp.net"
+    "website": "https://home.macesmp.net",
+    "store": "https://store.macesmp.net"
 }

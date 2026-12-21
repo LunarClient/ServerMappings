@@ -1,17 +1,22 @@
 {
     "id": "mineback",
     "name": "MineBack Network",
-    "description": "TODO",
+    "description": "Spanish network with BoxPvP modes, Survival OP and RandomKits",
     "addresses": [
         "mineback.xyz"
     ],
     "primaryAddress": "mineback.xyz",
     "minecraftVersions": [
-        "TODO"
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#FF2B2B",
+    "secondaryColor": "#8F0606",
     "primaryLanguage": "es-EN",
     "languages": [
         "es-EN"
@@ -21,8 +26,11 @@
         "SA"
     ],
     "gameTypes": [
-        "TODO"
+        "BoxPvP",
+        "Survival",
+        "KitPvP",
+        "PvP"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "BoxPvP",
     "store": "https://tienda.mineback.xyz"
 }

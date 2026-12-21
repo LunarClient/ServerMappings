@@ -1,15 +1,16 @@
 {
     "id": "penguins",
     "name": "Penguin Server",
-    "description": "TODO",
+    "description": "Semi-vanilla RPG survival with skill trees, towns and an economy",
     "addresses": [
         "penguins.kr"
     ],
     "primaryAddress": "penguins.kr",
     "minecraftVersions": [
-        "TODO"
+        "26.1.*",
+        "26.2.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "26.1.2",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "ko",
@@ -21,8 +22,10 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "Survival",
+        "MMORPG",
+        "Towny"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "Survival",
     "wiki": "https://penguinwiki.kr"
 }

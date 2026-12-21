@@ -1,15 +1,16 @@
 {
     "id": "pactoria",
     "name": "Pactoria",
-    "description": "TODO",
+    "description": "Medieval fantasy roleplay with towns, nations, sieges and wars",
     "addresses": [
         "pactoria.net"
     ],
     "primaryAddress": "play.pactoria.net",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "26.1.2",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "en",
@@ -17,8 +18,13 @@
         "en"
     ],
     "gameTypes": [
-        "TODO"
+        "Roleplay",
+        "Towny",
+        "PvP",
+        "Survival"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://www.pactoria.net"
+    "primaryGameType": "Roleplay",
+    "website": "https://www.pactoria.net",
+    "store": "https://www.pactoria.net/store",
+    "wiki": "https://www.pactoria.net/wiki"
 }

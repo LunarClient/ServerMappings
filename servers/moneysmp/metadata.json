@@ -1,24 +1,28 @@
 {
     "id": "moneysmp",
     "name": "Money SMP",
-    "description": "TODO",
+    "description": "Competitive team SMP where players raid and fight to earn money",
     "addresses": [
         "smp.money"
     ],
     "primaryAddress": "smp.money",
     "minecraftVersions": [
-        "TODO"
+        "26.4.*",
+        "26.4"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "26.4",
+    "primaryColor": "#B72A15",
+    "secondaryColor": "#FFDA34",
     "primaryLanguage": "en",
     "languages": [
         "en"
     ],
     "gameTypes": [
-        "Survival"
+        "Survival",
+        "PvP",
+        "Competitive"
     ],
     "primaryGameType": "Survival",
-    "website": "https://smp.money"
+    "website": "https://smp.money",
+    "merch": "https://www.smp.money/merch"
 }

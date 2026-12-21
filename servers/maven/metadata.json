@@ -1,16 +1,20 @@
 {
     "id": "maven",
     "name": "Maven",
-    "description": "TODO",
+    "description": "EU PvP network with hourly Battle Royale matches and FFA",
     "addresses": [
         "mavenpvp.club"
     ],
     "primaryAddress": "mavenpvp.club",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#C8903A",
     "secondaryColor": "TODO",
     "primaryLanguage": "en",
     "languages": [
@@ -19,8 +23,10 @@
         "pl"
     ],
     "gameTypes": [
-        "PvP"
+        "PvP",
+        "Minigames"
     ],
     "primaryGameType": "PvP",
-    "website": "https://www.mavenpvp.club"
+    "website": "https://www.mavenpvp.club",
+    "store": "https://www.mavenpvp.club/ranks"
 }

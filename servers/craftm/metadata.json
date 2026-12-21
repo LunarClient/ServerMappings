@@ -1,17 +1,17 @@
 {
     "id": "craftm",
     "name": "CraftM",
-    "description": "TODO",
+    "description": "Seasonal full-loot PvP survival server with teams",
     "addresses": [
         "craftm.kr"
     ],
     "primaryAddress": "craftm.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.4",
+    "primaryColor": "#22C55E",
+    "secondaryColor": "#98CAFB",
     "primaryLanguage": "ko",
     "languages": [
         "ko"
@@ -21,8 +21,10 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "PvP",
+        "Survival"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://craftm.kr"
+    "primaryGameType": "PvP",
+    "website": "https://craftm.kr",
+    "wiki": "https://wiki.craftm.kr"
 }

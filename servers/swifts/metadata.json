@@ -1,24 +1,31 @@
 {
     "id": "swifts",
     "name": "Swifts",
-    "description": "TODO",
+    "description": "Crystal PvP Zone Wars and Battle Royale matches in NA and EU regions",
     "addresses": [
         "swifts.gg"
     ],
     "primaryAddress": "swifts.gg",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#FFD23F",
+    "secondaryColor": "#8FDCFF",
     "primaryLanguage": "en",
     "languages": [
         "en"
     ],
     "gameTypes": [
-        "TODO"
+        "Crystal PvP",
+        "Competitive",
+        "Minigames",
+        "PvP"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "Crystal PvP",
     "website": "https://swifts.gg"
 }

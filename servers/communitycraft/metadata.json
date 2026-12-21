@@ -1,15 +1,24 @@
 {
     "id": "communitycraft",
     "name": "CommunityCraft",
-    "description": "TODO",
+    "description": "Dutch network centred on Minetopia city roleplay plus Skyblock",
     "addresses": [
         "communitycraft.nl"
     ],
     "primaryAddress": "play.communitycraft.nl",
     "minecraftVersions": [
-        "TODO"
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "1.12.2",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "nl",
@@ -21,8 +30,10 @@
         "EU"
     ],
     "gameTypes": [
-        "TODO"
+        "Roleplay",
+        "Skyblock",
+        "Creative"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "Roleplay",
     "store": "https://shop.communitycraft.nl"
 }

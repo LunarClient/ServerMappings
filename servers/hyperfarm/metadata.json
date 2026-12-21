@@ -1,16 +1,17 @@
 {
     "id": "hyperfarm",
     "name": "HyperFarm",
-    "description": "TODO",
+    "description": "Open-world farming RPG with quests, pets, fishing and a player economy",
     "addresses": [
         "hyperf.kr"
     ],
     "primaryAddress": "hyperf.kr",
     "minecraftVersions": [
-        "TODO"
+        "26.4.*",
+        "26.4.1"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
+    "primaryMinecraftVersion": "26.4.1",
+    "primaryColor": "#2B7BF3",
     "secondaryColor": "TODO",
     "primaryLanguage": "ko",
     "languages": [
@@ -21,8 +22,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "Open World",
+        "Casual",
+        "Adventure"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://hyperf.kr"
+    "primaryGameType": "Open World",
+    "website": "https://hyperf.kr",
+    "store": "https://hyperf.kr/shop"
 }

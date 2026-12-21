@@ -1,15 +1,16 @@
 {
     "id": "rendog",
     "name": "Rendog Server",
-    "description": "TODO",
+    "description": "Korean RPG server with boss raids, random weapon wars, farming and minigames",
     "addresses": [
         "rendog.kr"
     ],
     "primaryAddress": "rendog.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.20.*",
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "1.20.4",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "ko",
@@ -21,8 +22,10 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "MMORPG",
+        "PvP",
+        "Minigames"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "MMORPG",
     "website": "https://cafe.naver.com/rendogserver"
 }

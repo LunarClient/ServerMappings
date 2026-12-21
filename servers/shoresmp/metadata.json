@@ -1,24 +1,32 @@
 {
     "id": "shoresmp",
     "name": "ShoreSMP",
-    "description": "TODO",
+    "description": "Crystal and mace PvP with a shop economy, plus Multi-Kits and hosted events",
     "addresses": [
         "shoresmp.net"
     ],
     "primaryAddress": "play.shoresmp.net",
     "minecraftVersions": [
-        "TODO"
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#49D8D2",
+    "secondaryColor": "#0B1D2E",
     "primaryLanguage": "en",
     "languages": [
         "en"
     ],
     "gameTypes": [
-        "Survival"
+        "Crystal PvP",
+        "Survival",
+        "KitPvP",
+        "Minigames"
     ],
-    "primaryGameType": "Survival",
-    "website": "https://www.shoresmp.net"
+    "primaryGameType": "Crystal PvP",
+    "website": "https://www.shoresmp.net",
+    "store": "https://store.shoresmp.net"
 }

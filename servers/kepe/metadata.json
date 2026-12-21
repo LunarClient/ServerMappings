@@ -1,15 +1,15 @@
 {
     "id": "kepe",
     "name": "Kepe Online",
-    "description": "TODO",
+    "description": "RPG survival server with custom farming and a town system",
     "addresses": [
         "kepe.kr"
     ],
     "primaryAddress": "kepe.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "1.21.4",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "ko",
@@ -21,9 +21,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "MMORPG",
+        "Towny",
+        "Survival"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "MMORPG",
     "socials": {
         "discord": "https://discord.gg/a7TZWNDZVH"
     }

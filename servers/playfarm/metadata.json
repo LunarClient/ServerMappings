@@ -1,17 +1,19 @@
 {
     "id": "playfarm",
     "name": "PlayFarm",
-    "description": "TODO",
+    "description": "Cozy sky island life with farming, fishing, dungeons and music",
     "addresses": [
         "playfarm.kr"
     ],
     "primaryAddress": "playfarm.kr",
     "minecraftVersions": [
-        "TODO"
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#7BA05B",
+    "secondaryColor": "#E07A5F",
     "primaryLanguage": "ko",
     "languages": [
         "ko"
@@ -21,8 +23,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "Casual",
+        "Skyblock",
+        "MMORPG"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://playfarm.kr"
+    "primaryGameType": "Casual",
+    "website": "https://playfarm.kr",
+    "store": "https://playfarm.kr/donations"
 }

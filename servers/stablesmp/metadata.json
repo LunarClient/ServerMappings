@@ -1,24 +1,29 @@
 {
     "id": "stablesmp",
     "name": "StableSMP",
-    "description": "TODO",
+    "description": "Public hardcore SMP with wars and civilizations, plus an FFA PvP mode",
     "addresses": [
         "stablesmp.xyz"
     ],
     "primaryAddress": "stablesmp.xyz",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#E35E64",
+    "secondaryColor": "#8B303A",
     "primaryLanguage": "en",
     "languages": [
         "en"
     ],
     "gameTypes": [
-        "Survival"
+        "Hardcore",
+        "Survival",
+        "PvP"
     ],
-    "primaryGameType": "Survival",
+    "primaryGameType": "Hardcore",
     "website": "https://stablesmp.xyz"
 }

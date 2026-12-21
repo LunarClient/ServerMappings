@@ -1,17 +1,17 @@
 {
     "id": "noblecity",
     "name": "Noble City",
-    "description": "TODO",
+    "description": "Economy server where you found companies, make goods and fish",
     "addresses": [
         "noblecity.kr"
     ],
     "primaryAddress": "noblecity.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#F2C46D",
+    "secondaryColor": "#0A0A0A",
     "primaryLanguage": "ko",
     "languages": [
         "ko"
@@ -21,8 +21,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "Tycoon",
+        "Casual",
+        "Survival"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://www.noblecity.kr"
+    "primaryGameType": "Tycoon",
+    "website": "https://www.noblecity.kr",
+    "wiki": "https://noblecity.kr/wiki"
 }

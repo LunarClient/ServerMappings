@@ -1,15 +1,18 @@
 {
     "id": "unstablepvpxyz",
     "name": "UnstablePvP",
-    "description": "TODO",
+    "description": "Unstable SMP fan FFA server with character kits in rotating arenas",
     "addresses": [
         "unstablepvp.xyz"
     ],
     "primaryAddress": "unstablepvp.xyz",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "en",
@@ -17,8 +20,8 @@
         "en"
     ],
     "gameTypes": [
-        "PvP"
+        "PvP",
+        "KitPvP"
     ],
-    "primaryGameType": "PvP",
-    "website": "https://unstablepvp.com"
+    "primaryGameType": "PvP"
 }

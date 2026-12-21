@@ -1,17 +1,17 @@
 {
     "id": "banansmp",
     "name": "BananSMP",
-    "description": "TODO",
+    "description": "Polish PvP survival SMP with Crystal PvP zones, teams and a market",
     "addresses": [
         "banansmp.pl"
     ],
     "primaryAddress": "banansmp.pl",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#FED231",
+    "secondaryColor": "#A0840F",
     "primaryLanguage": "pl",
     "languages": [
         "pl"
@@ -21,7 +21,9 @@
         "EU"
     ],
     "gameTypes": [
-        "Survival"
+        "Survival",
+        "PvP",
+        "Crystal PvP"
     ],
     "primaryGameType": "Survival",
     "website": "https://banansmp.pl"

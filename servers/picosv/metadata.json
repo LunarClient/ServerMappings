@@ -1,15 +1,15 @@
 {
     "id": "picosv",
     "name": "Pico Online",
-    "description": "TODO",
+    "description": "Never-reset full-loot PvP RPG with gear upgrades and a market",
     "addresses": [
         "picosv.kr"
     ],
     "primaryAddress": "picosv.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "1.21.4",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "ko",
@@ -21,8 +21,12 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "PvP",
+        "Survival",
+        "MMORPG"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://picosv.kr"
+    "primaryGameType": "PvP",
+    "website": "https://picosv.kr",
+    "store": "https://picosv.kr/charge",
+    "wiki": "https://picosv.kr/wiki"
 }

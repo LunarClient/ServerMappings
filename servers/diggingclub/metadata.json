@@ -1,17 +1,22 @@
 {
     "id": "diggingclub",
     "name": "Digging Club",
-    "description": "TODO",
+    "description": "Gem mining simulator: mine gems, sell them, upgrade gear and rebirth",
     "addresses": [
         "digging.club"
     ],
     "primaryAddress": "digging.club",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*",
+        "26.4.1"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "26.4.1",
+    "primaryColor": "#FFB703",
+    "secondaryColor": "#7CD7FB",
     "primaryLanguage": "en",
     "languages": [
         "en",
@@ -19,8 +24,10 @@
         "de"
     ],
     "gameTypes": [
-        "TODO"
+        "Prison",
+        "Tycoon"
     ],
-    "primaryGameType": "TODO",
-    "store": "https://store.digging.club"
+    "primaryGameType": "Prison",
+    "store": "https://store.digging.club",
+    "wiki": "https://wiki.digging.club"
 }

@@ -1,16 +1,22 @@
 {
     "id": "minebosh",
     "name": "MineBosh Network",
-    "description": "TODO",
+    "description": "Spanish network with BoxPvP, OneBlock, Earth, Gens and Survival OP",
     "addresses": [
-        "minebosh.net"
+        "minebosh.net",
+        "minebosh.xyz"
     ],
     "primaryAddress": "minebosh.net",
     "minecraftVersions": [
-        "TODO"
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#3DEF3F",
     "secondaryColor": "TODO",
     "primaryLanguage": "es-EN",
     "languages": [
@@ -21,8 +27,11 @@
         "SA"
     ],
     "gameTypes": [
-        "TODO"
+        "BoxPvP",
+        "OneBlock",
+        "Earth",
+        "Survival"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "BoxPvP",
     "store": "https://tienda.minebosh.xyz"
 }

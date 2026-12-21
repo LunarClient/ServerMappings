@@ -1,24 +1,29 @@
 {
     "id": "halmine",
     "name": "HALMINE",
-    "description": "TODO",
+    "description": "Czech economy server with OP OneBlock, OP Survival, Gens and Skyblock",
     "addresses": [
         "halmine.cz"
     ],
     "primaryAddress": "play.halmine.cz",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#FFA500",
+    "secondaryColor": "#CC8400",
     "primaryRegion": "EU",
     "regions": [
         "EU"
     ],
     "gameTypes": [
-        "TODO"
+        "Survival",
+        "OneBlock",
+        "Skyblock",
+        "Tycoon"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://halmine.cz"
+    "primaryGameType": "Survival",
+    "website": "https://halmine.cz",
+    "store": "https://store.halmine.cz",
+    "wiki": "https://wiki.halmine.cz"
 }

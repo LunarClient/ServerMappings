@@ -1,17 +1,21 @@
 {
     "id": "unstablepvp",
     "name": "Unstable PvP",
-    "description": "TODO",
+    "description": "Unstable SMP fan FFA PvP server with kits and arenas, Java and Bedrock",
     "addresses": [
-        "unstablepvp.net"
+        "unstablepvp.net",
+        "unstablesmp.pro"
     ],
     "primaryAddress": "unstablepvp.net",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#655CF5",
+    "secondaryColor": "#C43AC0",
     "primaryLanguage": "en",
     "languages": [
         "en",
@@ -19,8 +23,10 @@
         "pl"
     ],
     "gameTypes": [
-        "PvP"
+        "PvP",
+        "KitPvP"
     ],
     "primaryGameType": "PvP",
-    "website": "https://unstablesmp.pro"
+    "website": "https://unstablesmp.pro",
+    "store": "https://play.unstablepvp.store"
 }

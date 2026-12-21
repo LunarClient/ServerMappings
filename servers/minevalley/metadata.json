@@ -1,17 +1,17 @@
 {
     "id": "minevalley",
     "name": "MineValley",
-    "description": "TODO",
+    "description": "Island farming life server with five jobs, crafting and trading",
     "addresses": [
         "minevalley.kr"
     ],
     "primaryAddress": "minevalley.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.4",
+    "primaryColor": "#3D5145",
+    "secondaryColor": "#E8C68B",
     "primaryLanguage": "ko",
     "languages": [
         "ko"
@@ -21,8 +21,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "Casual",
+        "Survival"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://minevalley.kr"
+    "primaryGameType": "Casual",
+    "website": "https://minevalley.kr",
+    "store": "https://minevalley.kr/shop/",
+    "wiki": "https://minevalley.kr/wiki/"
 }

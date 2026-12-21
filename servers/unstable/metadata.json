@@ -1,25 +1,31 @@
 {
     "id": "unstable",
     "name": "Unstable Network",
-    "description": "TODO",
+    "description": "Unstable SMP inspired kit FFA with creator kits, plus a hardcore SMP",
     "addresses": [
         "unstable.sh"
     ],
     "primaryAddress": "unstable.sh",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#7C3AED",
+    "secondaryColor": "#A78BFA",
     "primaryLanguage": "en",
     "languages": [
         "en",
         "de"
     ],
     "gameTypes": [
-        "TODO"
+        "KitPvP",
+        "PvP",
+        "Hardcore",
+        "Survival"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "KitPvP",
     "store": "https://store.unstable.sh"
 }

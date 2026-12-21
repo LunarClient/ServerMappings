@@ -1,17 +1,20 @@
 {
     "id": "abyssblock",
     "name": "AbyssBlock",
-    "description": "TODO",
+    "description": "Survival RPG server with dungeons, bosses and building",
     "addresses": [
         "abyssblock.kr"
     ],
     "primaryAddress": "abyssblock.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.4",
+    "primaryColor": "#12EEFE",
+    "secondaryColor": "#098DFC",
     "primaryLanguage": "ko",
     "languages": [
         "ko"
@@ -21,8 +24,10 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "Survival",
+        "MMORPG",
+        "PvE"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "Survival",
     "wiki": "https://abyssblock.gitbook.io/abyssblock-wiki"
 }

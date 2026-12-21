@@ -1,15 +1,20 @@
 {
     "id": "madesv",
     "name": "Made Server",
-    "description": "TODO",
+    "description": "Semi-vanilla RPG survival with towns, nation wars and dungeons",
     "addresses": [
         "madesv.kr"
     ],
     "primaryAddress": "madesv.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "1.20.1",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "ko",
@@ -21,8 +26,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "Survival",
+        "Towny",
+        "MMORPG",
+        "PvP"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "Survival",
     "website": "https://madesv.kr"
 }

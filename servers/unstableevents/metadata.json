@@ -1,15 +1,15 @@
 {
     "id": "unstableevents",
     "name": "Unstable Events",
-    "description": "TODO",
+    "description": "Event server for the Unstable SMP creators' large-scale PvP events",
     "addresses": [
         "unstableevents.net"
     ],
     "primaryAddress": "unstableevents.net",
     "minecraftVersions": [
-        "TODO"
+        "26.2.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "26.2",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryLanguage": "en",
@@ -17,9 +17,10 @@
         "en"
     ],
     "gameTypes": [
-        "TODO"
+        "PvP",
+        "Minigames"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "PvP",
     "socials": {
         "discord": "https://discord.gg/unstableevents"
     }

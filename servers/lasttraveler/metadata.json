@@ -1,17 +1,17 @@
 {
     "id": "lasttraveler",
     "name": "Last Traveler",
-    "description": "TODO",
+    "description": "RPG adventure server with dungeons, guilds and weapon skills",
     "addresses": [
         "last-traveler.com"
     ],
     "primaryAddress": "last-traveler.com",
     "minecraftVersions": [
-        "TODO"
+        "26.2.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#9A3F29",
+    "secondaryColor": "#C4AB73",
     "primaryLanguage": "ko",
     "languages": [
         "ko"
@@ -21,8 +21,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "MMORPG",
+        "Adventure",
+        "PvP"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://last-traveler.com"
+    "primaryGameType": "MMORPG",
+    "website": "https://last-traveler.com",
+    "store": "https://last-traveler.com/shop"
 }

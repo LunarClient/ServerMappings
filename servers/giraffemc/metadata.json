@@ -1,17 +1,17 @@
 {
     "id": "giraffemc",
     "name": "Giraffe World",
-    "description": "TODO",
+    "description": "Cozy life server with jobs, villages, trading and a player economy",
     "addresses": [
         "giraffemc.com"
     ],
     "primaryAddress": "giraffemc.com",
     "minecraftVersions": [
-        "TODO"
+        "26.2.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#F9B934",
+    "secondaryColor": "#5AAB2F",
     "primaryLanguage": "ko",
     "languages": [
         "ko"
@@ -21,8 +21,11 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "Casual",
+        "Survival",
+        "Modded"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://giraffemc.com"
+    "primaryGameType": "Casual",
+    "website": "https://giraffemc.com",
+    "wiki": "https://giraffemc.com/wiki"
 }

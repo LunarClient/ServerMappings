@@ -1,15 +1,18 @@
 {
     "id": "therapie",
     "name": "Therapie.cz",
-    "description": "TODO",
+    "description": "Czech RPG survival, OneBlock and Earth towny server with quests and dungeons",
     "addresses": [
         "therapie.cz"
     ],
     "primaryAddress": "mc.therapie.cz",
     "minecraftVersions": [
-        "TODO"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
+    "primaryMinecraftVersion": "26.1.2",
     "primaryColor": "TODO",
     "secondaryColor": "TODO",
     "primaryRegion": "EU",
@@ -17,8 +20,13 @@
         "EU"
     ],
     "gameTypes": [
-        "TODO"
+        "Survival",
+        "Earth",
+        "Towny",
+        "OneBlock"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://therapie.cz"
+    "primaryGameType": "Survival",
+    "website": "https://therapie.cz",
+    "store": "https://store.therapie.cz",
+    "wiki": "https://wiki.therapie.cz"
 }

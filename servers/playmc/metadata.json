@@ -1,17 +1,17 @@
 {
     "id": "playmc",
     "name": "PLAYMC.KR",
-    "description": "TODO",
+    "description": "Beginner-friendly full-loot PvP survival with hit-delay combat",
     "addresses": [
         "playmc.kr"
     ],
     "primaryAddress": "playmc.kr",
     "minecraftVersions": [
-        "TODO"
+        "1.20.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.20.1",
+    "primaryColor": "#9333EA",
+    "secondaryColor": "#C084FC",
     "primaryLanguage": "ko",
     "languages": [
         "ko"
@@ -21,8 +21,9 @@
         "AS"
     ],
     "gameTypes": [
-        "TODO"
+        "PvP",
+        "Survival"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "PvP",
     "website": "https://playmc.kr"
 }
