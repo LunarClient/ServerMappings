@@ -1,7 +1,7 @@
 {
     "id": "orbitmc",
     "name": "OrbitMC",
-    "description": "Brazilian PvP and Practice server",
+    "description": "Practice PvP server with ranked duels, custom kits, parties and arenas",
     "addresses": [
         "orbitmc.club"
     ],
@@ -9,11 +9,20 @@
     "primaryColor": "#F07000",
     "secondaryColor": "#F08000",
     "minecraftVersions": [
+        "1.7.*",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
         "1.21.*",
         "26.1.*",
-        "26.2.*"
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "1.21",
+    "primaryMinecraftVersion": "1.21.11",
     "crossplay": true,
     "offline": true,
     "primaryRegion": "SA",
@@ -24,7 +33,14 @@
     "languages": [
         "pt-BR",
         "pt-PT",
-        "en"
+        "en",
+        "es-EN",
+        "tr",
+        "ar",
+        "fr",
+        "de",
+        "ko",
+        "pl"
     ],
     "primaryGameType": "PvP",
     "gameTypes": [
