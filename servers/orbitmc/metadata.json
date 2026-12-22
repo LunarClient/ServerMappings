@@ -9,7 +9,6 @@
     "primaryColor": "#F07000",
     "secondaryColor": "#F08000",
     "minecraftVersions": [
-        "1.12.*",
         "1.16.*",
         "1.17.*",
         "1.18.*",
