@@ -13,12 +13,15 @@
     "minecraftVersions": [
         "1.7.*",
         "1.8.*",
-        "1.21.*",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
         "26.1.*",
         "26.2.*",
-        "26.3.*"
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "26.2",
+    "primaryMinecraftVersion": "26.4.1",
     "crossplay": false,
     "primaryRegion": "EU",
     "regions": [
