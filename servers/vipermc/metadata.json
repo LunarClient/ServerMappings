@@ -1,17 +1,18 @@
 {
     "id": "vipermc",
     "name": "ViperMC",
-    "website": "https://www.vipermc.net/",
-    "store": "https://store.vipermc.net/",
+    "website": "https://www.vipermc.com/",
+    "store": "https://vipermc.com/store",
     "description": "We're your home with the Hardcore Factions and the PotPvP gamemodes!",
     "addresses": [
         "viperhcf.com",
         "viperhcf.net",
         "vipermc.com",
         "vipermc.net",
+        "vipermc.org",
         "cobra.gg"
     ],
-    "primaryAddress": "play.vipermc.net",
+    "primaryAddress": "play.vipermc.com",
     "primaryColor": "#2197fc",
     "secondaryColor": "#f88f28",
     "minecraftVersions": [
@@ -30,12 +31,20 @@
     "socials": {
         "twitter": "ViperMC",
         "discord": "https://discord.com/invite/viper",
-        "tiktok": "@vipermc"
+        "tiktok": "@vipermc",
+        "youtube": "@PlayViper"
     },
     "compliance": {
-        "privacyPolicy": "https://www.vipermc.net/policy",
-        "termsOfService": "https://www.vipermc.net/tos",
-        "rules": "https://www.vipermc.net/rules"
+        "privacyPolicy": "https://www.vipermc.net/privacy/",
+        "termsOfService": "https://www.vipermc.net/terms/",
+        "rules": "https://www.vipermc.com/rules/"
     },
-    "presentationVideo": "ZTUm5WUAcVY"
+    "votingLinks": [
+        "https://minecraftservers.org/server/697766",
+        "https://minecraft-mp.com/server-s368509",
+        "https://minecraft-server-list.com/server/526135/",
+        "https://best-minecraft-servers.co/server-viper.33786",
+        "https://16bitmc.net/server/940"
+    ],
+    "presentationVideo": "J-zyQRJWaaQ"
 }
