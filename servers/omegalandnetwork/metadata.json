@@ -1,7 +1,7 @@
 {
     "id": "omegalandnetwork",
     "name": "OmegaLand",
-    "description": "Network de Minecraft con la modalidad Survival OP en la 1.21.11",
+    "description": "Minecraft network featuring an OP Survival game mode on version 1.21.11",
     "addresses": [
         "omegaland.club"
     ],
@@ -28,6 +28,7 @@
         "Survival"
     ],
     "primaryGameType": "Survival",
+    "website": "https://www.omegaland.club/",
     "store": "https://tienda.omegaland.club/",
     "socials": {
         "discord": "https://discord.com/invite/vdXUSN3AqB",
