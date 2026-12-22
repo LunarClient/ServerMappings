@@ -3,9 +3,9 @@
     "name": "VoidSMP",
     "description": "A arabic SMP lifesteal server.",
     "addresses": [
-        "voidmc.ddns.net"
+        "voidsmp.live"
     ],
-    "primaryAddress": "voidmc.ddns.net",
+    "primaryAddress": "voidsmp.live",
     "primaryColor": "#9F2B68",
     "secondaryColor": "#301934",
     "minecraftVersions": [
