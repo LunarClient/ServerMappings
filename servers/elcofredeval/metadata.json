@@ -1,7 +1,7 @@
 {
     "id": "elcofredeval",
     "name": "El Cofre de Val",
-    "description": "Nuevo mundo, más diversión!",
+    "description": "Nuevo mundo, más diversión",
     "addresses": [
         "elcofredeval.com"
     ],
@@ -28,7 +28,7 @@
     "primaryGameType": "Survival",
     "wiki": "https://elcofredeval.com/ayuda",
     "socials": {
-        "discord": "https://discord.elcofredeval.com"
+        "discord": "https://discord.gg/2PESNqG8sg/"
     },
     "website": "https://elcofredeval.com",
     "store": "https://elcofredeval.com/tienda"
