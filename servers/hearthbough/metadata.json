@@ -1,0 +1,57 @@
+{
+    "id": "hearthbough",
+    "name": "Hearthbough",
+    "description": "Bring your friends, two are enough: survival, minigames and creative plots",
+    "addresses": [
+        "hearthbough.com"
+    ],
+    "primaryAddress": "play.hearthbough.com",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#E8702A",
+    "secondaryColor": "#F7BE4A",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Minigames",
+        "Creative",
+        "PvP",
+        "Casual"
+    ],
+    "primaryGameType": "Survival",
+    "crossplay": true,
+    "website": "https://hearthbough.com",
+    "store": "https://hearthbough.tebex.store",
+    "votingLinks": [
+        "https://minecraftservers.org/server/697710",
+        "https://minecraft-serverlist.com/server/7555",
+        "https://minecraftpocket-servers.com/server/134995/",
+        "https://topg.org/minecraft-servers/server-690057",
+        "https://minecraft-mp.com/server-s368445",
+        "https://minelist.io/hearthbough",
+        "https://mcvoting.com/hearthbough"
+    ],
+    "presentationVideo": "K-pXIdKDYOk",
+    "socials": {
+        "discord": "https://discord.gg/GwKZqJ6fUr",
+        "youtube": "@hearthbough",
+        "instagram": "hearthbough",
+        "tiktok": "@hearthbough"
+    },
+    "compliance": {
+        "rules": "https://hearthbough.com/rules/"
+    }
+}
