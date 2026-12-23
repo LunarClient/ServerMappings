@@ -3,7 +3,8 @@
     "name": "SoupMC",
     "description": "Hardcore Games with custom kits, Practice and classic Soup PvP combat",
     "addresses": [
-        "soupmc.com"
+        "soupmc.com",
+        "sopamc.com"
     ],
     "primaryAddress": "soupmc.com",
     "primaryColor": "#F0B000",
