@@ -8,7 +8,7 @@
     "primaryAddress": "shinniya25.network",
     "minecraftVersions": [
         "1.8.*",
-        "26.*"
+        "26.3.*"
     ],
     "primaryMinecraftVersion": "1.8.9",
     "primaryColor": "#459df4",
