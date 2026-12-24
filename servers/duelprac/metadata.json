@@ -1,0 +1,43 @@
+{
+    "id": "duelprac",
+    "name": "DuelPrac",
+    "description": "Competitive PvP practice: ranked duels, FFA and Battle Royale",
+    "addresses": [
+        "duelprac.net"
+    ],
+    "primaryAddress": "play.duelprac.net",
+    "minecraftVersions": [
+        "1.21.11",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#C060FF",
+    "secondaryColor": "#6E1FB3",
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "de"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Practice",
+        "PvP",
+        "Crystal PvP",
+        "Competitive"
+    ],
+    "primaryGameType": "Practice",
+    "website": "https://www.duelprac.net",
+    "store": "https://shop.duelprac.net",
+    "socials": {
+        "discord": "https://discord.gg/duelprac",
+        "youtube": "@DuelPrac",
+        "tiktok": "@duelprac.net"
+    },
+    "crossplay": true
+}
