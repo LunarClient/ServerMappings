@@ -8,7 +8,7 @@
     "primaryAddress": "shinniya25.network",
     "minecraftVersions": [
         "1.8.*",
-        "1.21.*"
+        "26.*"
     ],
     "primaryMinecraftVersion": "1.8.9",
     "primaryColor": "#459df4",
@@ -29,7 +29,7 @@
         "Survival"
     ],
     "socials": {
-        "discord": "https://discord.gg/37SfWYjqsg"
+        "discord": "https://discord.gg/j63RvsDECN"
     },
     "crossplay": false
 }
