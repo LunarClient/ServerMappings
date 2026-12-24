@@ -1,22 +1,18 @@
 {
     "id": "smitesmp",
     "name": "SmiteSMP",
-    "description": "Play PvP and Survival on SmiteSMP.",
+    "store": "https://store.smitesmp.org",
+    "description": "SmiteSMP is competitive minecraft server made for the best fighters.",
     "addresses": [
-        "smitesmp.lol"
+        "smitesmp.org"
     ],
-    "primaryAddress": "smitesmp.lol",
-    "primaryColor": "#d000fb",
-    "secondaryColor": "#f00eff",
+    "primaryAddress": "smitesmp.org",
+    "primaryColor": "#9B06C7",
+    "secondaryColor": "#C307FB",
     "minecraftVersions": [
-        "1.16.*",
-        "1.17.*",
-        "1.18.*",
-        "1.19.*",
-        "1.20.*",
         "1.21.*"
     ],
-    "primaryMinecraftVersion": "1.21.4",
+    "primaryMinecraftVersion": "1.21.11",
     "crossplay": false,
     "primaryRegion": "EU",
     "regions": [
@@ -25,12 +21,12 @@
     "primaryLanguage": "en",
     "languages": [
         "en"
+        
     ],
     "gameTypes": [
-        "PvP",
         "Survival"
     ],
     "socials": {
-        "discord": "https://discord.gg/5SpuVnaRFj"
+        "discord": "https://discord.com/invite/smitesmp"
     }
 }
