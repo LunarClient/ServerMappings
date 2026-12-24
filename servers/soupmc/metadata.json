@@ -1,0 +1,59 @@
+{
+    "id": "soupmc",
+    "name": "SoupMC",
+    "description": "Hardcore Games with custom kits, Practice and classic Soup PvP combat",
+    "addresses": [
+        "soupmc.com",
+        "sopamc.com"
+    ],
+    "primaryAddress": "soupmc.com",
+    "primaryColor": "#F0B000",
+    "secondaryColor": "#E0401A",
+    "minecraftVersions": [
+        "1.7.*",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "crossplay": true,
+    "offline": true,
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "primaryLanguage": "pt-BR",
+    "languages": [
+        "pt-BR",
+        "es-EN",
+        "en",
+        "tr",
+        "ar",
+        "fr",
+        "de",
+        "ko",
+        "pl"
+    ],
+    "primaryGameType": "Soup PvP",
+    "gameTypes": [
+        "Practice",
+        "Soup PvP",
+        "PvP",
+        "KitPvP",
+        "Competitive"
+    ],
+    "website": "https://soupmc.com",
+    "store": "https://loja.soupmc.com",
+    "socials": {
+        "discord": "https://discord.com/invite/3AxdRC8RWy"
+    }
+}
