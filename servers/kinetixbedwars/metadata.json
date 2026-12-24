@@ -1,0 +1,43 @@
+{
+    "id": "kinetixbedwars",
+    "name": "Kinetix Bedwars",
+    "description": "Low-ping Asian BedWars server built for smooth, competitive 1.8 PvP.",
+    "addresses": [
+        "kinetixbw.fun"
+    ],
+    "primaryAddress": "play.kinetixbw.fun",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#df0c0c",
+    "secondaryColor": "#ffffff",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "Competitive",
+        "Minigames",
+        "Practice",
+        "PvP"
+    ],
+    "primaryGameType": "Competitive",
+    "socials": {
+        "discord": "https://discord.gg/SZaCyQaUyp"
+    }
+}
