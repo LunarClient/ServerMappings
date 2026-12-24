@@ -1,0 +1,61 @@
+{
+    "id": "vertexprison",
+    "name": "Vertex Prison",
+    "description": "OP Prison with private mines, pets, robots, gangs and Java + Bedrock",
+    "addresses": [
+        "vertexprison.net"
+    ],
+    "primaryAddress": "play.vertexprison.net",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#7b5cff",
+    "secondaryColor": "#2de1fc",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Prison"
+    ],
+    "primaryGameType": "Prison",
+    "store": "https://store.vertexprison.net",
+    "votingLinks": [
+        "https://minecraft-mp.com/server-s367606",
+        "https://minecraftservers.org/server/696881",
+        "https://topg.org/minecraft-servers/server-689329",
+        "https://minecraft.buzz/server/vertex-prison",
+        "https://minecraft-server-list.com/server/525408/",
+        "https://www.planetminecraft.com/server/vertex-prison-op-prison-private-mines-pets-amp-robots-gangs-300-season-prizes/"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/CKgqDqjUkC"
+    },
+    "crossplay": true
+}
