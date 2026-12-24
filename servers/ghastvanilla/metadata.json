@@ -1,0 +1,41 @@
+{
+    "id": "ghastvanilla",
+    "name": "Ghast Vanilla",
+    "store": "https://store.ghastvanilla.xyz",
+    "description": "A Shop-survival server with a good comunity",
+    "addresses": [
+        "ghastvanilla.xyz"
+    ],
+    "primaryAddress": "ghastvanilla.xyz",
+    "primaryColor": "#7DEBEB",
+    "secondaryColor": "#FFFFFF",
+    "minecraftVersions": [
+        "1.21.11",
+        "26.1.*",
+		"26.2.*",
+		"26.3.*",
+		"26.4.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "crossplay": true,
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryLanguage": "en",
+    "languages": [ 
+        "en"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Crystal PvP",
+        "Open World",
+        "PvP"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/t9WX5aZDE6"
+    },
+    "votingLinks": [
+        "https://mc-servers.gg/server/ghast-vanilla"
+    ]
+}
