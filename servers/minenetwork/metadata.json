@@ -1,0 +1,36 @@
+{
+    "id": "minenetwork",
+    "name": "MineNetwork",
+    "website": "https://minenetwork.fr",
+    "store": "https://minenetwork.fr/shop",
+    "wiki": "https://minenetwork.fr/wiki/skyblock",
+    "description": "French network with Skyblock and Tycoon: quests, pets, bosses and treasures.",
+    "addresses": [
+        "minenetwork.fr",
+        "wheatmc.fr"
+    ],
+    "primaryAddress": "play.minenetwork.fr",
+    "primaryColor": "#87C1FF",
+    "secondaryColor": "#0661C2",
+    "minecraftVersions": [
+        "26.2.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryLanguage": "fr",
+    "languages": [
+        "fr"
+    ],
+    "gameTypes": [
+        "Skyblock",
+        "Tycoon"
+    ],
+    "primaryGameType": "Skyblock",
+    "crossplay": true,
+    "socials": {
+        "discord": "https://discord.gg/minenetwork"
+    }
+}
