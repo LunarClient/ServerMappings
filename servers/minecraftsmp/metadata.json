@@ -1,0 +1,18 @@
+{
+    "id": "minecraftsmp",
+    "name": "Minecraft SMP",
+    "description": "Survival SMP with a cozy Winter Season",
+    "addresses": ["5.83.134.18"],
+    "primaryAddress": "5.83.134.18",
+    "minecraftVersions": ["26.3"],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#8E4DBF",
+    "secondaryColor": "#1A1030",
+    "primaryLanguage": "de",
+    "languages": ["de"],
+    "primaryRegion": "EU",
+    "regions": ["EU"],
+    "gameTypes": ["Survival"],
+    "primaryGameType": "Survival",
+    "crossplay": false
+}
