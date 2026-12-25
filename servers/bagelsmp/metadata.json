@@ -1,0 +1,59 @@
+{
+    "id": "bagelsmp",
+    "name": "BagelSMP",
+    "website": "https://bagelsmp.com",
+    "store": "https://bagelsmp.com/store",
+    "description": "Become the best player by grinding for loot and fighting others!",
+    "addresses": [
+        "bagelsmp.com",
+        "bagelsmp.org",
+        "baglesmp.com",
+        "baglesmp.net"
+    ],
+    "primaryAddress": "bagelsmp.com",
+    "primaryColor": "#F7A64A",
+    "secondaryColor": "#2A1C08",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "crossplay": true,
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryGameType": "Survival",
+    "gameTypes": [
+        "Survival",
+        "Crystal PvP",
+        "Open World",
+        "PvP",
+        "Hardcore"
+    ],
+    "socials": {
+        "twitter": "BagelSMP",
+        "discord": "https://discord.gg/bagelsmp",
+        "youtube": "@BagelSMPServer",
+        "instagram": "BagelSMP",
+        "tiktok": "@BagelSMP"
+    },
+    "votingLinks": [
+        "https://minecraftservers.org/server/691080",
+        "https://minecraft-mp.com/server-s361818",
+        "https://topminecraftservers.org/server/45166",
+        "https://minecraft-server-list.com/server/522242/",
+        "https://minecraft.buzz/server/bagelsmp-22884"
+    ],
+    "compliance": {
+        "privacyPolicy": "https://bagelsmp.com/privacy",
+        "termsOfService": "https://bagelsmp.com/terms",
+        "support": "https://bagelsmp.com/support"
+    }
+}
