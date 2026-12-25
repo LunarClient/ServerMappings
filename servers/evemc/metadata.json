@@ -1,0 +1,48 @@
+{
+    "id": "evemc",
+    "name": "EVE MC",
+    "description": "An MMO-inspired survival server with quests, bosses, and team PvP.",
+    "addresses": [
+        "evemc.com",
+        "evemc.net",
+        "evemc.eu"
+    ],
+    "primaryAddress": "evemc.com",
+    "minecraftVersions": [
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#2027fe",
+    "secondaryColor": "#f129ff",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "PvP",
+        "PvE",
+        "Factions",
+        "Survival",
+        "Competitive"
+    ],
+    "primaryGameType": "PvP",
+    "website": "https://store.evemc.com/",
+    "store": "https://store.evemc.com",
+    "compliance": {
+        "rules": "https://store.evemc.com/rules"
+    },
+    "socials": {
+        "discord": "https://discord.gg/evemc",
+        "youtube": "@evemc-server",
+        "tiktok": "@evemc_com"
+    }
+}
