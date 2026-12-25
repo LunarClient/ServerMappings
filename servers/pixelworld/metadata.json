@@ -1,0 +1,24 @@
+{
+  "id": "pixelworld",
+  "name": "PixelWorld",
+  "description": "PixelWorld Network - PvP, GensOP and Survival",
+  "addresses": [
+    "pixelworld.lol"
+  ],
+  "primaryAddress": "pixelworld.lol",
+  "primaryColor": "#008CFF",
+  "secondaryColor": "#061B45",
+  "primaryLanguage": "es-EN",
+  "languages": [
+    "es-EN"
+  ],
+  "primaryRegion": "EU",
+  "regions": [
+    "EU"
+  ],
+  "gameTypes": [
+    "PvP"
+  ],
+  "primaryGameType": "PvP",
+  "crossplay": true
+}
