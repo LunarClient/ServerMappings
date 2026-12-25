@@ -1,0 +1,34 @@
+{
+    "id": "legacycraft",
+    "name": "LegacyCraft SMP",
+    "website": "https://legacycraft.in.th/",
+    "description": "Explore Thailand in Minecraft at 1:50 scale. Build your story!",
+    "addresses": [
+        "legacycraft.in.th"
+    ],
+    "primaryAddress": "play.legacycraft.in.th",
+    "primaryColor": "#3b82f6",  
+    "secondaryColor": "#67e8f9",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.1.2",
+    "crossplay": true,
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "socials": {
+        "discord": "https://discord.com/invite/legacycraft"
+    }
+}

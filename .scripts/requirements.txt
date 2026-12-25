@@ -1,0 +1,6 @@
+Pillow
+webptools
+jsonschema
+requests
+tld
+langdetect

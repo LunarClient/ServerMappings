@@ -1,0 +1,54 @@
+{
+    "id": "sparkane",
+    "name": "Sparkane",
+    "store": "https://sparkane.com/shop",
+    "description": "Choose from 30+ challenges and play solo or with friends.",
+    "addresses": [
+        "sparkane.com"
+    ],
+    "primaryAddress": "play.sparkane.com",
+    "primaryColor": "#FFA500",
+    "secondaryColor": "#F0EDED",
+    "minecraftVersions": [
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "crossplay": true,
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryLanguage": "de",
+    "languages": [
+        "de",
+        "en"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Adventure"
+    ],
+    "socials": {
+        "twitter": "SparkaneMC",
+        "discord": "https://discord.gg/sparkane",
+        "youtube": "@Sparkane",
+        "instagram": "sparkanemc",
+        "tiktok": "@sparkane"
+    },
+    "votingLinks": [
+        "https://namemc.com/server/sparkane.com"
+    ],
+    "website": "https://sparkane.com",
+    "wiki": "https://sparkane.com/guides",
+    "primaryGameType": "Survival",
+    "compliance": {
+        "privacyPolicy": "https://sparkane.com/legal/privacy-policy",
+        "termsOfService": "https://sparkane.com/legal/terms",
+        "rules": "https://sparkane.com/rules",
+        "support": "https://sparkane.com/discord"
+    }
+}

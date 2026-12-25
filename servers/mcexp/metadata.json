@@ -1,0 +1,31 @@
+{
+    "id": "mcexp",
+    "name": "MCEXP",
+    "website": "https://www.mcexp.it/",
+    "store": "https://shop.minecraftexperience.it/",
+    "description": "Build a kingdom with friends, claim land and explore dungeons on MCEXP Kingdoms.",
+    "addresses": [
+        "minecraftexperience.it",
+        "mcexp.it"
+    ],
+    "primaryAddress": "play.mcexp.it",
+    "primaryColor": "#fbe135",
+    "secondaryColor": "#000000",
+    "minecraftVersions": [
+        "1.21.11",
+        "26.3"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "socials": {
+        "discord": "https://discord.com/invite/XPqSg7SKRg",
+        "instagram": "minecraftexperience.it",
+        "tiktok": "@minecraftexperience.it"
+    }
+}

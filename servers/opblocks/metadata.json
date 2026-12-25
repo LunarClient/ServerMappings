@@ -1,0 +1,47 @@
+{
+    "id": "opblocks",
+    "name": "OPBlocks",
+    "website": "https://opblocks.com/",
+    "store": "https://store.opblocks.com/",
+    "description": "A high-quality Minecraft Prison, Skyblock, and Survival SMP server",
+    "addresses": [
+        "opblocks.com"
+    ],
+    "primaryAddress": "opblocks.com",
+    "primaryColor": "#9638b5",
+    "secondaryColor": "#e8becc",
+    "minecraftVersions": [
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "crossplay": true,
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "primaryGameType": "Prison",
+    "gameTypes": [
+        "Prison",
+        "Survival",
+        "Skyblock",
+        "Cobblemon",
+        "Creative"
+    ],
+    "socials": {
+        "twitter": "opblocks",
+        "discord": "https://discord.com/invite/tXPUtSPTMN",
+        "youtube": "UC3uucqNHTcwadJKG2Hrnfow",
+        "tiktok": "@opblocks"
+    },
+    "compliance": {
+        "rules": "https://opblocks.com/rules/"
+    }
+}

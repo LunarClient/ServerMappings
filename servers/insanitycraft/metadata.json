@@ -1,0 +1,50 @@
+{
+    "id": "insanitycraft",
+    "name": "InsanityCraft",
+    "website": "https://insanitycraft.net/",
+    "store": "https://store.insanitycraft.net/",
+    "description": "Play Survival SMP, Skyblock, Factions, Lifesteal, and more!",
+    "addresses": [
+        "insanitycraft.net"
+    ],
+    "primaryAddress": "lunar.insanitycraft.net",
+    "primaryColor": "#f2c92d",
+    "secondaryColor": "#a5de55",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "crossplay": true,
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Skyblock",
+        "Factions",
+        "Lifesteal"
+    ],
+    "socials": {
+        "twitter": "insanitycraftMC",
+        "discord": "https://discord.com/invite/X4GVwDW",
+        "youtube": "UC0oNHWiHQVnOj5ZP1zHXMEA",
+        "instagram": "insanitycraftmc",
+        "reddit": "InsanityCraftMC",
+        "tiktok": "@insanitycraft"
+    },
+    "compliance": {
+        "privacyPolicy": "https://insanitycraft.net/privacy/",
+        "termsOfService": "https://insanitycraft.net/terms/",
+        "rules": "https://insanitycraft.net/rules/"
+    }
+}

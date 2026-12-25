@@ -1,0 +1,34 @@
+{
+    "id": "plundergames",
+    "name": "Plunder",
+    "description": "Home of Competitive Minecraft PvP",
+    "addresses": [
+        "plunder.rip"
+    ],
+    "primaryAddress": "plunder.rip",
+    "primaryColor": "#f2b210",
+    "secondaryColor": "#bf7104",
+    "minecraftVersions": [
+        "26.2.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "crossplay": false,
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "EU",
+        "OC",
+        "AS",
+        "SA"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "PvP"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/plundergames"
+    }
+}

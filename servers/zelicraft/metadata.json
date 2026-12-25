@@ -1,0 +1,46 @@
+{
+    "id": "zelicraft",
+    "name": "Zelicraft",
+    "description": "Zelicraft Network, Zelika's Minecraft server. Join today!",
+    "addresses": [
+        "zelicraft.com",
+        "zelicraft.net"
+    ],
+    "primaryAddress": "play.zelicraft.com",
+    "minecraftVersions": [
+        "1.20.*",
+        "1.21.*",
+        "26.1.*"
+    ],
+    "primaryMinecraftVersion": "26.1",
+    "primaryColor": "#6408FB",
+    "secondaryColor": "#B589FF",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN",
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "NA",
+        "EU"
+    ],
+    "gameTypes": [
+        "PvP",
+        "Minigames",
+        "Survival",
+        "BoxPvP"
+    ],
+    "primaryGameType": "PvP",
+    "website": "https://zelicraft.com",
+    "compliance": {
+        "privacyPolicy": "https://zelicraft.com/legal/privacidad",
+        "termsOfService": "https://zelicraft.com/legal/terminos",
+        "rules": "https://zelicraft.com/forum/threads/6-normas-de-uso"
+    },
+    "socials": {
+        "discord": "https://discord.com/invite/zelicraft"
+    },
+    "crossplay": true,
+    "offline": false
+}

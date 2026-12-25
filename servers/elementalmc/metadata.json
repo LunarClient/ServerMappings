@@ -1,0 +1,40 @@
+{
+    "id": "elementalmc",
+    "name": "ElementalMC",
+    "store": "https://elementalmc.live/store",
+    "description": "Play Survival, ElementalSMP, and more on ElementalMC.",
+    "addresses": [
+        "elementalmc.live"
+    ],
+    "primaryAddress": "lunar.elementalmc.live",
+    "primaryColor": "#5A08FB",
+    "secondaryColor": "#FFFFFF",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "minecraftVersions": [
+        "26.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "MMORPG",
+        "Factions",
+        "PvP",
+        "Survival"
+    ],
+    "website": "https://elementalmc.live",
+    "primaryGameType": "MMORPG",
+    "socials": {
+        "tiktok": "@play.elementalmc.live",
+        "discord": "https://discord.gg/JkCNDyRyMT",
+        "youtube": "KorraElementalMC"
+    }
+}

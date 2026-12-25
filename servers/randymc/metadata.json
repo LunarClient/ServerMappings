@@ -1,0 +1,46 @@
+{
+    "id": "randymc",
+    "name": "RandyMC",
+    "description": "German network with the School RPG and Lucky Block minigames like LuckyRace",
+    "website": "https://randymc.de",
+    "wiki": "https://randymc.de/en/wiki",
+    "store": "https://randymc.de/shop",
+    "addresses": [
+        "randymc.de"
+    ],
+    "primaryAddress": "randymc.de",
+    "primaryColor": "#5ED6CF",
+    "secondaryColor": "#38BDF8",
+    "minecraftVersions": [
+        "26.3"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryLanguage": "de",
+    "languages": [
+        "de",
+        "en"
+    ],
+    "crossplay": false,
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryGameType": "Roleplay",
+    "gameTypes": [
+        "Roleplay",
+        "Minigames",
+        "PvE",
+        "PvP"
+    ],
+    "presentationVideo": "Q8PpApu5O08",
+    "socials": {
+        "discord": "https://discord.gg/RandyMC",
+        "youtube": "@RandyMC-Network"
+    },
+    "compliance": {
+        "support": "https://randymc.de/en/dashboard/tickets/new",
+        "privacyPolicy": "https://randymc.de/en/privacy",
+        "termsOfService": "https://randymc.de/en/terms",
+        "rules": "https://randymc.de/en/rules"
+    }
+}

@@ -1,0 +1,29 @@
+{
+"id": "hypermc",
+"name": "HyperMC",
+"description": "The leading Italian server for competitive play and custom survival modes.",
+"website": "https://www.hyper-mc.it",
+"addresses": [
+"hyper-mc.it"
+],
+"primaryAddress": "hyper-mc.it",
+"primaryColor": "#ff2a2a",
+"secondaryColor": "#1a1a1e",
+"minecraftVersions": [
+"1.21",
+"1.21.8"
+],
+"primaryMinecraftVersion": "1.21.8",
+"gameTypes": [
+"PvP",
+"Survival",
+"KitPvP",
+"Minigames"
+],
+"socials": {
+"discord": "https://discord.gg/Bgut9vVz8X",
+"youtube": "HyperMC Official",
+"tiktok": "@hypermc_official",
+"twitch": "HyperMC_Network"
+}
+}

@@ -1,0 +1,41 @@
+{
+    "id": "orbitmc",
+    "name": "OrbitMC",
+    "description": "Brazilian PvP and Practice server",
+    "addresses": [
+        "orbitmc.club"
+    ],
+    "primaryAddress": "orbitmc.club",
+    "primaryColor": "#F07000",
+    "secondaryColor": "#F08000",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*"
+    ],
+    "primaryMinecraftVersion": "1.21",
+    "crossplay": true,
+    "offline": true,
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "primaryLanguage": "pt-BR",
+    "languages": [
+        "pt-BR",
+        "pt-PT",
+        "en"
+    ],
+    "primaryGameType": "PvP",
+    "gameTypes": [
+        "PvP",
+        "Practice"
+    ],
+    "website": "https://orbitmc.club",
+    "socials": {
+        "discord": "https://discord.com/invite/6fkuKZMtKf",
+        "youtube": "@Hunt-mc-com",
+        "instagram": "huntmcnetwork",
+        "tiktok": "@huntmc.com"
+    }
+}

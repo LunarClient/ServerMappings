@@ -1,0 +1,37 @@
+{
+    "id": "mcpvp",
+    "name": "PvP Club",
+    "store": "https://store.mcpvp.club",
+    "description": "Modern practice server",
+    "addresses": [
+        "mcpvp.club"
+    ],
+    "primaryAddress": "mcpvp.club",
+    "primaryColor": "#ee092f",
+    "secondaryColor": "#ffffff",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "1.21.8",
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "EU",
+        "AS",
+        "OC"
+    ],
+    "primaryGameType": "Practice",
+    "gameTypes": [
+        "Practice",
+        "PvP",
+        "Competitive",
+        "Crystal PvP"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/cWUgYP7fvE"
+    }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "irisnetwork",
+  "name": "IrisCraft",
+  "description": "Towny survival with mcMMO, jobs, player shops and custom enchants.",
+  "addresses": [
+    "iriscraft.org"
+  ],
+  "primaryAddress": "play.iriscraft.org",
+  "store": "https://store.iriscraft.org",
+  "primaryColor": "#B57EDC",
+  "secondaryColor": "#5B2A86",
+  "minecraftVersions": [
+    "26.2",
+    "26.3"
+  ],
+  "primaryMinecraftVersion": "26.2",
+  "gameTypes": [
+    "Towny",
+    "Survival"
+  ],
+  "primaryGameType": "Towny",
+  "languages": [
+    "en"
+  ],
+  "primaryLanguage": "en",
+  "regions": [
+    "NA"
+  ],
+  "primaryRegion": "NA",
+  "socials": {
+    "discord": "https://discord.com/invite/qqpC2RgwpC"
+  },
+  "crossplay": false,
+  "offline": false
+}
