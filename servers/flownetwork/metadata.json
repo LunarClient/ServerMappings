@@ -1,0 +1,30 @@
+{
+    "id": "flownetwork",
+    "name": "Flow Network",
+    "description": "1.8 HCF and KitMap PvP with custom classes, abilities and queues",
+    "addresses": [
+        "flowpvp.cc"
+    ],
+    "primaryAddress": "flowpvp.cc",
+    "minecraftVersions": [
+        "1.7.10",
+        "1.8.9"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#1DB6C4",
+    "secondaryColor": "#0C1B33",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "HCF",
+        "KitPvP",
+        "PvP"
+    ],
+    "primaryGameType": "HCF"
+}
