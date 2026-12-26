@@ -4,8 +4,7 @@
     "description": "Home of Competitive Minecraft PvP",
     "addresses": [
         "lunar.gg",
-        "lunargg.dev",
-        "mcteams.com"
+        "lunargg.dev"
     ],
     "primaryAddress": "lunar.gg",
     "minecraftVersions": [
@@ -30,6 +29,7 @@
     "gameTypes": [
         "PvP"
     ],
+    "primaryGameType": "PvP",
     "website": "https://www.lunar.gg",
     "store": "https://store.lunar.gg",
     "compliance": {

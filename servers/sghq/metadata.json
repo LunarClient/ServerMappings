@@ -1,0 +1,33 @@
+{
+    "id": "sghq",
+    "name": "Aurix Network",
+    "website": "https://aurix.rip",
+    "store": "https://survivalgam.es/store",
+    "description": "Classic Survival Games, UHC, and competitive PvP.",
+    "addresses": [
+        "sghq.eu",
+        "survivalgam.es",
+        "aurix.rip"
+    ],
+    "primaryAddress": "aurix.rip",
+    "primaryColor": "#dfbb78",
+    "secondaryColor": "#171c16",
+    "minecraftVersions": [
+        "1.7.*",
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "crossplay": false,
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Minigames",
+        "PvP",
+        "UHC"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/G7cS2WBhgv"
+    }
+}
