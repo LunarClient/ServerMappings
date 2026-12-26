@@ -1,0 +1,46 @@
+{
+    "id": "everglow",
+    "name": "EverGlow Network",
+    "description": "Generator islands (Gens) and factory building (Sparks) - Java & Bedrock",
+    "addresses": [
+        "everglow.network"
+    ],
+    "primaryAddress": "play.everglow.network",
+    "minecraftVersions": [
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#3cff6e",
+    "secondaryColor": "#00e5ff",
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "de"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Tycoon"
+    ],
+    "primaryGameType": "Tycoon",
+    "website": "https://everglow.network",
+    "compliance": {
+        "privacyPolicy": "https://rules.everglow.network/#privacy",
+        "termsOfService": "https://rules.everglow.network/#terms",
+        "rules": "https://rules.everglow.network/"
+    },
+    "socials": {
+        "discord": "https://discord.gg/fPXz8hZWCx",
+        "tiktok": "@everglownetwork"
+    },
+    "crossplay": true
+}
