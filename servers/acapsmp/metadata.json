@@ -1,21 +1,30 @@
 {
     "id": "acapsmp",
     "name": "MongolVibes",
-    "website": "https://www.mnvibes.org",
-    "store": "https://mnvibes.org/#store",
-    "description": "MongolVibes is a chill Minecraft server for Mongolian gamers.",
+    "website": "https://mnvibes.com",
+    "store": "https://mnvibes.com/store",
+    "description": "Mongolian Survival SMP featuring PvP tierlists, player economy, teams, and Java & Bedrock crossplay.",
     "addresses": [
+        "mnvibes.com",
+        "play.mnvibes.com",
         "mnvibes.org",
         "mnvibes.mn",
         "mongolvibes.net"
     ],
-    "primaryAddress": "mnvibes.org",
-    "primaryColor": "#050053",
-    "secondaryColor": "#00f5ff",
+    "primaryAddress": "mnvibes.com",
+    "primaryColor": "#fbbf24",
+    "secondaryColor": "#f97316",
     "minecraftVersions": [
-        "1.21.*"
+        "1.21.*",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4",
+        "26.4.1"
     ],
-    "primaryMinecraftVersion": "1.21.8",
+    "primaryMinecraftVersion": "26.3",
     "crossplay": true,
     "primaryRegion": "AS",
     "regions": [
@@ -35,9 +44,9 @@
         "discord": "https://discord.com/invite/XKFtYsN7YF"
     },
     "compliance": {
-        "privacyPolicy": "https://www.mnvibes.org/#privacy",
-        "termsOfService": "https://www.mnvibes.org/#terms",
-        "rules": "https://www.mnvibes.org/#rules"
+        "privacyPolicy": "https://mnvibes.com/privacy",
+        "termsOfService": "https://mnvibes.com/tos",
+        "rules": "https://mnvibes.com/rules"
     },
     "presentationVideo": "M_AQ9zDow8c"
 }
