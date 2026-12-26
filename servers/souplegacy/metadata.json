@@ -1,0 +1,37 @@
+{
+    "id": "souplegacy",
+    "name": "SoupLegacy",
+    "description": "Spanish-speaking 1.8 Soup KitPvP with kits, duels, clans and events.",
+    "addresses": [
+        "kitpvp.es"
+    ],
+    "primaryAddress": "kitpvp.es",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "gameTypes": [
+        "Soup PvP",
+        "KitPvP",
+        "PvP"
+    ],
+    "primaryGameType": "Soup PvP",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN",
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "primaryColor": "#45CCFF",
+    "secondaryColor": "#060A14",
+    "website": "https://kitpvp.es",
+    "store": "https://kitpvp.es/tienda",
+    "socials": {
+        "discord": "https://discord.gg/g9qaywqVfc"
+    },
+    "crossplay": false,
+    "offline": true
+}
