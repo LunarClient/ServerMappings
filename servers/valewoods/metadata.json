@@ -1,0 +1,38 @@
+{
+    "id": "valewoods",
+    "name": "ValeWoods",
+    "description": "Your next Survival adventure starts in ValeWoods",
+    "addresses": [
+        "valewoods.com"
+    ],
+    "primaryAddress": "mc.valewoods.com",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#e9dc1f",
+    "secondaryColor": "#5ffbff",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival"
+}
