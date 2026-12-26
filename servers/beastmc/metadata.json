@@ -1,13 +1,13 @@
 {
     "id": "beastmc",
     "name": "BeastMC Network",
-    "website": "https://beastmc.xyz",
-    "store": "https://tienda.beastmc.xyz",
-    "description": "Test your combat skills on BeastMC Network.",
+    "website": "https://beastmc.us",
+    "store": "https://www.beastmc.us/tienda",
+    "description": "Play BoxPvP and Survival exclusively on BeastMC Network.",
     "addresses": [
-        "beastmc.xyz"
+        "beastmc.us"
     ],
-    "primaryAddress": "beastmc.xyz",
+    "primaryAddress": "beastmc.us",
     "primaryColor": "#FF0000",
     "secondaryColor": "#FF6B6B",
     "minecraftVersions": [

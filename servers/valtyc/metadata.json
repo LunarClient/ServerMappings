@@ -1,0 +1,44 @@
+{
+    "id": "valtyc",
+    "name": "Valtyc",
+    "description": "Survival with dungeons, pets, clans, jobs and a fantasy world to explore",
+    "website": "https://valtyc.net/",
+    "store": "https://tienda.valtyc.net/",
+    "addresses": [
+        "valtyc.net"
+    ],
+    "primaryAddress": "valtyc.net",
+    "primaryColor": "#eccc3a",
+    "secondaryColor": "#5a4410",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "crossplay": true,
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "SA",
+        "EU"
+    ],
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryGameType": "Survival",
+    "gameTypes": [
+        "Survival",
+        "PvE",
+        "PvP",
+        "Adventure"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/valtyc"
+    },
+    "compliance": {
+        "rules": "https://valtyc.net/reglas"
+    }
+}

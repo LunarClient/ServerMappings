@@ -1,0 +1,43 @@
+{
+    "id": "endlessmc",
+    "name": "Endless Network",
+    "description": "Survival with relics, KitPvP with ranked duels",
+    "addresses": [
+        "endlessmc.net"
+    ],
+    "primaryAddress": "play.endlessmc.net",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#3467c4",
+    "secondaryColor": "#80c7f9",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Survival",
+        "KitPvP",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://endlessmc.net",
+    "store": "https://endlessmc.net/store",
+    "compliance": {
+        "termsOfService": "https://endlessmc.net/terms",
+        "rules": "https://endlessmc.net/rules"
+    },
+    "socials": {
+        "discord": "https://discord.gg/EndlessMC"
+    },
+    "crossplay": true
+}

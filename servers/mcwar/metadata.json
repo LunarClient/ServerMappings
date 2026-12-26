@@ -1,0 +1,28 @@
+{
+    "id": "mcwar",
+    "name": "MCWAR",
+    "description": "Guns, zombies and open-world PvP on Islands, plus Goose Games royale",
+    "addresses": ["mcwar.co"],
+    "primaryAddress": "mcwar.co",
+    "minecraftVersions": ["1.21.10"],
+    "primaryMinecraftVersion": "1.21.10",
+    "primaryColor": "#eea04e",
+    "secondaryColor": "#c03010",
+    "primaryLanguage": "en",
+    "languages": ["en"],
+    "primaryRegion": "NA",
+    "regions": ["NA"],
+    "gameTypes": ["Open World", "PvP", "Survival", "PvE", "Minigames"],
+    "primaryGameType": "Open World",
+    "website": "https://www.mcwar.co",
+    "wiki": "https://www.mcwar.co/wiki",
+    "store": "https://www.mcwar.co/store",
+    "compliance": {
+        "privacyPolicy": "https://www.mcwar.co/privacy"
+    },
+    "socials": {
+        "discord": "https://discord.gg/c7GkrdM",
+        "youtube": "@Duq58"
+    },
+    "crossplay": false
+}

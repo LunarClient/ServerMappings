@@ -1,0 +1,33 @@
+{
+  "id": "apollopvp",
+  "name": "ApolloPvP",
+  "description": "Survival SMP with Simple Voice Chat, community, and adventure.",
+  "addresses": [
+    "apollopvp.net"
+  ],
+  "primaryAddress": "play.apollopvp.net",
+  "minecraftVersions": [
+    "26.3"
+  ],
+  "primaryMinecraftVersion": "26.3",
+  "gameTypes": [
+    "Survival"
+  ],
+  "primaryGameType": "Survival",
+  "primaryColor": "#7C5CFF",
+  "secondaryColor": "#111827",
+  "primaryLanguage": "en",
+  "languages": [
+    "en"
+  ],
+  "primaryRegion": "NA",
+  "regions": [
+    "NA"
+  ],
+  "socials": {
+    "discord": "https://discord.gg/hCkC68pa2U",
+    "youtube": "@ApolloPvPMC"
+  },
+  "crossplay": false,
+  "offline": false
+}
