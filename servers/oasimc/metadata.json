@@ -1,7 +1,7 @@
 {
     "id": "oasimc",
     "name": "OasiMC",
-    "description": "OasiMC  Explore, Survive, Fight and Compete!",
+    "description": "Explore, Survive, Fight and Compete!",
     "addresses": [
         "oasimc.it"
     ],
@@ -40,7 +40,8 @@
         "https://minecraft-italia.net/lista/server/oasi-mc/"
     ],
     "socials": {
-        "discord": "https://discord.gg/28648WbUv"
+        "discord": "https://discord.gg/g5aAYA443f"
     },
-    "crossplay": true
+    "crossplay": true,
+    "offline": true
 }
