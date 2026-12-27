@@ -1,31 +1,31 @@
 {
-  "id": "pikastudioarchmc",
-  "name": "ArchMC",
-  "description": "Survival, Creative, BedWars, PvP and infinite hardcore Parkour.",
-  "addresses": [
-    "archmc.pikastudio.org"
-  ],
-  "primaryAddress": "archmc.pikastudio.org",
-  "minecraftVersions": [
-    "26.3.*"
-  ],
-  "primaryMinecraftVersion": "26.3",
-  "primaryColor": "#00B4FF",
-  "secondaryColor": "#00E5FF",
-  "primaryLanguage": "en",
-  "languages": [
-    "en"
-  ],
-  "primaryRegion": "AS",
-  "regions": [
-    "AS"
-  ],
-  "gameTypes": [
-    "Minigames",
-    "Survival",
-    "Creative",
-    "KitPvP",
-    "Parkour"
-  ],
-  "primaryGameType": "Minigames"
+    "id": "pikastudioarchmc",
+    "name": "ArchMC",
+    "description": "Survival, Creative, BedWars, PvP and infinite hardcore Parkour.",
+    "addresses": [
+        "archmc.pikastudio.org"
+    ],
+    "primaryAddress": "archmc.pikastudio.org",
+    "minecraftVersions": [
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#00B4FF",
+    "secondaryColor": "#00E5FF",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "Minigames",
+        "Survival",
+        "Creative",
+        "KitPvP",
+        "Parkour"
+    ],
+    "primaryGameType": "Minigames"
 }
