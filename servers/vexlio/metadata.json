@@ -1,0 +1,41 @@
+{
+    "id": "vexlio",
+    "name": "Vexlio",
+    "description": "Czech and Slovak Survival with classes, spells and boss dungeons",
+    "addresses": [
+        "vexlio.cz"
+    ],
+    "primaryAddress": "mc.vexlio.cz",
+    "minecraftVersions": [
+        "26.2",
+        "26.3"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#3d8ae6",
+    "secondaryColor": "#8fd3ff",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "MMORPG",
+        "Minigames",
+        "PvE"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://vexlio.cz",
+    "store": "https://vexlio.cz/obchod",
+    "wiki": "https://vexlio.cz/wiki",
+    "compliance": {
+        "privacyPolicy": "https://vexlio.cz/soukromi",
+        "termsOfService": "https://vexlio.cz/obchodni-podminky",
+        "rules": "https://vexlio.cz/pravidla",
+        "support": "https://vexlio.cz/napoveda"
+    },
+    "socials": {
+        "discord": "https://discord.gg/SDzsNU329Q"
+    },
+    "crossplay": false,
+    "offline": true
+}
