@@ -3,7 +3,7 @@
   "name": "ArchMC",
   "description": "Survival, Creative, BedWars, PvP and infinite hardcore Parkour.",
   "addresses": [
-    "pikastudio.org"
+    "archmc.pikastudio.org"
   ],
   "primaryAddress": "archmc.pikastudio.org",
   "minecraftVersions": [
@@ -27,6 +27,5 @@
     "KitPvP",
     "Parkour"
   ],
-  "primaryGameType": "Minigames",
-  "crossplay": false
+  "primaryGameType": "Minigames"
 }
