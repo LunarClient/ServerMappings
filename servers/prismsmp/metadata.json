@@ -1,21 +1,17 @@
 {
     "id": "prismsmp",
     "name": "Prism SMP",
-    "website": "https://prismsmp.tebex.io/",
     "description": "The Europe Survival Economy Server",
     "addresses": [
-        "prismsmp.io"
+        "prismsmp.net"
     ],
-    "primaryAddress": "play.prismsmp.io",
+    "primaryAddress": "play.prismsmp.net",
     "primaryColor": "#FFFFFF",
     "secondaryColor": "#7739ED",
     "minecraftVersions": [
-        "1.16.*",
-        "1.17.*",
-        "1.18.*",
-        "1.19.*",
-        "1.20.*",
-        "1.21.*"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*"
     ],
     "primaryMinecraftVersion": "1.21.11",
     "crossplay": true,
@@ -28,9 +24,12 @@
         "en"
     ],
     "gameTypes": [
+        "Survival",
         "PvP",
-        "Survival"
+        "Minigames"
     ],
+    "primaryGameType": "Survival",
+    "store": "https://prismsmp.tebex.io/",
     "socials": {
         "discord": "https://discord.com/invite/psmp",
         "tiktok": "@swexts"

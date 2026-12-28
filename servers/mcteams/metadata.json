@@ -24,7 +24,10 @@
         "en"
     ],
     "gameTypes": [
-        "PvP"
+        "PvP",
+        "Open World",
+        "Soup PvP",
+        "Survival"
     ],
     "socials": {
         "twitter": "MCTeams_",
