@@ -29,12 +29,16 @@
         "Survival"
     ],
     "socials": {
-        "discord": "https://discord.gg/tNpRWhB8jF"
+        "discord": "https://discord.gg/tNpRWhB8jF",
+        "facebook": "61589885641352"
     },
     "compliance": {
-        "rules": "https://www.cyoriasmp.com/rules"
+        "rules": "https://www.cyoriasmp.com/rules",
+        "privacyPolicy": "https://www.cyoriasmp.com/privacy/",
+        "termsOfService": "https://www.cyoriasmp.com/tos"
     },
     "votingLinks": [
         "https://playserver.in.th/index.php/Server/Cyoria-SMP-108472"
-    ]
+    ],
+    "primaryGameType": "Survival"
 }
