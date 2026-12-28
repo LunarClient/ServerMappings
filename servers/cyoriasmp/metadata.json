@@ -39,5 +39,6 @@
     "votingLinks": [
         "https://playserver.in.th/index.php/Server/Cyoria-SMP-108472"
     ],
-    "primaryGameType": "Survival"
+    "primaryGameType": "Survival",
+    "wiki": "https://wiki.cyoriasmp.com/"
 }
