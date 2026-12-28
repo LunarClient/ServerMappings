@@ -1,0 +1,10 @@
+{
+  "id": "atomomc",
+  "name": "AtomoMC",
+  "website": "https://atomomc.it",
+  "description": "Public Minecraft server for the AtomoMC community.",
+  "addresses": [
+    "atomomc.it"
+  ],
+  "primaryAddress": "play.atomomc.it"
+}
