@@ -1,10 +1,26 @@
 {
-  "id": "atomomc",
-  "name": "AtomoMC",
-  "website": "https://atomomc.it",
-  "description": "Public Minecraft server for the AtomoMC community.",
-  "addresses": [
-    "atomomc.it"
-  ],
-  "primaryAddress": "play.atomomc.it"
+    "id": "atomomc",
+    "name": "AtomoMC",
+    "description": "Public Minecraft server for the AtomoMC community.",
+    "addresses": [
+        "atomomc.it"
+    ],
+    "primaryAddress": "play.atomomc.it",
+    "minecraftVersions": [
+        "1.21.11"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#00FFFF",
+    "secondaryColor": "#FF0000",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Smp",
+    "Hardcore"
+    ],
+    "crossplay": true,
+    "website": "https://atomomc.it"
 }
+
