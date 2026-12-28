@@ -1,0 +1,26 @@
+{
+    "id": "atomomc",
+    "name": "AtomoMC",
+    "description": "Public Minecraft server for the AtomoMC community.",
+    "addresses": [
+        "atomomc.it"
+    ],
+    "primaryAddress": "play.atomomc.it",
+    "minecraftVersions": [
+        "1.21.11"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#4CC9F0",
+    "secondaryColor": "#F4A261",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Smp",
+    "Hardcore"
+    ],
+    "crossplay": true,
+    "website": "https://atomomc.it"
+}
+
