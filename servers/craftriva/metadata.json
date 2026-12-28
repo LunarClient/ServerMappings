@@ -1,0 +1,50 @@
+{
+    "id": "craftriva",
+    "name": "CraftRiva",
+    "description": "Join now for a quality Minecraft experience and nonstop fun!",
+    "addresses": [
+        "craftriva.com"
+    ],
+    "primaryAddress": "oyna.craftriva.com",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+    ],
+    "primaryMinecraftVersion": "1.21.4",
+    "primaryColor": "#2ca1fe",
+    "secondaryColor": "#0058c9",
+    "primaryLanguage": "tr",
+    "languages": [
+        "tr"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Towny",
+        "Survival"
+    ],
+    "primaryGameType": "Towny",
+    "website": "https://craftriva.com/",
+    "votingLinks": [
+        "https://minecraft-mp.com/server-s361124"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/craftriva",
+        "youtube": "@CraftRiva",
+        "instagram": "craftrivamc",
+        "tiktok": "@craftriva"
+    },
+    "tebexStore": {
+        "background": {
+            "lowerColor": "#014399",
+            "upperColor": "#2ca1fe"
+        }
+    }
+}
