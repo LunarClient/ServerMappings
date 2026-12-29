@@ -1,15 +1,16 @@
 {
     "id": "zenavia",
     "name": "Zenavia",
-    "description": "French Minigames server with huge content",
+    "description": "French minigames server with Parkour, PvP and your own Freebuild world",
     "addresses": [
         "zenavia.net"
     ],
     "primaryAddress": "play.zenavia.net",
     "minecraftVersions": [
-        "26.2"
+        "26.3",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "26.2",
+    "primaryMinecraftVersion": "26.3",
     "primaryColor": "#00DDFF",
     "secondaryColor": "#236FEA",
     "primaryLanguage": "fr",
