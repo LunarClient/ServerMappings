@@ -26,8 +26,8 @@
     ],
     "gameTypes": [
         "Survival",
-        "Lifesteal",
-        "PvP"
+        "PvP",
+        "Lifesteal"
     ],
     "primaryGameType": "Survival",
     "socials": {
