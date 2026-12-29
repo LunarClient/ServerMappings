@@ -34,7 +34,7 @@
     },
     "compliance": {
         "rules": "https://www.cyoriasmp.com/rules",
-        "privacyPolicy": "https://www.cyoriasmp.com/privacy/",
+        "privacyPolicy": "https://www.cyoriasmp.com/privacy",
         "termsOfService": "https://www.cyoriasmp.com/tos"
     },
     "votingLinks": [
