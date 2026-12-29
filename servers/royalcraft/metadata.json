@@ -1,0 +1,53 @@
+{
+    "id": "royalcraft",
+    "name": "RoyalCraft",
+    "description": "Brazilian Survival, SMP and RankUP server for Java and Bedrock players",
+    "addresses": [
+        "royalcraft.top"
+    ],
+    "primaryAddress": "jogar.royalcraft.top",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#FF7A2A",
+    "secondaryColor": "#FFD21F",
+    "primaryLanguage": "pt-BR",
+    "languages": [
+        "pt-BR"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Prison"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://royalcraft.top/",
+    "store": "https://royalcraft.top/loja/",
+    "wiki": "https://wiki.royalcraft.top/",
+    "compliance": {
+        "privacyPolicy": "https://royalcraft.top/politica-de-privacidade/",
+        "termsOfService": "https://royalcraft.top/termos-e-condicoes/",
+        "rules": "https://wiki.royalcraft.top/regras"
+    },
+    "socials": {
+        "discord": "https://discord.com/invite/JP6f4K8CFf",
+        "youtube": "@RoyalCraftOficial",
+        "tiktok": "@_royalcraft"
+    },
+    "crossplay": true,
+    "offline": true
+}
