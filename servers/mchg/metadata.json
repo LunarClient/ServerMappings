@@ -1,7 +1,7 @@
 {
     "id": "mchg",
     "name": "MCHG Hardcore Games",
-    "description": "Small fan remake of the 2013 Hardcore Games. 70 kits, soup, all free.",
+    "description": "Fan remake of the 2013 Hardcore Games. 70 free kits, soup, starts when you join.",
     "addresses": [
         "playmchg.com"
     ],
@@ -14,7 +14,11 @@
     "secondaryColor": "#86613f",
     "primaryLanguage": "en",
     "languages": [
-        "en"
+        "en",
+        "pt-BR",
+        "es-EN",
+        "fr",
+        "de"
     ],
     "primaryRegion": "NA",
     "regions": [
@@ -23,11 +27,21 @@
     "gameTypes": [
         "Soup PvP",
         "Hardcore",
+        "KitPvP",
         "PvP"
     ],
     "primaryGameType": "Soup PvP",
     "crossplay": false,
     "website": "https://playmchg.com",
+    "wiki": "https://playmchg.com/kits",
+    "votingLinks": [
+        "https://minecraft-mp.com/server-s369174"
+    ],
+    "compliance": {
+        "privacyPolicy": "https://playmchg.com/#privacy",
+        "rules": "https://playmchg.com/#rules",
+        "support": "https://discord.gg/BZutvuEgWj"
+    },
     "socials": {
         "discord": "https://discord.gg/BZutvuEgWj"
     }
