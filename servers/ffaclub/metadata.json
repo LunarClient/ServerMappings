@@ -3,9 +3,7 @@
   "name": "FFAClub",
   "description": "PvP network featuring Mace FFA, Crystal FFA, Battle Royale, and more!",
   "addresses": [
-    "ffaclub.net",
-    "na.ffaclub.net",
-    "eu.ffaclub.net"
+    "ffaclub.net"
   ],
   "primaryAddress": "ffaclub.net",
   "minecraftVersions": [
@@ -31,6 +29,10 @@
   "gameTypes": [
     "PvP",
     "Crystal PvP",
+    "KitPvp",
+    "Competitive",
+    "Practice",
+    "Casual",
     "Minigames"
   ],
   "primaryGameType": "PvP",
