@@ -1,0 +1,30 @@
+{
+    "id": "hollowsmpasia",
+    "name": "Hollow SMP Asia",
+    "description": "Vietnamese survival SMP with PvP arenas, minigames, pets and fishing",
+    "addresses": [
+        "hollowsmp.asia"
+    ],
+    "primaryAddress": "hollowsmp.asia",
+    "minecraftVersions": [
+        "1.21.11"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#8B2FE0",
+    "secondaryColor": "#F5C542",
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP",
+        "Minigames"
+    ],
+    "primaryGameType": "Survival",
+    "socials": {
+        "discord": "https://discord.gg/hollow-smp"
+    },
+    "crossplay": true,
+    "offline": true
+}
