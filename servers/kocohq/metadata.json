@@ -25,7 +25,8 @@
     ],
     "gameTypes": [
         "Practice",
-        "PvP"
+        "PvP",
+        "Minigames"
     ],
     "primaryGameType": "Practice",
     "socials": {
