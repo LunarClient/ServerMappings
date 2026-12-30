@@ -1,0 +1,45 @@
+{
+  "id": "ffaclub",
+  "name": "FFAClub",
+  "description": "PvP network featuring Mace FFA, Crystal FFA, Battle Royale, and more!",
+  "addresses": [
+    "ffaclub.net",
+    "na.ffaclub.net",
+    "eu.ffaclub.net"
+  ],
+  "primaryAddress": "ffaclub.net",
+  "minecraftVersions": [
+    "1.20.*",
+    "1.21.*",
+    "26.1.*",
+    "26.2.*",
+    "26.3.*",
+    "26.4.*"
+  ],
+  "primaryMinecraftVersion": "26.4",
+  "primaryColor": "#ff0032",
+  "secondaryColor": "#a30013",
+  "primaryLanguage": "en",
+  "languages": [
+    "en"
+  ],
+  "primaryRegion": "NA",
+  "regions": [
+    "NA",
+    "EU"
+  ],
+  "gameTypes": [
+    "PvP",
+    "Crystal PvP",
+    "Minigames"
+  ],
+  "primaryGameType": "PvP",
+  "website": "https://ffaclub.net",
+  "store": "https://store.ffaclub.net",
+  "socials": {
+    "discord": "https://discord.gg/gdtrbCGaH2",
+    "youtube": "@ffaclub",
+    "tiktok": "@ffaclub"
+  },
+  "crossplay": true
+}
