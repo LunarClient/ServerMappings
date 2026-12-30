@@ -1,0 +1,36 @@
+{
+    "id": "hexaris",
+    "name": "Hexaris SMP",
+    "description": "A friendly crossplay survival SMP with a player economy",
+    "addresses": [
+        "hexaris.cc"
+    ],
+    "primaryAddress": "hexaris.cc",
+    "minecraftVersions": [
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#4FC677",
+    "secondaryColor": "#611EB5",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Casual",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "store": "https://store.hexaris.cc",
+    "socials": {
+        "discord": "https://discord.com/invite/jTHCYja9hS"
+    },
+    "crossplay": true
+}
