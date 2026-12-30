@@ -22,9 +22,10 @@
         "en"
     ],
     "gameTypes": [
+        "Practice",
         "PvP"
     ],
-    "primaryGameType": "PvP",
+    "primaryGameType": "Practice",
     "socials": {
         "discord": "https://discord.gg/srKSuQqP2z"
     }
