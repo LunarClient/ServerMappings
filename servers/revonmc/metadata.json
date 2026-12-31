@@ -3,9 +3,10 @@
     "name": "RevonMC",
     "description": "Competitive Minecraft BoxPvP network with custom gear and arenas.",
     "addresses": [
+        "revonmc.net",
         "revonmc.xyz"
     ],
-    "primaryAddress": "play.revonmc.xyz",
+    "primaryAddress": "play.revonmc.net",
     "minecraftVersions": [
         "1.19.*",
         "1.20.*",
@@ -29,5 +30,5 @@
         "BoxPvP"
     ],
     "primaryGameType": "BoxPvP",
-    "store": "https://store.revonmc.xyz/"
+    "store": "https://store.revonmc.net/"
 }
