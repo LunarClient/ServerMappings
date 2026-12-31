@@ -1,0 +1,54 @@
+{
+    "id": "teamfitz",
+    "name": "Team Fitz",
+    "description": "From BedWars to Hero Arena: many game modes, one city, no pay-to-win",
+    "addresses": [
+        "team-fitz.de"
+    ],
+    "primaryAddress": "team-fitz.de",
+    "minecraftVersions": [
+        "26.3",
+        "26.4"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#0A6CF0",
+    "secondaryColor": "#7EBAFF",
+    "primaryLanguage": "de",
+    "languages": [
+        "de",
+        "en",
+        "fr",
+        "es-EN",
+        "it",
+        "pt-PT",
+        "pt-BR",
+        "nl",
+        "sv-SE",
+        "no",
+        "pl",
+        "tr",
+        "zh-CN",
+        "ja",
+        "ko"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Minigames",
+        "PvP",
+        "KitPvP",
+        "Practice",
+        "Parkour"
+    ],
+    "primaryGameType": "Minigames",
+    "store": "https://team-fitz.tebex.store",
+    "votingLinks": [
+        "https://minecraft-server.eu/server/index/23D6D"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/5XvNPr8nfX"
+    },
+    "crossplay": true
+}
