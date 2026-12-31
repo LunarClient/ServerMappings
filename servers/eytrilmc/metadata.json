@@ -2,7 +2,7 @@
     "id": "eytrilmc",
     "name": "eytrilmc",
     "website": "",
-    "description": "Play EytrilMC.",
+    "description": "Play EytrilMC u can eran anything.",
     "addresses": [
         "EytrilMC.cc"
     ],
@@ -23,7 +23,6 @@
         "HCF"
     ],
     "socials": {
-        "twitter": "EytrilMC",
         "discord": "https://discord.gg/HwSwNFCQTc"
     }
 }
