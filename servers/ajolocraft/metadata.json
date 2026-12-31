@@ -1,0 +1,38 @@
+{
+    "id": "ajolocraft",
+    "name": "AjoloCraft",
+    "website": "https://web.ajolocraft.net/",
+    "description": "Latin American Minecraft network with Survival, events and more.",
+    "addresses": [
+        "ajolocraft.net"
+    ],
+    "primaryAddress": "ajolocraft.net",
+    "offline": true,
+    "primaryColor": "#ff4dd2",
+    "secondaryColor": "#120b18",
+    "minecraftVersions": [
+        "1.20.4",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*",
+        "26.3",
+        "26.4",
+        "26.4.1"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "primaryGameType": "Survival",
+    "gameTypes": [
+        "Survival",
+        "Roleplay",
+        "PvE"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/xyMwK7Wm23"
+    }
+}
