@@ -1,0 +1,38 @@
+{
+    "id": "strongholdmc",
+    "name": "Stronghold MC",
+    "description": "Survival with claims, custom enchants, events and Bedrock crossplay",
+    "addresses": [
+        "stronghold-mc.com"
+    ],
+    "primaryAddress": "play.stronghold-mc.com",
+    "website": "https://stronghold-mc.com",
+    "store": "https://store.stronghold-mc.com",
+    "socials": {
+        "discord": "https://discord.gg/StrongholdMC"
+    },
+    "primaryColor": "#22D3EE",
+    "secondaryColor": "#0F1B33",
+    "minecraftVersions": [
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.4",
+    "crossplay": true,
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryGameType": "Survival",
+    "gameTypes": [
+        "Survival",
+        "Minigames",
+        "PvP",
+        "Casual"
+    ]
+}
