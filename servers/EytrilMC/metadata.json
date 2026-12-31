@@ -1,7 +1,7 @@
 {
     "id": "eytrilmc",
     "name": "EytrilMC",
-    "website": "https://eytril.org/",
+    "website": "",
     "description": "Play EytrilMC.",
     "addresses": [
         "EytrilMC.cc"
@@ -24,6 +24,6 @@
     ],
     "socials": {
         "twitter": "EytrilMC",
-        "discord": "https://discord.com/invite/HwSwNFCQTc"
+        "discord": "https://discord.gg/HwSwNFCQTc"
     }
 }
