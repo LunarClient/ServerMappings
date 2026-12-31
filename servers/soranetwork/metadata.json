@@ -1,0 +1,72 @@
+{
+    "id": "soranetwork",
+    "name": "Sora Network",
+    "description": "AI Manhunt, Guided PvP Academy Duels, KeepInv RPG SMP, OneBlock & Parkour",
+    "addresses": [
+        "soranetwork.net",
+        "sorasmp.com"
+    ],
+    "primaryAddress": "play.soranetwork.net",
+    "minecraftVersions": [
+        "1.7.*",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.4",
+    "primaryColor": "#38BDF8",
+    "secondaryColor": "#A3E635",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS",
+        "NA",
+        "EU",
+        "OC"
+    ],
+    "gameTypes": [
+        "Minigames",
+        "PvP",
+        "Practice",
+        "Survival",
+        "OneBlock",
+        "Parkour",
+        "Prison",
+        "Lifesteal",
+        "Hardcore",
+        "Creative"
+    ],
+    "primaryGameType": "Minigames",
+    "website": "https://soranetwork.net",
+    "wiki": "https://soranetwork.net/wiki",
+    "store": "https://store.soranetwork.net",
+    "votingLinks": [
+        "https://topg.org/minecraft-servers/server-678850",
+        "https://minecraft.buzz/vote/20594",
+        "https://minecraft-mp.com/server/353430/vote/",
+        "https://minecraftservers.org/server/682849"
+    ],
+    "compliance": {
+        "privacyPolicy": "https://soranetwork.net/privacy",
+        "termsOfService": "https://soranetwork.net/terms",
+        "rules": "https://soranetwork.net/rules",
+        "support": "https://soranetwork.net/support"
+    },
+    "socials": {
+        "discord": "https://discord.gg/qs6v5CQ",
+        "youtube": "@SoraSkyAtic"
+    },
+    "crossplay": true
+}
