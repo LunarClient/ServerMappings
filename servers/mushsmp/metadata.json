@@ -1,0 +1,51 @@
+{
+    "id": "mushsmp",
+    "name": "MushSMP",
+    "description": "A cozy semi-vanilla SMP with an economy, land claiming, and more.",
+    "addresses": [
+        "mushsmp.net"
+    ],
+    "primaryAddress": "mushsmp.net",
+    "minecraftVersions": [
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#ad2929",
+    "secondaryColor": "#f73b3b",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "EU",
+        "OC"
+    ],
+    "gameTypes": [
+        "Vanilla",
+        "Survival",
+        "Casual",
+        "Adventure",
+        "Open World"
+    ],
+    "primaryGameType": "Survival",
+    "store": "https://store.mushsmp.net",
+    "votingLinks": [
+        "https://topg.org/minecraft-servers/server-689621",
+        "https://minecraft-mp.com/server/367901/vote",
+        "https://minecraftservers.org/vote/697141",
+        "https://topminecraftservers.org/vote/45167",
+        "https://minecraft.buzz/vote/mushsmp"
+    ],
+    "compliance": {
+        "rules": "https://rules.mushsmp.net"
+    },
+    "socials": {
+        "discord": "https://discord.gg/mMME96NtyK",
+        "tiktok": "@mushsmpsocial"
+    },
+    "crossplay": true
+}
