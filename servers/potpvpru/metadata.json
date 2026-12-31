@@ -1,7 +1,7 @@
 {
     "id": "potpvpru",
     "name": "PotPvP Russia",
-    "description": "Test your combat skills on PotPvP Russia.",
+    "description": "Community-driven PotPvP server.",
     "addresses": [
         "potpvp.ru"
     ],
@@ -15,13 +15,19 @@
     "primaryMinecraftVersion": "1.8.9",
     "primaryRegion": "EU",
     "regions": [
-        "EU"
+        "EU",
+		"NA",
+		"AS"
     ],
     "primaryLanguage": "en",
     "languages": [
         "en"
     ],
     "gameTypes": [
-        "PvP"
-    ]
+        "PvP",
+		"Competitive"
+    ],
+	"socials": {
+		"discord": "https://discord.com/invite/qbsgGjSY7w"
+	}
 }
