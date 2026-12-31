@@ -4,9 +4,9 @@
     "website": "",
     "description": "Play EytrilMC u can eran anything.",
     "addresses": [
-        "EytrilMC.cc"
+        "eytrilmc.cc"
     ],
-    "primaryAddress": "EytrilMC.cc",
+    "primaryAddress": "eytrilmc.cc",
     "primaryColor": "#FF55FF",
     "secondaryColor": "#AA00AA",
     "minecraftVersions": [
