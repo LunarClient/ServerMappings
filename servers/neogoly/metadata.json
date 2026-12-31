@@ -1,0 +1,55 @@
+{
+    "id": "neogoly",
+    "name": "Neogoly",
+    "description": "Custom Survival RPG with unique dimensions, bosses and progression.",
+    "addresses": [
+        "neogoly.lat"
+    ],
+    "primaryAddress": "play.neogoly.lat",
+    "minecraftVersions": [
+        "26.1.*",
+        "26.2.*",
+        "1.21.11"
+    ],
+    "primaryMinecraftVersion": "26.1.2",
+    "primaryColor": "#a1c8f3",
+    "secondaryColor": "#ffffff",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Adventure",
+        "PvP",
+        "PvE",
+        "Survival",
+        "Open World"
+    ],
+    "primaryGameType": "Adventure",
+    "website": "https://web.neogoly.lat",
+    "store": "https://neogoly.tebex.io/",
+    "votingLinks": [
+        "https://www.40servidoresmc.es/neogoly"
+    ],
+    "compliance": {
+        "termsOfService": "https://neogoly.tebex.io/terms/checkout",
+        "rules": "https://web.neogoly.lat/normas/",
+        "support": "https://discord.com/channels/1119129472873013381/1352508696302977044"
+    },
+    "socials": {
+        "discord": "https://discord.gg/AcntmsbWgr",
+        "instagram": "neogolymc",
+        "tiktok": "@neogolymc"
+    },
+    "crossplay": true,
+    "tebexStore": {
+        "background": {
+            "lowerColor": "#a1c8f3",
+            "upperColor": "#ffffff"
+        }
+    }
+}
