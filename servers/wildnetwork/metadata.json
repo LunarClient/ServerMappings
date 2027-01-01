@@ -2,8 +2,8 @@
     "id": "wildnetwork",
     "name": "WildNetwork",
     "website": "https://wildnetwork.net/",
-    "store": "https://store.wildprison.net/",
-    "description": "The Gold Standard for Minecraft OP Prison",
+    "store": "https://store.wildnetwork.net/",
+    "description": "Custom Skyblock, Prison and Survival. Start your adventure today!",
     "addresses": [
         "wildnetwork.net",
         "wildprison.net"
@@ -30,6 +30,10 @@
     "primaryRegion": "NA",
     "regions": [
         "NA"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
     ],
     "primaryGameType": "Skyblock",
     "gameTypes": [
