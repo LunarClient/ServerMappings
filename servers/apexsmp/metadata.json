@@ -1,0 +1,30 @@
+{
+    "id": "apexsmp",
+    "name": "Apex SMP",
+    "description": "Classic SMP PvP without crystals, plus player-run auctions, teams and bounties.",
+    "addresses": [
+        "apexmc.co.uk"
+    ],
+    "primaryAddress": "play.apexmc.co.uk",
+    "minecraftVersions": [
+        "26.3"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#FF0000",
+    "secondaryColor": "#FFFFFF",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "crossplay": false,
+    "offline": false
+}
