@@ -3,7 +3,7 @@
     "name": "PokeHaven",
     "description": "Pokemon in vanilla Minecraft - No mods required",
     "addresses": [
-        "play.pokehaven.pro"
+        "pokehaven.pro"
     ],
     "primaryAddress": "play.pokehaven.pro",
     "minecraftVersions": [
@@ -30,7 +30,7 @@
         "Adventure"
     ],
     "socials": {
-        "youtube": "https://www.youtube.com/@playpokehaven",
+        "youtube": "@playpokehaven",
         "discord": "https://discord.gg/mKeNWjens4"
     },
     "crossplay": false
