@@ -2,8 +2,8 @@
     "id": "wildnetwork",
     "name": "WildNetwork",
     "website": "https://wildnetwork.net/",
-    "store": "https://store.wildprison.net/",
-    "description": "The Gold Standard for Minecraft OP Prison",
+    "store": "https://store.wildnetwork.net/",
+    "description": "Custom Skyblock, Prison and Survival. Start your adventure today!",
     "addresses": [
         "wildnetwork.net",
         "wildprison.net"
@@ -19,20 +19,44 @@
         "1.18.*",
         "1.19.*",
         "1.20.*",
-        "1.21"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "1.20.6",
+    "primaryMinecraftVersion": "26.2",
     "crossplay": true,
     "primaryRegion": "NA",
     "regions": [
         "NA"
     ],
-    "primaryGameType": "Prison",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryGameType": "Skyblock",
     "gameTypes": [
-        "Prison",
         "Skyblock",
+        "Prison",
         "Survival"
     ],
+    "votingLinks": [
+        "https://minecraftservers.org/server/667473",
+        "https://minecraft-server-list.com/server/442408/",
+        "https://best-minecraft-servers.co/server-wildnetwork.1330",
+        "https://www.curseforge.com/servers/minecraft/game/wildnetwork",
+        "https://minecraft.buzz/server/wildnetwork",
+        "https://minecraft.menu/server-wildnetwork.5193",
+        "https://minecraft-mp.com/server-s226913",
+        "https://play-minecraft-servers.com/minecraft-servers/wildnetwork/",
+        "https://topminecraftservers.org/server/6303",
+        "https://topg.org/minecraft-servers/server-516267"
+    ],
+    "compliance": {
+        "rules": "https://rules.wildnetwork.net",
+        "support": "https://discord.gg/WildPrison"
+    },
     "socials": {
         "twitter": "wild_prison",
         "discord": "https://discord.gg/WildPrison"
