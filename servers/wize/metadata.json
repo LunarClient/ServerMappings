@@ -1,0 +1,36 @@
+{
+    "id": "wize",
+    "name": "Wize",
+    "description": "Wize is the friendly Minecraft server for Capture The Flag crazies!",
+    "addresses": [
+        "wizecraft.com"
+    ],
+    "primaryAddress": "play.wizecraft.com",
+    "minecraftVersions": [
+        "1.21.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#240641",
+    "secondaryColor": "#a5096c",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Creative",
+        "Minigames",
+        "Competitive"
+    ],
+    "primaryGameType": "Creative",
+    "website": "https://wizecraft.com",
+    "compliance": {
+        "rules": "https://wizecraft.com/code-of-thieves"
+    },
+    "socials": {
+        "discord": "https://discord.gg/4myRZ4r"
+    }
+}

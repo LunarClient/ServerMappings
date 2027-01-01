@@ -1,0 +1,53 @@
+{
+    "id": "mitocraft",
+    "name": "Mito Craft",
+    "description": "The Minecraft server you were looking for.",
+    "addresses": [
+        "mitocraft.net"
+    ],
+    "primaryAddress": "mc.mitocraft.net",
+    "minecraftVersions": [
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "1.21.11"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#8b5cf6",
+    "secondaryColor": "#2e003e",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "en",
+        "es-EN",
+        "pt-PT"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "SA",
+        "NA",
+        "EU"
+    ],
+    "gameTypes": [
+        "Adventure",
+        "Casual",
+        "Competitive",
+        "Creative",
+        "Earth",
+        "Minigames",
+        "KitPvP",
+        "MMORPG",
+        "Open World",
+        "Practice",
+        "PvE",
+        "PvP",
+        "Survival",
+        "Towny",
+        "Vanilla"
+    ],
+    "primaryGameType": "Adventure",
+    "website": "https://mitocraft.net",
+    "store": "https://tienda.mitocraft.net/",
+    "socials": {
+        "discord": "https://discord.gg/mitocraft"
+    }
+}

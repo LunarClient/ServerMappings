@@ -1,28 +1,45 @@
 {
-  "id": "cyoriasmp",
-  "name": "Cyoria SMP",
-  "website": "https://www.cyoriasmp.com/",
-  "store": "https://www.cyoriasmp.com/store",
-  "description": "Cyoria SMP: Start from zero and become an emperor in this survival.",
-  "addresses": ["cyoriasmp.com"],
-  "primaryAddress": "play.cyoriasmp.com",
-  "primaryColor": "#00AAFF", 
-  "secondaryColor": "#000000",
-  "minecraftVersions": ["1.21.*", "26.1.*", "26.2.*"],
-  "primaryMinecraftVersion": "1.21.11",
-  "crossplay": true,
-  "primaryRegion": "AS",
-  "regions": ["AS"],
-  "primaryLanguage": "en",
-  "languages": ["en"],
-  "gameTypes": ["Survival"],
-  "socials": {
-    "discord": "https://discord.gg/zJvqw9B3r3"
-  },
-  "compliance": {
-    "rules": "https://www.cyoriasmp.com/terms"
-  },
-  "votingLinks": [
-    "https://playserver.in.th/index.php/Server/Cyoria-SMP-108472"    
-  ]
+    "id": "cyoriasmp",
+    "name": "CyoriaSMP",
+    "website": "https://cyoriasmp.com/",
+    "store": "https://cyoriasmp.com/store",
+    "description": "Semi-Vanilla, land protection, keep inventory, free rewards & 24/7 crossplay.",
+    "addresses": [
+        "cyoriasmp.com"
+    ],
+    "primaryAddress": "play.cyoriasmp.com",
+    "primaryColor": "#00AAFF",
+    "secondaryColor": "#000000",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "crossplay": true,
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/tNpRWhB8jF",
+        "tiktok": "@cyoriasmp_"
+    },
+    "compliance": {
+        "rules": "https://www.cyoriasmp.com/rules",
+        "privacyPolicy": "https://www.cyoriasmp.com/privacy",
+        "termsOfService": "https://www.cyoriasmp.com/tos"
+    },
+    "votingLinks": [
+        "https://playserver.in.th/index.php/Server/Cyoria-SMP-108472"
+    ],
+    "primaryGameType": "Survival",
+    "wiki": "https://wiki.cyoriasmp.com/"
 }

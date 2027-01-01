@@ -1,0 +1,43 @@
+{
+    "id": "hookmc",
+    "name": "HookMC",
+    "description": "Custom Survival with dungeons, bosses, quests, jobs, pets, and PvP.",
+    "addresses": [
+        "hookmc.xyz"
+    ],
+    "primaryAddress": "play.hookmc.xyz",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#8B2CF5",
+    "secondaryColor": "#4A4A52",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "primaryGameType": "Survival",
+    "gameTypes": [
+        "Survival",
+        "MMORPG",
+        "PvP"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/PepxguhvSe"
+    },
+    "offline": true
+}

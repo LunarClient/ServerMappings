@@ -1,7 +1,7 @@
 {
     "id": "veltharia",
     "name": "Veltharia",
-    "description": "Spanish custom survival: blood moons, bosses, lands and ranks.",
+    "description": "Spanish survival with world bosses, events, modern PvP and its own client",
     "addresses": [
         "veltharia.net"
     ],
@@ -10,16 +10,18 @@
         "1.21.*",
         "26.1.*",
         "26.2.*",
-        "26.3.*"
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "26.2",
+    "primaryMinecraftVersion": "26.3",
     "gameTypes": [
         "Survival",
+        "PvP",
         "PvE"
     ],
     "primaryGameType": "Survival",
-    "primaryColor": "#B736EF",
-    "secondaryColor": "#250B3D",
+    "primaryColor": "#C8202C",
+    "secondaryColor": "#16121A",
     "primaryLanguage": "es-EN",
     "languages": [
         "es-EN"
@@ -29,6 +31,8 @@
         "NA",
         "SA"
     ],
+    "website": "https://veltharia.net",
+    "store": "https://tienda.veltharia.net",
     "socials": {
         "discord": "https://discord.gg/veltharia"
     },

@@ -1,0 +1,38 @@
+{
+  "id": "flummy",
+  "name": "Flummy",
+  "website": "https://flummy.club",
+  "store": "https://flummy.club/store",
+  "description": "Network made for the players, by the players",
+  "addresses": [
+    "flummy.club"
+  ],
+  "primaryAddress": "flummy.club",
+  "primaryColor": "#D30000",
+  "secondaryColor": "#faf7f7",
+  "minecraftVersions": [
+    "1.8.*",
+    "1.7.*"
+  ],
+  "primaryMinecraftVersion": "1.8.9",
+  "primaryRegion": "NA",
+  "regions": [
+    "NA"
+  ],
+  "primaryLanguage": "es-EN",
+  "languages": [
+    "es-EN",
+    "en"
+  ],
+  "gameTypes": [
+    "PvP",
+    "UHC",
+    "HCF"
+  ],
+  "socials": {
+    "discord": "https://discord.gg/UxS3SR2vvS"
+  },
+  "votingLinks": [
+    "https://es.namemc.com/server/flummy.club"
+  ]
+}

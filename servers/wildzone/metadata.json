@@ -1,0 +1,37 @@
+{
+    "id": "wildzone",
+    "name": "WildZone",
+    "description": "Full PvP Aqua: upgrade your pickaxe, brave dungeons and rise to the top!",
+    "addresses": [
+        "wildzone.net"
+    ],
+    "primaryAddress": "wildzone.net",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#92c641",
+    "secondaryColor": "#233b1b",
+    "primaryLanguage": "pt-BR",
+    "languages": [
+        "pt-BR"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "gameTypes": [
+        "PvP",
+        "Factions",
+        "Competitive"
+    ],
+    "primaryGameType": "PvP",
+    "website": "https://wildzone.net",
+    "store": "https://wildzone.net/loja",
+    "socials": {
+        "discord": "https://discord.gg/vBpscyRTYM"
+    }
+}

@@ -1,0 +1,44 @@
+
+{
+  "id": "caelusmc",
+  "name": "CaelusMC",
+  "description": "Beyond the ordinary.",
+  "addresses": [
+    "caelusmc.it"
+  ],
+  "primaryAddress": "play.caelusmc.it",
+  "gameTypes": [
+    "Towny"
+  ],
+  "primaryGameType": "Towny",
+  "primaryColor": "#7D2EE6",
+  "secondaryColor": "#C46DFB",
+  "minecraftVersions": [
+    "1.21.8"
+  ],
+  "primaryMinecraftVersion": "1.21.8",
+  "languages": [
+    "it"
+  ],
+  "primaryLanguage": "it",
+  "regions": [
+    "EU"
+  ],
+  "primaryRegion": "EU",
+  "website": "https://caelusmc.it",
+  "store": "https://caelusmc.it/store",
+  "wiki": "https://caelusmc.it/wiki",
+  "socials": {
+    "discord": "https://discord.com/invite/v6jmTGJUVP",
+    "instagram": "caelusmc.it",
+    "tiktok": "@caelusmc.it",
+    "youtube": "@CaelusMinecraft"
+  },
+  "compliance": {
+    "privacyPolicy": "https://caelusmc.it/privacy",
+    "termsOfService": "https://caelusmc.it/termini",
+    "rules": "https://caelusmc.it/regolamento"
+  },
+  "crossplay": false,
+  "offline": true
+}

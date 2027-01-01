@@ -1,0 +1,46 @@
+{
+    "id": "parry",
+    "name": "ParryMC",
+    "description": "Steel Meets Stone. Every Duel Counts.",
+    "addresses": [
+        "parry.men"
+    ],
+    "primaryAddress": "parry.men",
+    "minecraftVersions": [
+        "1.7.10",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.4.1",
+    "primaryColor": "#EBAE4A",
+    "secondaryColor": "#1C1511",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryGameType": "Practice",
+    "gameTypes": [
+        "PvP",
+        "Practice",
+        "Minigames"
+    ],
+    "website": "https://parry.men",
+    "crossplay": false,
+    "socials": {
+        "discord": "https://discord.gg/8d2wM52fXg"
+    }
+}

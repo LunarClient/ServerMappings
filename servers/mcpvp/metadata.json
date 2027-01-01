@@ -10,7 +10,11 @@
     "primaryColor": "#ee092f",
     "secondaryColor": "#ffffff",
     "minecraftVersions": [
-        "1.21.*"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
     "primaryMinecraftVersion": "1.21.8",
     "primaryRegion": "NA",

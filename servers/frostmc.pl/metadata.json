@@ -1,0 +1,52 @@
+{
+    "id": "frostmc.pl",
+    "name": "FROSTMC.PL",
+    "description": "Polish PvP server with a custom resource pack and unique gameplay.",
+    "addresses": [
+        "frostmc.pl"
+    ],
+    "primaryAddress": "frostmc.pl",
+    "minecraftVersions": [
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "1.16.5"
+    ],
+    "primaryMinecraftVersion": "1.21.8",
+    "primaryColor": "#00e5ef",
+    "secondaryColor": "#ffffff",
+    "primaryLanguage": "pl",
+    "languages": [
+        "pl"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Anarchy",
+        "BoxPvP",
+        "KitPvP",
+        "PvP",
+        "Competitive"
+    ],
+    "primaryGameType": "BoxPvP",
+    "website": "https://www.frostmc.pl/",
+    "store": "https://sklep.frostmc.pl/",
+    "votingLinks": [
+        "https://serwerycraft.pl/"
+    ],
+    "compliance": {
+        "privacyPolicy": "https://sklep.frostmc.pl/polityka-prywatnosci",
+        "rules": "https://sklep.frostmc.pl/regulamin"
+    },
+    "socials": {
+        "discord": "https://discord.gg/tfDsUZzkeG",
+        "youtube": "@FROSTMCPL",
+        "tiktok": "@frostmcpl"
+    }
+}

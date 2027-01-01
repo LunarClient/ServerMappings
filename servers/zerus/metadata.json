@@ -13,16 +13,26 @@
         "1.21.*",
         "26.1.*",
         "26.2.*",
-        "26.3.*"
+        "26.3.*",
+        "26.4.*"
     ],
     "primaryMinecraftVersion": "26.2",
     "primaryRegion": "AS",
     "regions": [
         "AS"
     ],
+    "primaryLanguage": "ko",
+    "languages": [
+        "ko",
+        "en",
+        "ja",
+        "zh-CN"
+    ],
     "gameTypes": [
         "Survival",
-        "PvP"
+        "Vanilla",
+        "PvP",
+        "Crystal PvP"
     ],
     "socials": {
         "discord": "https://discord.gg/eV5qKX5JYd"

@@ -1,0 +1,36 @@
+{
+  "id": "wickpvp",
+  "name": "WickPvP",
+  "description": "OldHCF and more in WickPvP!",
+  "addresses": [
+    "wickpvp.cc"
+  ],
+  "primaryAddress": "wickpvp.cc",
+  "gameTypes": [
+    "HCF",
+    "Practice"
+  ],
+  "primaryGameType": "HCF",
+  "primaryColor": "#99FFEE",
+  "secondaryColor": "#FFFFFF",
+  "minecraftVersions": [
+    "1.7.*",
+    "1.8.*"
+  ],
+  "primaryMinecraftVersion": "1.8.9",
+  "primaryLanguage": "es-EN",
+  "languages": [
+    "es-EN"
+  ],
+  "primaryRegion": "SA",
+  "regions": [
+    "SA"
+  ],
+  "store": "https://store.wickpvp.cc",
+  "socials": {
+    "twitter": "WickHCF",
+    "discord": "https://discord.gg/XTvwQrQkFP"
+  },
+  "offline": true,
+  "crossplay": false
+}

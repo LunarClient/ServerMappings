@@ -1,0 +1,36 @@
+{
+    "id": "vexyra",
+    "name": "VexyraMC",
+    "description": "Spanish Gens and Skyblock RPG server for Java and Bedrock",
+    "addresses": [
+        "vexyra.net"
+    ],
+    "primaryAddress": "play.vexyra.net",
+    "minecraftVersions": [
+        "1.21.*"
+    ],
+    "primaryMinecraftVersion": "1.21.6",
+    "primaryColor": "#b56cf0",
+    "secondaryColor": "#f06bc8",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA",
+        "SA"
+    ],
+    "gameTypes": [
+        "Skyblock",
+        "Tycoon",
+        "Survival"
+    ],
+    "primaryGameType": "Skyblock",
+    "website": "https://vexyra.net",
+    "store": "https://vexyra.net/tienda",
+    "socials": {
+        "discord": "https://discord.gg/PkfxnWR7Nk"
+    },
+    "crossplay": true
+}

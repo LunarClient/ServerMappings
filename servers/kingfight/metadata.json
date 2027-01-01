@@ -20,7 +20,8 @@
     ],
     "primaryLanguage": "fr",
     "languages": [
-        "fr"
+        "fr",
+        "en"
     ],
     "primaryGameType": "Factions",
     "gameTypes": [

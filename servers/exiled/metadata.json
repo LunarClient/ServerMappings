@@ -1,0 +1,41 @@
+{
+    "id": "exiled",
+    "name": "Exiled",
+    "website": "https://exiledmc.com/",
+    "wiki": "https://exiledmc.miraheze.org/",
+    "store": "https://exiled.tebex.store/",
+    "description": "Dark fantasy Souls RPG with 3D bosses and parry combat. Zero mods needed!",
+    "addresses": [
+        "exiledmc.com"
+    ],
+    "primaryAddress": "exiledmc.com",
+    "primaryColor": "#C7A24D",
+    "secondaryColor": "#12101D",
+    "minecraftVersions": [
+        "26.2.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryGameType": "MMORPG",
+    "gameTypes": [
+        "MMORPG",
+        "Adventure",
+        "PvE",
+        "Open World"
+    ],
+    "presentationVideo": "W9H64bf5los",
+    "socials": {
+        "discord": "https://discord.com/invite/exiledmc",
+        "youtube": "@PlayExiledMC",
+        "instagram": "playexiledmc",
+        "tiktok": "@exiledmc0",
+        "twitter": "ExiledSocial"
+    }
+}

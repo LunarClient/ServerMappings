@@ -1,0 +1,40 @@
+{
+  "id": "muffinsmp",
+  "name": "MuffinSMP",
+  "store": "https://store.muffinsmp.com/",
+  "description": "Claim land, fight for loot, and take on dungeon bosses with your team!",
+  "addresses": [
+    "muffinsmp.com"
+  ],
+  "primaryAddress": "muffinsmp.com",
+  "primaryColor": "#FFCE66",
+  "secondaryColor": "#FCB619",
+  "minecraftVersions": [
+    "1.21.*",
+    "26.1.*",
+    "26.2.*",
+    "26.3.*"
+  ],
+  "primaryMinecraftVersion": "26.2",
+  "crossplay": true,
+  "primaryRegion": "NA",
+  "regions": [
+    "NA"
+  ],
+  "primaryLanguage": "en",
+  "languages": [
+    "en"
+  ],
+  "primaryGameType": "Survival",
+  "gameTypes": [
+    "Survival",
+    "PvP",
+    "Hardcore",
+    "Open World"
+  ],
+  "socials": {
+    "discord": "https://discord.gg/XtdnJpgKmy",
+    "youtube": "MuffinSMPofficial",
+    "tiktok": "@muffinsmpcom"
+  }
+}

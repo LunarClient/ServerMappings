@@ -1,0 +1,36 @@
+
+{
+  "id": "lushpvpnetwork",
+  "name": "LushPvP Network",
+  "description": "A Minecraft network focused on competitive PvP, KitPvP and Hardcore Factions.",
+  "addresses": [
+    "lushpvp.cc"
+  ],
+  "primaryAddress": "lushpvp.cc",
+  "minecraftVersions": [
+    "1.8.*"
+  ],
+  "primaryMinecraftVersion": "1.8.9",
+  "primaryColor": "#F97316",
+  "secondaryColor": "#FACC15",
+  "primaryLanguage": "es-EN",
+  "languages": [
+    "es-EN",
+    "en"
+  ],
+  "primaryRegion": "NA",
+  "regions": [
+    "NA"
+  ],
+  "gameTypes": [
+    "Practice",
+    "PvP",
+    "KitPvP",
+    "HCF"
+  ],
+  "primaryGameType": "HCF",
+  "socials": {
+    "discord": "https://discord.com/invite/DzSCDcsuzN"
+  },
+  "crossplay": false
+}

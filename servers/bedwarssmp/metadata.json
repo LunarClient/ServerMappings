@@ -1,0 +1,52 @@
+{
+    "id": "bedwarssmp",
+    "name": "Bedwars SMP",
+    "description": "Survival where your bed is your home. Protect it, trade and fight for more.",
+    "addresses": [
+        "bwsmp.net",
+        "bedwarssmp.net",
+        "bedwarsmp.net"
+    ],
+    "primaryAddress": "bwsmp.net",
+    "minecraftVersions": [
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#ff2744",
+    "secondaryColor": "#14161f",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://store.bwsmp.net",
+    "store": "https://store.bwsmp.net",
+    "compliance": {
+        "privacyPolicy": "https://store.bwsmp.net/privacy",
+        "termsOfService": "https://store.bwsmp.net/terms",
+        "rules": "https://store.bwsmp.net/rules"
+    },
+    "socials": {
+        "discord": "https://discord.gg/T9gSWYWMuD"
+    },
+    "crossplay": true,
+    "offline": true
+}

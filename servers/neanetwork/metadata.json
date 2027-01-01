@@ -2,7 +2,7 @@
     "id": "neanetwork",
     "name": "Nea Network",
     "website": "https://nea-network.tebex.io/",
-    "description": "Explore a new world and new experiences",
+    "description": "Spanish custom survival with land claims, jobs, and quests.",
     "addresses": [
         "neantw.fun"
     ],
@@ -10,10 +10,10 @@
     "primaryColor": "#FF5555",
     "secondaryColor": "#FFFFFF",
     "minecraftVersions": [
-        "1.21"
+        "1.21.11"
     ],
-    "primaryMinecraftVersion": "1.21",
-    "crossplay": false,
+    "primaryMinecraftVersion": "1.21.11",
+    "crossplay": true,
     "primaryRegion": "NA",
     "regions": [
         "NA"
