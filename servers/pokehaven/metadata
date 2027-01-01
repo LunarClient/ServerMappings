@@ -1,0 +1,37 @@
+{
+    "id": "pokehaven",
+    "name": "PokeHaven",
+    "description": "Pokemon in vanilla Minecraft - No mods required",
+    "addresses": [
+        "play.pokehaven.pro"
+    ],
+    "primaryAddress": "play.pokehaven.pro",
+    "minecraftVersions": [
+        "1.21.4"
+    ],
+    "primaryMinecraftVersion": "1.21.4",
+    "primaryColor": "#37B5F5",
+    "secondaryColor": "#F6C518",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "NA",
+        "EU",
+        "OC",
+        "AS",
+        "SA"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Open World",
+        "Adventure"
+    ],
+    "socials": {
+        "youtube": "https://www.youtube.com/@playpokehaven",
+        "discord": "https://discord.gg/mKeNWjens4"
+    },
+    "crossplay": false
+}
