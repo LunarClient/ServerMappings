@@ -19,18 +19,22 @@
         "1.18.*",
         "1.19.*",
         "1.20.*",
-        "1.21"
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "1.20.6",
+    "primaryMinecraftVersion": "26.2",
     "crossplay": true,
     "primaryRegion": "NA",
     "regions": [
         "NA"
     ],
-    "primaryGameType": "Prison",
+    "primaryGameType": "Skyblock",
     "gameTypes": [
-        "Prison",
         "Skyblock",
+        "Prison",
         "Survival"
     ],
     "socials": {
