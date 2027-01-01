@@ -35,7 +35,11 @@
         "rules": "https://cubixmc.fr/reglement"
     },
     "socials": {
-        "discord": "https://discord.gg/UFd3eRh"
+        "twitter": "CubixMCFR",
+        "discord": "https://discord.gg/UFd3eRh",
+        "youtube": "CubixMCOFF",
+        "tiktok": "@cubixmcoff",
+        "facebook": "CubixMC"
     },
     "crossplay": true
 }
