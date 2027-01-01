@@ -1,0 +1,32 @@
+{
+    "id": "flowsmp",
+    "name": "Flow SMP",
+    "description": "A diamond SMP with new plugins every season and daily events.",
+    "addresses": [
+        "flowsmp.my-smp.net"
+    ],
+    "primaryAddress": "flowsmp.my-smp.net",
+    "minecraftVersions": [
+        "1.21.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#E53232",
+    "secondaryColor": "#121831",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "store": "https://flow-smp.tebex.store",
+    "socials": {
+        "discord": "https://discord.gg/realflowsmp"
+    }
+}
