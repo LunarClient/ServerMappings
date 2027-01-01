@@ -1,0 +1,53 @@
+{
+    "id": "arconia",
+    "name": "Arconia",
+    "description": "Czech RPG server with 9 dungeons, 30 bosses and a SkyRealm world",
+    "addresses": [
+        "arconia.cz"
+    ],
+    "primaryAddress": "mc.arconia.cz",
+    "minecraftVersions": [
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.1.2",
+    "primaryColor": "#8b2be2",
+    "secondaryColor": "#3fd0e0",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvE",
+        "MMORPG",
+        "Skyblock",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://arconia.cz",
+    "store": "https://arconia.cz/obchod",
+    "wiki": "https://arconia.cz/wiki",
+    "votingLinks": [
+        "https://czech-craft.eu/server/arconia-cz-fantasy-smp-custom-rudy-a-zbrane-26-1-2/",
+        "https://craftlist.cz/arconia",
+        "https://minecraftservery.eu/server/arconiacz-skyrealm-custom-rudy-a-zbrane-2612"
+    ],
+    "compliance": {
+        "privacyPolicy": "https://arconia.cz/ochrana-osobnich-udaju",
+        "termsOfService": "https://arconia.cz/obchodni-podminky",
+        "rules": "https://arconia.cz/pravidla",
+        "support": "https://arconia.cz/kontakt"
+    },
+    "presentationVideo": "YWGaBTaDOR4",
+    "socials": {
+        "discord": "https://discord.gg/arconiacz",
+        "youtube": "@Arconiacz",
+        "instagram": "arconiacz",
+        "tiktok": "@arconiecz"
+    },
+    "crossplay": true,
+    "offline": true
+}
