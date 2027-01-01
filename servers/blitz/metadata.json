@@ -1,0 +1,62 @@
+{
+    "id": "blitz",
+    "name": "blitz.rip",
+    "website": "https://blitz.rip",
+    "store": "https://blitz.rip/store",
+    "description": "Competitive 1.8 PvP Network featuring Practice, BedWars, Cores, and FFA.",
+    "addresses": [
+        "blitz.rip"
+    ],
+    "primaryAddress": "blitz.rip",
+    "primaryColor": "#FFE039",
+    "secondaryColor": "#F1A910",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "crossplay": false,
+    "offline": false,
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "de",
+        "fr",
+        "es-EN",
+        "tr",
+        "nl",
+        "pl"
+    ],
+    "primaryGameType": "PvP",
+    "gameTypes": [
+        "PvP",
+        "Practice",
+        "Minigames",
+        "Hardcore",
+        "Competitive",
+        "Casual"
+    ],
+    "socials": {
+        "twitter": "BlitzRip",
+        "discord": "https://discord.gg/blitzrip",
+        "youtube": "@blitzrip"
+    },
+    "compliance": {
+        "privacyPolicy": "https://blitz.rip/privacy",
+        "termsOfService": "https://blitz.rip/terms",
+        "rules": "https://blitz.rip/rules",
+        "support": "https://blitz.rip/support"
+    }
+}
