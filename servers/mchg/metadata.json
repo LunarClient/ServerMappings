@@ -7,6 +7,7 @@
     ],
     "primaryAddress": "playmchg.com",
     "minecraftVersions": [
+        "1.7.*",
         "1.8.*",
         "1.12.*",
         "1.16.*",
