@@ -1,0 +1,38 @@
+{
+    "id": "zentrixnetwork",
+    "name": "Zentrix Network",
+    "description": "Java and Bedrock server with Survival, Lifesteal and Practice PvP",
+    "addresses": [
+        "zentrixnetwork.fun"
+    ],
+    "primaryAddress": "play.zentrixnetwork.fun",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#00b4ff",
+    "secondaryColor": "#030c2c",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "AS",
+    "regions": [
+        "AS"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP",
+        "Lifesteal"
+    ],
+    "primaryGameType": "Survival",
+    "socials": {
+        "discord": "https://discord.gg/kkkZeuZq5C"
+    },
+    "crossplay": true,
+    "offline": true
+}
