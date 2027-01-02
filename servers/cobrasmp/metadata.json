@@ -1,0 +1,48 @@
+{
+    "id": "cobrasmp",
+    "name": "CobraSMP",
+    "description": "Hatch serpents, conquer 12 regions and slay the Cobra King in this Skyblock RPG",
+    "addresses": [
+        "cobrasmp.net"
+    ],
+    "primaryAddress": "play.cobrasmp.net",
+    "minecraftVersions": [
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#4a9e3a",
+    "secondaryColor": "#e9c45c",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Skyblock",
+        "MMORPG",
+        "PvE",
+        "Survival",
+        "Adventure",
+        "PvP"
+    ],
+    "primaryGameType": "Skyblock",
+    "website": "https://cobrasmp.net",
+    "store": "https://cobrasmp.net/store",
+    "wiki": "https://cobrasmp.net/wiki",
+    "compliance": {
+        "privacyPolicy": "https://auth.cobrasmp.net/privacy",
+        "termsOfService": "https://auth.cobrasmp.net/terms",
+        "rules": "https://cobrasmp.net/rules",
+        "support": "https://cobrasmp.net/discord"
+    },
+    "socials": {
+        "discord": "https://discord.gg/rpQ8BzmvDu"
+    },
+    "crossplay": false
+}
