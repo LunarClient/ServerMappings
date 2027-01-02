@@ -1,0 +1,29 @@
+{
+    "id": "dragonmc",
+    "name": "DragonMC",
+    "description": "Italian Minecraft server featuring Survival and LifeSteal",
+    "addresses": [
+        "dragonmc.net"
+    ],
+    "primaryAddress": "play.dragonmc.net",
+    "minecraftVersions": [
+        "1.20.1"
+    ],
+    "primaryMinecraftVersion": "1.20.1",
+    "primaryColor": "#FF8C00",
+    "secondaryColor": "#1A1A1A",
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival",
+        "LifeSteal"
+    ],
+    "primaryGameType": "Survival",
+    "crossplay": false,
+    "website": "https://www.dragonmc.net",
+    "socials": {
+        "discord": "https://discord.gg/fYvExkMNuw"
+    }
+}
