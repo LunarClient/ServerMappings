@@ -1,0 +1,44 @@
+{
+    "id": "apolomc",
+    "name": "ApoloMC Network",
+    "description": "Space-themed Survival server with seasons, events and PvP",
+    "addresses": [
+        "apolomc.net"
+    ],
+    "primaryAddress": "apolomc.net",
+    "minecraftVersions": [
+        "1.20.6",
+        "1.21.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#006EFF",
+    "secondaryColor": "#3BC3FF",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Survival",
+        "PvP"
+    ],
+    "primaryGameType": "Survival",
+    "website": "https://www.apolomc.net",
+    "store": "https://apolomc-webshop.tebex.io",
+    "compliance": {
+        "privacyPolicy": "https://www.apolomc.net/privacy",
+        "termsOfService": "https://www.apolomc.net/terms",
+        "rules": "https://www.apolomc.net/rules",
+        "support": "https://www.apolomc.net/support"
+    },
+    "socials": {
+        "discord": "https://discord.gg/tNWMXy8St5",
+        "youtube": "@apolomc-network",
+        "tiktok": "@apolomc_network"
+    },
+    "crossplay": true,
+    "offline": true
+}
