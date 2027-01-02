@@ -1,0 +1,35 @@
+{
+    "id": "elcofredeval",
+    "name": "El Cofre de Val",
+    "description": "Nuevo mundo, nuevo comienzo",
+    "addresses": [
+        "elcofredeval.com"
+    ],
+    "primaryAddress": "mc.elcofredeval.com",
+    "minecraftVersions": [
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.4",
+    "primaryColor": "#5B9AEB",
+    "secondaryColor": "#6EA9EF",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "SA",
+    "regions": [
+        "SA"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "crossplay": true,
+    "primaryGameType": "Survival",
+    "wiki": "https://elcofredeval.com/ayuda",
+    "socials": {
+        "discord": "https://discord.gg/2PESNqG8sg/"
+    },
+    "website": "https://elcofredeval.com",
+    "store": "https://elcofredeval.com/tienda"
+}
