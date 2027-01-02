@@ -1,7 +1,7 @@
 {
     "id": "huntmc",
     "name": "HuntMC",
-    "description": "Brazilian Hardcore, UHC and Practice PvP server",
+    "description": "Hardcore, UHC, Practice and Crystal PvP, plus KitPvP, BoxPvP and minigames",
     "addresses": [
         "hunt-mc.com"
     ],
@@ -9,9 +9,21 @@
     "primaryColor": "#0040F0",
     "secondaryColor": "#0066FF",
     "minecraftVersions": [
-        "1.21.*"
+        "1.7.*",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
     ],
-    "primaryMinecraftVersion": "1.21",
+    "primaryMinecraftVersion": "1.21.11",
     "crossplay": true,
     "offline": true,
     "primaryRegion": "SA",
@@ -22,7 +34,14 @@
     "languages": [
         "pt-BR",
         "pt-PT",
-        "en"
+        "en",
+        "es-EN",
+        "tr",
+        "ar",
+        "fr",
+        "de",
+        "ko",
+        "pl"
     ],
     "primaryGameType": "Hardcore",
     "gameTypes": [
