@@ -1,0 +1,47 @@
+{
+    "id": "zenshu",
+    "name": "Zenshu",
+    "description": "Anime-style PvP: build a team of 5 from 50 fighters with unique 3D powers",
+    "addresses": [
+        "zenshu.eu"
+    ],
+    "primaryAddress": "zenshu.eu",
+    "minecraftVersions": [
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#E63A2E",
+    "secondaryColor": "#101640",
+    "primaryLanguage": "fr",
+    "languages": [
+        "fr",
+        "en",
+        "de",
+        "es-EN"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "PvP",
+        "Competitive",
+        "Minigames"
+    ],
+    "primaryGameType": "PvP",
+    "socials": {
+        "discord": "https://discord.gg/KM3nbbNjpj"
+    },
+    "crossplay": false
+}
