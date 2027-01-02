@@ -1,0 +1,24 @@
+{
+  "id": "dragonmc",
+  "name": "DragonMC",
+  "website": "https://www.dragonmc.net",
+  "description": "Server Minecraft italiano con modalità Survival e LifeSteal",
+  "addresses": [
+    "dragonmc.net",
+    "play.dragonmc.net"
+  ],
+  "primaryAddress": "play.dragonmc.net",
+  "primaryColor": "#FF8C00",
+  "secondaryColor": "#1A1A1A",
+  "minecraftVersions": [
+    "1.20.1"
+  ],
+  "primaryMinecraftVersion": "1.20.1",
+  "gameTypes": [
+    "Survival",
+    "LifeSteal"
+  ],
+  "socials": {
+    "discord": "https://discord.gg/fYvExkMNuw"
+  }
+}
