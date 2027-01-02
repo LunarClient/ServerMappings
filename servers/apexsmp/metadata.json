@@ -22,9 +22,18 @@
     ],
     "gameTypes": [
         "Survival",
-        "PvP"
+        "PvP",
+        "Vanilla",
+        "Hardcore",
+        "Competitive",
+        "Open World"
     ],
     "primaryGameType": "Survival",
-    "crossplay": false,
+    "website": "https://apexmc.co.uk",
+    "socials": {
+        "discord": "https://discord.gg/J7ZgprvMq4",
+        "youtube": "@apex0666"
+    },
+    "crossplay": true,
     "offline": false
 }
