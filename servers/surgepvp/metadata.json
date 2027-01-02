@@ -1,0 +1,35 @@
+{
+    "id": "surgepvp",
+    "name": "SurgePvP",
+    "description": "KitMap and Practice PvP with KOTHs, custom kits and ranked duels.",
+    "addresses": [
+        "surgepvp.org"
+    ],
+    "primaryAddress": "surgepvp.org",
+    "minecraftVersions": [
+        "1.8.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#97e01c",
+    "secondaryColor": "#18181b",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "PvP",
+        "KitPvP",
+        "Practice",
+        "Competitive"
+    ],
+    "primaryGameType": "PvP",
+    "website": "http://surgepvp.org:8420",
+    "socials": {
+        "discord": "https://discord.gg/7wDXktcE98"
+    },
+    "crossplay": false
+}
