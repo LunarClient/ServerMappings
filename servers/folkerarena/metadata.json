@@ -1,0 +1,46 @@
+{
+    "id": "folkerarena",
+    "name": "Folker Arena",
+    "description": "1.8 bedwars, skywars, duels server with low ping",
+    "addresses": [
+        "p2h.fun"
+    ],
+    "primaryAddress": "folkarena.p2h.fun",
+    "minecraftVersions": [
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#c20000",
+    "secondaryColor": "#ffffff",
+    "primaryLanguage": "en",
+    "languages": [
+        "en",
+        "ar"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU",
+        "AS",
+        "AF",
+        "OC",
+        "SA",
+        "NA"
+    ],
+    "gameTypes": [
+        "Practice",
+        "Competitive",
+        "Minigames",
+        "PvP"
+    ],
+    "primaryGameType": "Competitive"
+}
