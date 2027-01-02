@@ -1,0 +1,28 @@
+{
+    "id": "revex",
+    "name": "Revex",
+    "description": "TODO",
+    "addresses": [
+        "revex.pl"
+    ],
+    "primaryAddress": "revex.pl",
+    "minecraftVersions": [
+        "TODO"
+    ],
+    "primaryMinecraftVersion": "TODO",
+    "primaryColor": "TODO",
+    "secondaryColor": "TODO",
+    "primaryLanguage": "pl",
+    "languages": [
+        "pl"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "TODO"
+    ],
+    "primaryGameType": "TODO",
+    "website": "https://revex.pl"
+}
