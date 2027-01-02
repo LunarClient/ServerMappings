@@ -1,0 +1,45 @@
+{
+    "id": "minestarnetwork",
+    "name": "Minestar Network",
+    "description": "Spanish survival with player economy, land claims, skills and events.",
+    "addresses": [
+        "minestar.me"
+    ],
+    "primaryAddress": "minestar.me",
+    "minecraftVersions": [
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.3",
+    "primaryColor": "#FFD21F",
+    "secondaryColor": "#C47400",
+    "primaryLanguage": "es-EN",
+    "languages": [
+        "es-EN"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "primaryGameType": "Survival",
+    "gameTypes": [
+        "Survival"
+    ],
+    "website": "https://tienda.minestar.me/servidor.html",
+    "store": "https://tienda.minestar.me/",
+    "compliance": {
+        "privacyPolicy": "https://tienda.minestar.me/privacidad.html",
+        "termsOfService": "https://tienda.minestar.me/condiciones.html"
+    },
+    "socials": {
+        "youtube": "@MinestarNetwork",
+        "tiktok": "@vicentity_mc"
+    },
+    "crossplay": true,
+    "offline": true
+}
