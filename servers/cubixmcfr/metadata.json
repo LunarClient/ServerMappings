@@ -1,0 +1,45 @@
+{
+    "id": "cubixmcfr",
+    "name": "CubixMC.fr",
+    "description": "French minigames and ocean survival for Java and Bedrock players",
+    "addresses": [
+        "cubixmc.fr"
+    ],
+    "primaryAddress": "mc.cubixmc.fr",
+    "minecraftVersions": [
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.4.1",
+    "primaryColor": "#B45CFF",
+    "secondaryColor": "#FF4FA3",
+    "primaryLanguage": "fr",
+    "languages": [
+        "fr",
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Minigames",
+        "PvP",
+        "PvE",
+        "Survival"
+    ],
+    "primaryGameType": "Minigames",
+    "website": "https://cubixmc.fr",
+    "compliance": {
+        "privacyPolicy": "https://cubixmc.fr/confidentialite",
+        "termsOfService": "https://cubixmc.fr/cgu",
+        "rules": "https://cubixmc.fr/reglement"
+    },
+    "socials": {
+        "twitter": "CubixMCFR",
+        "discord": "https://discord.gg/UFd3eRh",
+        "youtube": "CubixMCOFF",
+        "tiktok": "@cubixmcoff",
+        "facebook": "CubixMC"
+    },
+    "crossplay": true
+}
