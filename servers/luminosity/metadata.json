@@ -1,0 +1,35 @@
+{
+    "id": "luminosity",
+    "name": "Luminosity",
+    "description": "Cozy Discord SMP with active voice calls, dungeons and creative plots",
+    "addresses": [
+        "luminositymc.net"
+    ],
+    "primaryAddress": "luminositymc.net",
+    "minecraftVersions": [
+        "26.4",
+        "26.4.1"
+    ],
+    "primaryMinecraftVersion": "26.4.1",
+    "primaryColor": "#3B82F6",
+    "secondaryColor": "#FACC15",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "gameTypes": [
+        "Survival",
+        "Casual",
+        "Creative"
+    ],
+    "primaryGameType": "Survival",
+    "votingLinks": [
+        "https://minecraft-mp.com/server-s369197",
+        "https://minecraft-server-list.com/server/526654/",
+        "https://minecraftservers.org/server/698546"
+    ],
+    "socials": {
+        "discord": "https://discord.gg/tp3C9C3rxT"
+    },
+    "crossplay": true
+}
