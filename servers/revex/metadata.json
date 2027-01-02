@@ -1,17 +1,21 @@
 {
     "id": "revex",
     "name": "Revex",
-    "description": "TODO",
+    "description": "Polish PvP network with Lifesteal FFA, KitPvP, OneBlock and Duels",
     "addresses": [
         "revex.pl"
     ],
     "primaryAddress": "revex.pl",
     "minecraftVersions": [
-        "TODO"
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "26.2",
+    "primaryColor": "#E86E1D",
+    "secondaryColor": "#FBDB16",
     "primaryLanguage": "pl",
     "languages": [
         "pl"
@@ -21,8 +25,15 @@
         "EU"
     ],
     "gameTypes": [
-        "TODO"
+        "Lifesteal",
+        "KitPvP",
+        "OneBlock",
+        "PvP"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://revex.pl"
+    "primaryGameType": "Lifesteal",
+    "website": "https://revex.pl",
+    "store": "https://www.revex.pl/sklep",
+    "socials": {
+        "discord": "https://discord.gg/revex"
+    }
 }

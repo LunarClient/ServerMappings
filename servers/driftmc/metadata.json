@@ -1,17 +1,26 @@
 {
     "id": "driftmc",
     "name": "DriftMC",
-    "description": "TODO",
+    "description": "Polish BoxPvP server with clans, player rankings and regular events",
     "addresses": [
         "driftmc.pl"
     ],
     "primaryAddress": "driftmc.pl",
     "minecraftVersions": [
-        "TODO"
+        "1.16.5",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.4",
+    "primaryColor": "#E11932",
+    "secondaryColor": "#A30024",
     "primaryLanguage": "pl",
     "languages": [
         "pl"
@@ -21,9 +30,10 @@
         "EU"
     ],
     "gameTypes": [
-        "TODO"
+        "BoxPvP",
+        "PvP"
     ],
-    "primaryGameType": "TODO",
+    "primaryGameType": "BoxPvP",
     "store": "https://driftmc.pl",
     "socials": {
         "discord": "https://discord.gg/driftmc"

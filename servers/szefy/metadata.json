@@ -1,17 +1,18 @@
 {
     "id": "szefy",
     "name": "Szefy",
-    "description": "TODO",
+    "description": "Polish network with Anarchy SMP, BoxPvP, Lifesteal, KitPvP and TowerPvP",
     "addresses": [
         "szefy.pl"
     ],
     "primaryAddress": "szefy.pl",
     "minecraftVersions": [
-        "TODO"
+        "1.20.*",
+        "1.21.*"
     ],
-    "primaryMinecraftVersion": "TODO",
-    "primaryColor": "TODO",
-    "secondaryColor": "TODO",
+    "primaryMinecraftVersion": "1.21.11",
+    "primaryColor": "#272727",
+    "secondaryColor": "#CCCCCC",
     "primaryLanguage": "pl",
     "languages": [
         "pl"
@@ -21,8 +22,15 @@
         "EU"
     ],
     "gameTypes": [
-        "TODO"
+        "Anarchy",
+        "BoxPvP",
+        "Lifesteal",
+        "KitPvP",
+        "PvP"
     ],
-    "primaryGameType": "TODO",
-    "website": "https://szefy.pl"
+    "primaryGameType": "Anarchy",
+    "website": "https://szefy.pl",
+    "socials": {
+        "discord": "https://discord.gg/wR7QAyyB5M"
+    }
 }
