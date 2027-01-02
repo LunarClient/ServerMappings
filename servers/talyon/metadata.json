@@ -1,0 +1,38 @@
+{
+    "id": "talyon",
+    "name": "Talyon",
+    "description": "Fight zombie waves solo or with friends, upgrade your guns, or queue for PvP.",
+    "addresses": [
+        "talyon.org"
+    ],
+    "primaryAddress": "play.talyon.org",
+    "minecraftVersions": [
+        "1.20.5",
+        "1.20.6",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "26.4",
+    "primaryColor": "#e77952",
+    "secondaryColor": "#14171b",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Minigames",
+        "PvE",
+        "PvP",
+        "Casual"
+    ],
+    "primaryGameType": "Minigames",
+    "website": "https://talyon.org",
+    "crossplay": false
+}
