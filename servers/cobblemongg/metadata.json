@@ -1,0 +1,42 @@
+{
+    "id": "cobblemongg",
+    "name": "Cobblemon.gg",
+    "description": "Catch, train and battle in Cobblemon with gyms, dungeons and raids",
+    "addresses": [
+        "cobblemon.gg"
+    ],
+    "primaryAddress": "play.cobblemon.gg",
+    "minecraftVersions": [
+        "1.21.1"
+    ],
+    "primaryMinecraftVersion": "1.21.1",
+    "primaryColor": "#EE1515",
+    "secondaryColor": "#F59E0B",
+    "primaryLanguage": "en",
+    "languages": [
+        "en"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Cobblemon",
+        "Modded",
+        "Survival"
+    ],
+    "primaryGameType": "Cobblemon",
+    "website": "https://cobblemon.gg",
+    "store": "https://store.cobblemon.gg",
+    "wiki": "https://cobblemon.gg/wiki",
+    "presentationVideo": "fcUmufNVLws",
+    "modpack": {
+        "provider": "modrinth",
+        "id": "QnuhhrEb",
+        "required": true
+    },
+    "socials": {
+        "discord": "https://discord.gg/cobblemongg"
+    },
+    "crossplay": false
+}
