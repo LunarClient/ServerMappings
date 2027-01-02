@@ -1,0 +1,56 @@
+{
+    "id": "rebelog",
+    "name": "RebelOG",
+    "description": "Italian 1.8 PvP network: Factions, FFA and more",
+    "addresses": [
+        "rebelog.it",
+        "vortex-mc.it",
+        "afterlifenetwork.it"
+    ],
+    "primaryAddress": "mc.rebelog.it",
+    "minecraftVersions": [
+        "1.7.*",
+        "1.8.*",
+        "1.12.*",
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*",
+        "26.1.*",
+        "26.2.*",
+        "26.3.*",
+        "26.4.*"
+    ],
+    "primaryMinecraftVersion": "1.8.9",
+    "primaryColor": "#5555FF",
+    "secondaryColor": "#FFFFFF",
+    "primaryLanguage": "it",
+    "languages": [
+        "it",
+        "en"
+    ],
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Factions",
+        "PvP",
+        "KitPvP",
+        "Survival"
+    ],
+    "primaryGameType": "Factions",
+    "compliance": {
+        "support": "https://discord.com/invite/tmummtwJeX"
+    },
+    "socials": {
+        "discord": "https://discord.com/invite/tmummtwJeX",
+        "youtube": "@rebelfactions",
+        "tiktok": "@rebelfactions",
+        "telegram": "RebelNetwork"
+    },
+    "crossplay": false,
+    "offline": true
+}
